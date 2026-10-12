@@ -1,0 +1,202 @@
+{
+  "total_passages": 315,
+  "counts": {
+    "calibration/unmarked/long": 50,
+    "calibration/unmarked/medium": 50,
+    "calibration/unmarked/short": 50,
+    "calibration/watermark/watermark_100_200": 5,
+    "evaluation/unmarked/long": 50,
+    "evaluation/unmarked/medium": 50,
+    "evaluation/unmarked/short": 50,
+    "evaluation/watermark/watermark_100_200": 10
+  },
+  "source_documents": 28,
+  "per_source": {
+    "16": {
+      "title": "Peter Pan",
+      "set": "calibration",
+      "passages": 12
+    },
+    "174": {
+      "title": "The Picture of Dorian Gray",
+      "set": "calibration",
+      "passages": 11
+    },
+    "158": {
+      "title": "Emma",
+      "set": "calibration",
+      "passages": 11
+    },
+    "1661": {
+      "title": "The Adventures of Sherlock Holmes",
+      "set": "calibration",
+      "passages": 11
+    },
+    "4300": {
+      "title": "Ulysses",
+      "set": "calibration",
+      "passages": 11
+    },
+    "2814": {
+      "title": "Dubliners",
+      "set": "calibration",
+      "passages": 11
+    },
+    "64317": {
+      "title": "The Great Gatsby",
+      "set": "calibration",
+      "passages": 11
+    },
+    "1342": {
+      "title": "Pride and Prejudice",
+      "set": "calibration",
+      "passages": 11
+    },
+    "84": {
+      "title": "Frankenstein",
+      "set": "calibration",
+      "passages": 11
+    },
+    "768": {
+      "title": "Wuthering Heights",
+      "set": "calibration",
+      "passages": 11
+    },
+    "43": {
+      "title": "The Strange Case of Dr Jekyll and Mr Hyde",
+      "set": "calibration",
+      "passages": 11
+    },
+    "205": {
+      "title": "Walden",
+      "set": "calibration",
+      "passages": 11
+    },
+    "35": {
+      "title": "The Time Machine",
+      "set": "calibration",
+      "passages": 11
+    },
+    "76": {
+      "title": "Adventures of Huckleberry Finn",
+      "set": "calibration",
+      "passages": 11
+    },
+    "74": {
+      "title": "The Adventures of Tom Sawyer",
+      "set": "evaluation",
+      "passages": 12
+    },
+    "1232": {
+      "title": "The Prince (tr. W. K. Marriott)",
+      "set": "evaluation",
+      "passages": 12
+    },
+    "11": {
+      "title": "Alice's Adventures in Wonderland",
+      "set": "evaluation",
+      "passages": 12
+    },
+    "345": {
+      "title": "Dracula",
+      "set": "evaluation",
+      "passages": 12
+    },
+    "98": {
+      "title": "A Tale of Two Cities",
+      "set": "evaluation",
+      "passages": 12
+    },
+    "36": {
+      "title": "The War of the Worlds",
+      "set": "evaluation",
+      "passages": 12
+    },
+    "3300": {
+      "title": "The Wealth of Nations",
+      "set": "evaluation",
+      "passages": 11
+    },
+    "2009": {
+      "title": "On the Origin of Species",
+      "set": "evaluation",
+      "passages": 11
+    },
+    "1400": {
+      "title": "Great Expectations",
+      "set": "evaluation",
+      "passages": 11
+    },
+    "1260": {
+      "title": "Jane Eyre",
+      "set": "evaluation",
+      "passages": 11
+    },
+    "55": {
+      "title": "The Wonderful Wizard of Oz",
+      "set": "evaluation",
+      "passages": 11
+    },
+    "215": {
+      "title": "The Call of the Wild",
+      "set": "evaluation",
+      "passages": 11
+    },
+    "120": {
+      "title": "Treasure Island",
+      "set": "evaluation",
+      "passages": 11
+    },
+    "2701": {
+      "title": "Moby-Dick",
+      "set": "evaluation",
+      "passages": 11
+    }
+  },
+  "sources_in_both_sets": [],
+  "created_utc": "2026-10-12T20:25:48+00:00",
+  "seed": 20261001,
+  "rules_version": "wordrules-v1",
+  "passages_sha256": "b9a1f0d24e9cc90e561501fb046457d7d5c143c63d21900038074798dd7a4d21",
+  "split_method": "Books shuffled with random.Random(seed) and dealt alternately to calibration/evaluation; every passage of a book stays on its book's side; passages requested round-robin over a side's books.",
+  "query_forgery_ids": [
+    "EW001",
+    "EW004",
+    "EW007",
+    "EW009",
+    "EW010"
+  ],
+  "query_forgery_method": "random.Random('20261001:query-forgery').sample(sorted evaluation watermark ids, 5); done in build-passages, which never loads the key, so before any detector score existed.",
+  "calibration_sources": [
+    16,
+    35,
+    43,
+    76,
+    84,
+    158,
+    174,
+    205,
+    768,
+    1342,
+    1661,
+    2814,
+    4300,
+    64317
+  ],
+  "evaluation_sources": [
+    11,
+    36,
+    55,
+    74,
+    98,
+    120,
+    215,
+    345,
+    1232,
+    1260,
+    1400,
+    2009,
+    2701,
+    3300
+  ]
+}

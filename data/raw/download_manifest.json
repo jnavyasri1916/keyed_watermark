@@ -1,0 +1,170 @@
+[
+  {
+    "id": 1342,
+    "file": "data/raw/1342.txt",
+    "url": "https://www.gutenberg.org/cache/epub/1342/pg1342.txt",
+    "sha256": "3f6bb9d6f78e0293b56acd4714dd68cb7d6d1d293402031ce9d5a216bcaf9d75"
+  },
+  {
+    "id": 158,
+    "file": "data/raw/158.txt",
+    "url": "https://www.gutenberg.org/cache/epub/158/pg158.txt",
+    "sha256": "532b122b4e6a76cc556d6fdcd729b5892f5c4ce4a1b7060b9f832adfad8680dc"
+  },
+  {
+    "id": 84,
+    "file": "data/raw/84.txt",
+    "url": "https://www.gutenberg.org/cache/epub/84/pg84.txt",
+    "sha256": "7810cd483cffcf2cc8a1d8f0d5807931e69d4f48cd14149b8c76f88af82fead3"
+  },
+  {
+    "id": 1260,
+    "file": "data/raw/1260.txt",
+    "url": "https://www.gutenberg.org/cache/epub/1260/pg1260.txt",
+    "sha256": "13414dee2951c3ee731d76d2ffd822016b2479c892162760c5d0eb2aa5fa7631"
+  },
+  {
+    "id": 768,
+    "file": "data/raw/768.txt",
+    "url": "https://www.gutenberg.org/cache/epub/768/pg768.txt",
+    "sha256": "e533fe750589f0421d5d744576315f5c2b9b0d69e981179ea0551bbf134c5e02"
+  },
+  {
+    "id": 98,
+    "file": "data/raw/98.txt",
+    "url": "https://www.gutenberg.org/cache/epub/98/pg98.txt",
+    "sha256": "d54c2b80d40a40b982cd88852c6180bb944d95acdb028af3d0e01a1750681784"
+  },
+  {
+    "id": 1400,
+    "file": "data/raw/1400.txt",
+    "url": "https://www.gutenberg.org/cache/epub/1400/pg1400.txt",
+    "sha256": "9a637118af8e953e9764ec603d9b0a032883384d465acac2e27966a80cf1c6f8"
+  },
+  {
+    "id": 2701,
+    "file": "data/raw/2701.txt",
+    "url": "https://www.gutenberg.org/cache/epub/2701/pg2701.txt",
+    "sha256": "b5e88b71a1cda068e9ab1d94344c9d932338ba6da1a66def97a1aecd9cfcc87d"
+  },
+  {
+    "id": 11,
+    "file": "data/raw/11.txt",
+    "url": "https://www.gutenberg.org/cache/epub/11/pg11.txt",
+    "sha256": "01b38ea4c710a84bc18d0bd41271a5a1a92b94e97b2812f4dece97d4a694725e"
+  },
+  {
+    "id": 74,
+    "file": "data/raw/74.txt",
+    "url": "https://www.gutenberg.org/cache/epub/74/pg74.txt",
+    "sha256": "74d77384b123a6360db9ab58463cff8b38df8525fbdc6000c81ee388e1f3cf10"
+  },
+  {
+    "id": 76,
+    "file": "data/raw/76.txt",
+    "url": "https://www.gutenberg.org/cache/epub/76/pg76.txt",
+    "sha256": "d617a37aa7ae1e1a93dcde2634db2bccb86824e31e29a55230bdbf77d6872d59"
+  },
+  {
+    "id": 120,
+    "file": "data/raw/120.txt",
+    "url": "https://www.gutenberg.org/cache/epub/120/pg120.txt",
+    "sha256": "5bc08275eacea8640b1aa185c645283bb8c564d7b23df6b03437d229b4fc6ebd"
+  },
+  {
+    "id": 43,
+    "file": "data/raw/43.txt",
+    "url": "https://www.gutenberg.org/cache/epub/43/pg43.txt",
+    "sha256": "b43448a88391591f9cf82b25553df00faf47a2752a873185fcdd1156eebdb990"
+  },
+  {
+    "id": 1661,
+    "file": "data/raw/1661.txt",
+    "url": "https://www.gutenberg.org/cache/epub/1661/pg1661.txt",
+    "sha256": "922e2a12ccb43a4c9544c260b2166c6ad2097aeb5957faeee113f173bb857cd0"
+  },
+  {
+    "id": 174,
+    "file": "data/raw/174.txt",
+    "url": "https://www.gutenberg.org/cache/epub/174/pg174.txt",
+    "sha256": "38f36b510417177aa87a6a24c968e3ec63a447b7df36a9c1a7c5a3f2d9e51547"
+  },
+  {
+    "id": 345,
+    "file": "data/raw/345.txt",
+    "url": "https://www.gutenberg.org/cache/epub/345/pg345.txt",
+    "sha256": "96cd16eacdbfebae8fdda5591f66e0cc8ee76be18e0cd1aca02bc00615782d28"
+  },
+  {
+    "id": 35,
+    "file": "data/raw/35.txt",
+    "url": "https://www.gutenberg.org/cache/epub/35/pg35.txt",
+    "sha256": "2892e919000e17c83e1dac51b30f4675db50536b644d7579fe8a89bb399a9bdc"
+  },
+  {
+    "id": 36,
+    "file": "data/raw/36.txt",
+    "url": "https://www.gutenberg.org/cache/epub/36/pg36.txt",
+    "sha256": "8417469e3ab664749f7b36ebb85799075818207b0380b54c27d07d592a44117d"
+  },
+  {
+    "id": 215,
+    "file": "data/raw/215.txt",
+    "url": "https://www.gutenberg.org/cache/epub/215/pg215.txt",
+    "sha256": "30f569c5671bba7bbc4a92ab6d8ee01a0d3be00f994819c77da62c28041eb8a2"
+  },
+  {
+    "id": 2814,
+    "file": "data/raw/2814.txt",
+    "url": "https://www.gutenberg.org/cache/epub/2814/pg2814.txt",
+    "sha256": "6be7d8400ac2549459307d1c1a20a25c86a736984269d3e9d989c817814be60c"
+  },
+  {
+    "id": 55,
+    "file": "data/raw/55.txt",
+    "url": "https://www.gutenberg.org/cache/epub/55/pg55.txt",
+    "sha256": "969bffab7740d4d8a0bac332d78bd0152ad4a40a2efc52f06c74a9bb6120be75"
+  },
+  {
+    "id": 16,
+    "file": "data/raw/16.txt",
+    "url": "https://www.gutenberg.org/cache/epub/16/pg16.txt",
+    "sha256": "6b08714281fe38266a756741e4c62915cda7536c2f78cca501f7fd53f3f445ae"
+  },
+  {
+    "id": 205,
+    "file": "data/raw/205.txt",
+    "url": "https://www.gutenberg.org/cache/epub/205/pg205.txt",
+    "sha256": "2d9a76a2e3e8195c69430516ebd33c4d0757a53ad432ff6186b7b794e6fe99f9"
+  },
+  {
+    "id": 2009,
+    "file": "data/raw/2009.txt",
+    "url": "https://www.gutenberg.org/cache/epub/2009/pg2009.txt",
+    "sha256": "2b13c8524d813e706ad23336d81a142d48b44f1f96788b41494a0a83e1b82f88"
+  },
+  {
+    "id": 3300,
+    "file": "data/raw/3300.txt",
+    "url": "https://www.gutenberg.org/cache/epub/3300/pg3300.txt",
+    "sha256": "e91d52dca43fd0fd69baf7776b00a5d8e74b69675b6b608ca8a0378aaf3ae58d"
+  },
+  {
+    "id": 1232,
+    "file": "data/raw/1232.txt",
+    "url": "https://www.gutenberg.org/cache/epub/1232/pg1232.txt",
+    "sha256": "33496a305f7a4b933784fb5aec95f920fbc3d4687794817e4cc444aa6578d2e4"
+  },
+  {
+    "id": 4300,
+    "file": "data/raw/4300.txt",
+    "url": "https://www.gutenberg.org/cache/epub/4300/pg4300.txt",
+    "sha256": "e03094626f9528cf3fc287a49d6edbdbf47cd40483cb13ceb301e74e15ebbf9e"
+  },
+  {
+    "id": 64317,
+    "file": "data/raw/64317.txt",
+    "url": "https://www.gutenberg.org/cache/epub/64317/pg64317.txt",
+    "sha256": "ce760ec377accd352b41bb8f64504a72d7aa18ab3afb42ded2b56cecacf29e35"
+  }
+]
