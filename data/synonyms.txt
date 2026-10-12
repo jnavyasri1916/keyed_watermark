@@ -1,0 +1,597 @@
+# Hand-built synonym list for watermarking (see wm/synonyms.py for format).
+#
+#   a, b, c        group: any member may replace any other
+#   x -> y, z      one-way: x may become y or z, not the reverse
+#
+# Entries are kept within one part of speech and one inflection so a swap
+# does not break grammar. Many are only right in some contexts: automated
+# mode will sometimes pick a poor fit, which is exactly what the blind quality
+# check is for. Interactive mode lets the editor reject poor fits.
+# Edit this file ONLY during calibration; its SHA-256 is frozen with the
+# settings and evaluation refuses to run if it changes.
+
+# ---- function-like words with near-free alternatives ----
+also -> too
+merely -> simply
+until, till
+toward, towards
+among, amongst
+though, although
+upon -> on
+whilst -> while
+while -> whilst
+because -> since
+perhaps, maybe
+nearly, almost
+quite, rather
+often, frequently
+soon, shortly
+whole, entire
+however, nevertheless
+indeed, truly
+sometimes, occasionally
+moreover, besides, furthermore
+
+# ---- adjectives ----
+big, large
+great, immense
+small, little
+tiny, minute
+old, aged
+ancient, antique
+young, youthful
+new, fresh
+good, fine
+bad, poor
+happy, glad, cheerful
+sad, sorrowful, unhappy
+angry, furious, cross
+afraid, frightened, scared
+loud, noisy
+quick, rapid, swift
+fast, quick
+slow, sluggish
+strange, odd, peculiar, curious
+beautiful, lovely, handsome
+ugly, hideous
+dark, gloomy, dim
+bright, brilliant, shining
+clear, plain, evident
+certain, sure
+able, capable
+foolish, silly, stupid
+wise, sensible
+cruel, harsh
+rich, wealthy
+poor, needy
+strong, powerful, mighty
+weak, feeble, frail
+tired, weary
+easy, simple
+important, significant
+necessary, needful, essential
+dear, beloved
+honest, truthful
+proud, haughty
+calm, tranquil, peaceful
+cold, chilly
+warm, mild
+wet, damp
+dry, arid
+empty, vacant
+full, filled
+whole, complete, entire
+broad, wide
+narrow, slender
+tall, lofty, high
+deep, profound
+sudden, abrupt
+usual, customary, ordinary
+common, ordinary
+rare, unusual, uncommon
+famous, renowned, celebrated
+real, actual, genuine
+true, correct, accurate
+wrong, mistaken
+eager, keen
+anxious, uneasy, worried
+pleasant, agreeable
+unpleasant, disagreeable
+dreadful, terrible, awful
+wonderful, marvellous, splendid
+enormous, huge, vast
+dirty, filthy, soiled
+clean, spotless
+ill, sick, unwell
+dead, lifeless
+alive, living
+busy, occupied
+lonely, solitary
+nervous, agitated
+grave, serious, solemn
+idle, lazy
+brave, courageous, bold
+gay, merry, jolly
+fierce, savage, wild
+holy, sacred
+former, previous
+total, entire
+chief, principal, main
+hidden, concealed
+private, secret
+sharp, keen
+heavy, weighty
+thin, slim, lean
+fat, stout, plump
+smooth, sleek
+rough, coarse
+bitter, harsh
+sweet, pleasant
+
+# ---- adverbs ----
+quickly, rapidly, swiftly
+slowly, gradually
+suddenly, abruptly
+quietly, silently, softly
+loudly, noisily
+gently, softly, tenderly
+certainly, surely, undoubtedly
+really, truly, actually
+completely, entirely, wholly, totally
+immediately, instantly, directly
+finally, lastly, eventually
+probably, likely
+especially, particularly
+usually, generally, commonly
+hardly, scarcely, barely
+nearly, almost
+greatly, hugely, enormously
+easily, readily
+carefully, cautiously
+happily, gladly, cheerfully
+sadly, sorrowfully
+angrily, furiously
+seriously, gravely
+clearly, plainly, evidently
+exactly, precisely
+merely, simply
+afterwards, later, subsequently
+formerly, previously
+presently, soon, shortly
+together, jointly
+perfectly, wholly, entirely
+eagerly, keenly
+anxiously, uneasily
+heavily, weightily
+warmly, heartily
+coldly, frostily
+firmly, steadily
+fondly, lovingly
+
+# ---- nouns (singular) ----
+man, fellow
+woman, lady
+child, youngster
+boy, lad
+girl, lass
+friend, companion, comrade
+home, abode
+room, chamber
+path, track, trail
+street, lane
+town, village
+city, metropolis
+journey, voyage, trip
+trip, excursion
+work, labour, toil
+job, task, chore
+idea, notion, thought
+thought, reflection
+feeling, sentiment, emotion
+fear, dread, terror
+joy, delight, gladness
+sorrow, grief, sadness
+anger, rage, wrath, fury
+pain, agony, ache
+help, aid, assistance
+answer, reply, response
+question, query, inquiry
+reason, cause, motive
+beginning, start, commencement
+part, portion, share
+piece, fragment, bit
+way, manner, fashion
+chance, opportunity
+danger, peril, hazard
+power, strength, might
+money, wealth, riches
+price, cost
+fault, error, mistake
+error, mistake
+habit, custom, practice
+trouble, difficulty
+noise, sound, din
+voice, tone
+face, countenance, visage
+look, glance, gaze
+smile, grin
+shout, cry, yell
+silence, stillness, hush
+story, tale, account
+book, volume
+letter, note, message
+word, remark
+talk, conversation, discussion
+journey, travel
+country, land, nation
+place, spot, location
+woods, forest
+hill, mound
+stone, rock
+ground, earth, soil
+sea, ocean
+river, stream
+storm, tempest, gale
+wind, breeze, gust
+fire, blaze, flame
+darkness, gloom, dusk
+night, evening
+morning, dawn, daybreak
+moment, instant, minute
+dinner, supper, meal
+food, fare, nourishment
+dress, gown, frock
+coat, jacket, cloak
+hat, cap, bonnet
+horse, steed, mount
+dog, hound
+ship, vessel, boat
+door, gate, entrance
+window, pane
+table, desk
+bed, couch, cot
+fight, battle, struggle
+war, conflict, warfare
+enemy, foe, adversary
+master, lord
+servant, attendant
+doctor, physician
+gentleman, sir
+neighbour, neighbor
+purpose, aim, intention
+attempt, effort, try
+sleep, slumber
+dream, vision
+memory, recollection, remembrance
+truth, fact, reality
+secret, mystery
+crowd, throng, multitude
+plan, scheme, design
+news, tidings
+mind, intellect
+heart, soul
+courage, bravery, valour
+pleasure, enjoyment, delight
+care, attention, concern
+surprise, astonishment, amazement
+honour, honor, dignity
+wealth, fortune, riches
+gift, talent, ability
+fellow, chap
+
+# ---- nouns (plural) ----
+men, fellows
+women, ladies
+children, youngsters
+boys, lads
+friends, companions, comrades
+houses, dwellings
+rooms, chambers
+streets, lanes
+towns, villages
+ideas, notions, thoughts
+thoughts, reflections
+feelings, sentiments, emotions
+words, remarks
+books, volumes
+letters, notes
+trees, woods
+hills, mounds
+stones, rocks
+clothes, garments, garb
+people, folk, persons
+servants, attendants
+enemies, foes
+horses, steeds
+ships, vessels
+doors, gates
+windows, panes
+stories, tales
+questions, queries
+answers, replies
+
+# ---- verbs: base form ----
+give, offer
+allow, permit
+jump, leap
+shout, cry, yell
+see, behold, observe
+look, gaze, glance
+say, state, remark
+tell, inform
+speak, talk
+ask, inquire, enquire
+answer, reply, respond
+think, believe, suppose
+know, understand
+feel, sense
+want, wish, desire
+love, adore
+hate, loathe, detest
+begin, start, commence
+end, finish, conclude
+stop, halt, cease
+come, arrive
+go, depart, leave
+leave, quit, abandon
+walk, stroll, wander
+run, dash, race, hurry
+climb, ascend
+fall, drop, tumble
+hold, grasp, grip, clutch
+take, seize, grab
+bring, fetch, carry
+keep, retain, preserve
+find, discover
+lose, mislay
+hide, conceal
+show, display, reveal
+help, aid, assist
+try, attempt, endeavour
+make, create, produce
+build, construct, erect
+break, shatter, smash
+cut, slice
+hit, strike
+kill, slay
+fight, battle, struggle
+win, triumph
+need, require
+seem, appear
+become, grow
+happen, occur
+decide, resolve, determine
+choose, select, pick
+continue, proceed
+remember, recall, recollect
+forget, overlook
+reach, attain, arrive
+wait, linger, remain
+stay, remain
+watch, observe, regard
+listen, hearken
+cry, weep, sob
+laugh, chuckle
+smile, grin
+whisper, murmur, mutter
+explain, describe
+fear, dread
+hope, expect, trust
+gather, collect
+throw, toss, hurl, fling
+pull, drag, tug
+push, shove, thrust
+shake, tremble, shiver
+turn, twist
+answer, respond
+eat, dine, feed
+drink, sip
+sleep, slumber, doze
+wake, awaken, rouse
+buy, purchase
+sell, vend
+travel, journey
+marry, wed
+die, perish, expire
+live, dwell, reside
+hurry, hasten, rush
+shine, gleam, glow
+burn, blaze
+suffer, endure
+destroy, ruin, wreck
+repair, mend, fix
+search, seek, hunt
+gain, obtain, acquire
+receive, accept, get
+agree, consent
+refuse, decline
+desire, crave
+notice, perceive, observe
+consider, ponder, contemplate
+wonder, marvel
+admire, esteem
+praise, commend
+blame, reproach
+threaten, menace
+protect, guard, shield
+attack, assault
+escape, flee
+follow, pursue, trail
+lead, guide, conduct
+meet, encounter
+join, unite, combine
+
+# ---- verbs: past tense / past participle ----
+allowed, permitted
+shouted, cried, yelled
+house, dwelling
+said -> remarked, replied, answered, observed
+asked, inquired, enquired
+answered, replied, responded
+told, informed
+spoke, talked
+looked, gazed, glanced
+saw, beheld, observed, noticed
+thought, believed, supposed
+knew, understood
+felt, sensed
+wanted, wished, desired
+liked, enjoyed
+loved, adored
+hated, loathed, detested
+began, started, commenced
+ended, finished, concluded
+stopped, halted, ceased, paused
+came, arrived
+went, departed
+walked, strolled, wandered
+ran, dashed, raced, hurried
+jumped, leaped, leapt, sprang
+climbed, ascended
+fell, dropped, tumbled
+held, grasped, gripped, clutched
+took, seized, grabbed
+gave, handed, offered
+brought, fetched, carried
+kept, retained, preserved
+found, discovered
+lost, mislaid
+hid, concealed
+showed, displayed, revealed
+helped, aided, assisted
+tried, attempted, endeavoured
+made, created, produced
+built, constructed, erected
+broke, shattered, smashed
+struck, hit
+killed, slew, slain
+fought, battled, struggled
+won, triumphed
+needed, required
+seemed, appeared
+became, grew
+happened, occurred
+decided, resolved, determined
+chose, selected, picked
+continued, proceeded
+remembered, recalled, recollected
+forgot, overlooked
+reached, attained
+waited, lingered, remained
+stayed, remained
+watched, observed, regarded
+listened, hearkened
+cried, wept, sobbed
+laughed, chuckled
+smiled, grinned
+whispered, murmured, muttered
+explained, described
+feared, dreaded
+hoped, expected, trusted
+gathered, collected
+threw, tossed, hurled, flung
+pulled, dragged, tugged
+pushed, shoved, thrust
+shook, trembled, shivered
+turned, twisted
+opened, unlocked
+closed, shut
+ate, dined
+drank, sipped
+slept, slumbered, dozed
+woke, awoke, awakened
+bought, purchased
+sold, vended
+travelled, traveled, journeyed
+married, wed
+died, perished, expired
+lived, dwelt, resided
+owned, possessed
+hurried, hastened, rushed
+shone, gleamed, glowed
+burned, burnt, blazed
+suffered, endured
+destroyed, ruined, wrecked
+repaired, mended, fixed
+searched, sought, hunted
+gained, obtained, acquired
+received, accepted, got
+agreed, consented
+refused, declined
+noticed, perceived, observed
+considered, pondered, contemplated
+wondered, marvelled, marveled
+admired, esteemed
+praised, commended
+blamed, reproached
+threatened, menaced
+protected, guarded, shielded
+attacked, assaulted
+escaped, fled
+followed, pursued, trailed
+led, guided, conducted
+met, encountered
+joined, united, combined
+moved, stirred, shifted
+crossed, traversed
+raised, lifted
+lowered, dropped
+filled, packed
+covered, coated
+touched, brushed
+pointed, gestured
+
+# ---- verbs: -ing ----
+looking, gazing, glancing
+saying, stating, remarking
+speaking, talking
+thinking, believing, supposing
+feeling, sensing
+wanting, wishing, desiring
+beginning, starting, commencing
+coming, arriving
+going, departing
+walking, strolling, wandering
+running, dashing, racing, hurrying
+standing, rising
+sitting, resting
+holding, grasping, gripping, clutching
+taking, seizing, grabbing
+trying, attempting, endeavouring
+making, creating, producing
+waiting, lingering, remaining
+watching, observing, regarding
+listening, hearkening
+crying, weeping, sobbing
+laughing, chuckling
+smiling, grinning
+whispering, murmuring, muttering
+shaking, trembling, shivering
+turning, twisting
+hoping, expecting
+living, dwelling, residing
+hurrying, hastening, rushing
+shining, gleaming, glowing
+searching, seeking, hunting
+following, pursuing, trailing
+leading, guiding, conducting
+
+# ---- verbs: 3rd person -s ----
+says, states, remarks
+looks, gazes, glances
+sees, beholds, observes
+thinks, believes, supposes
+knows, understands
+feels, senses
+wants, wishes, desires
+seems, appears
+becomes, grows
+comes, arrives
+goes, departs
+takes, seizes
+gives, hands, offers
+makes, creates, produces
+begins, starts, commences
+ends, finishes, concludes
+lives, dwells, resides
+tries, attempts, endeavours
