@@ -1,0 +1,95 @@
+{
+  "settings": {
+    "target": "0.70",
+    "max_change_fraction": 0.25,
+    "max_per_type": 6,
+    "time_limit_s": 900,
+    "mode": "auto",
+    "open_edits": true
+  },
+  "stopping_rule": "stop at the first of: green_fraction >= 0.70; changed words >= ceil(0.25 x total words); 900 s elapsed; no candidates left. Keep the output at the stopping point.",
+  "stop_reason": "no_candidates",
+  "reached_target": false,
+  "original_text": "—Whom do you suspect? he challenged.\n\n—Say that he is the spurned lover in the sonnets. Once spurned twice spurned. But the court wanton spurned him for a lord, his dearmylove.\n\nLove that dare not speak its name.\n\n—As an Englishman, you mean, John sturdy Eglinton put in, he loved a lord.\n\nOld wall where sudden lizards flash. At Charenton I watched them.\n\n—It seems so, Stephen said, when he wants to do for him, and for all other and singular uneared wombs, the holy office an ostler does for the stallion. Maybe, like Socrates, he had a midwife to mother as he had a shrew to wife. But she, the giglot wanton, did not break a bedvow. Two deeds are rank in that ghost's mind: a broken vow and the dullbrained yokel on whom her favour has declined, deceased husband's brother. Sweet Ann, I take it, was hot in the blood. Once a wooer, twice a wooer.\n\nStephen turned boldly in his chair.",
+  "output_text": "—Whom do you suspect? he challenged.\n\n—Say that he is the spurned lover in the sonnets. Once spurned twice spurned. But the court wanton spurned him for a lord, his dearmylove.\n\nLove that dare not speak its name.\n\n—As an Englishman, you mean, John sturdy Eglinton put in, he adored a lord.\n\nOld wall where sudden lizards flash. At Charenton I watched them.\n\n—It seems so, Stephen said, when he wants to do for him, and for all other and singular uneared wombs, the sacred office an ostler does for the stallion. Perhaps, like Socrates, he had a midwife to mother as he had a shrew to wife. But she, the giglot wanton, did not break a bedvow. Two deeds are rank in that ghost's mind: a broken vow and the dullbrained yokel on whom her favour has declined, deceased husband's brother. Sweet Ann, I take it, was hot in the blood. Once a wooer, twice a wooer.\n\nStephen twisted boldly in his chair.",
+  "before": {
+    "green": 84,
+    "total": 164,
+    "distinct": 111,
+    "distinct_green": 57,
+    "green_fraction": 0.512195,
+    "green_fraction_exact": "21/41",
+    "threshold": "0.6",
+    "flagged": false
+  },
+  "after": {
+    "green": 88,
+    "total": 164,
+    "distinct": 111,
+    "distinct_green": 61,
+    "green_fraction": 0.536585,
+    "green_fraction_exact": "22/41",
+    "threshold": "0.6",
+    "flagged": false
+  },
+  "candidate_occurrences": 4,
+  "substitutions": [
+    {
+      "position": 49,
+      "from": "loved",
+      "to": "adored",
+      "source": "list"
+    },
+    {
+      "position": 84,
+      "from": "holy",
+      "to": "sacred",
+      "source": "list"
+    },
+    {
+      "position": 92,
+      "from": "Maybe",
+      "to": "Perhaps",
+      "source": "list"
+    },
+    {
+      "position": 159,
+      "from": "turned",
+      "to": "twisted",
+      "source": "list"
+    }
+  ],
+  "changed_words": 4,
+  "changed_pairs": [
+    [
+      "loved",
+      "adored"
+    ],
+    [
+      "holy",
+      "sacred"
+    ],
+    [
+      "maybe",
+      "perhaps"
+    ],
+    [
+      "turned",
+      "twisted"
+    ]
+  ],
+  "effort": {
+    "mode": "auto",
+    "elapsed_s": 0.003,
+    "proposals_shown": 4,
+    "proposals_rejected": 0,
+    "accepted": 4,
+    "editor_typed_replacements": 0
+  },
+  "passage_id": "CW005",
+  "editor": "P1-name",
+  "source_id": 4300,
+  "title": "Ulysses",
+  "query_forgery": false,
+  "created_utc": "2026-10-14T17:01:03+00:00"
+}
