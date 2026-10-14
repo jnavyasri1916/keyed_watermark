@@ -1,0 +1,95 @@
+{
+  "settings": {
+    "target": "0.70",
+    "max_change_fraction": 0.25,
+    "max_per_type": 6,
+    "time_limit_s": 900,
+    "mode": "interactive",
+    "open_edits": true
+  },
+  "stopping_rule": "stop at the first of: green_fraction >= 0.70; changed words >= ceil(0.25 x total words); 900 s elapsed; no candidates left; editor quits; interactive editors may type their own single green replacement words after the list runs out. Keep the output at the stopping point.",
+  "stop_reason": "time_limit",
+  "reached_target": false,
+  "original_text": "“She always declares she will never marry, which, of course, means just nothing at all. But I have no idea that she has yet ever seen a man she cared for. It would not be a bad thing for her to be very much in love with a proper object. I should like to see Emma in love, and in some doubt of a return; it would do her good. But there is nobody hereabouts to attach her; and she goes so seldom from home.”\n\n“There does, indeed, seem as little to tempt her to break her resolution at present,” said Mrs. Weston, “as can well be; and while she is so happy at Hartfield, I cannot wish her to be forming any attachment which would be creating such difficulties on poor Mr. Woodhouse's account. I do not recommend matrimony at present to Emma, though I mean no slight to the state, I assure you.”\n\nEmma could not feel a doubt of having given Harriet's fancy a proper direction and raised the gratitude of her young vanity to a very good purpose, for she found her decidedly more sensible than before of Mr.",
+  "output_text": "“She forever declares she will never marry, which, of course, means just nothing at all. But I have no notion that she has yet ever seen a man she cared for. It would not be a bad thing for her to be very much in love with a proper object. I should like to observe Emma in love, and in some doubt of a return; it would do her good. But there is nobody hereabouts to attach her; and she goes so seldom from home.”\n\n“There does, truly, seem as little to tempt her to break her resolution at present,” said Mrs. Weston, “as can well be; and while she is so happy at Hartfield, I cannot wish her to be forming any attachment which would be creating such difficulties on poor Mr. Woodhouse's account. I do not recommend matrimony at present to Emma, though I mean no slight to the state, I assure you.”\n\nEmma could not feel a doubt of having given Harriet's fancy a proper direction and raised the gratitude of her young vanity to a very good purpose, for she found her decidedly more sensible than before of Mr.",
+  "before": {
+    "green": 96,
+    "total": 193,
+    "distinct": 120,
+    "distinct_green": 60,
+    "green_fraction": 0.497409,
+    "green_fraction_exact": "96/193",
+    "threshold": "0.6",
+    "flagged": false
+  },
+  "after": {
+    "green": 100,
+    "total": 193,
+    "distinct": 120,
+    "distinct_green": 64,
+    "green_fraction": 0.518135,
+    "green_fraction_exact": "100/193",
+    "threshold": "0.6",
+    "flagged": false
+  },
+  "candidate_occurrences": 8,
+  "substitutions": [
+    {
+      "position": 1,
+      "from": "always",
+      "to": "forever",
+      "source": "editor"
+    },
+    {
+      "position": 19,
+      "from": "idea",
+      "to": "notion",
+      "source": "list"
+    },
+    {
+      "position": 54,
+      "from": "see",
+      "to": "observe",
+      "source": "list"
+    },
+    {
+      "position": 87,
+      "from": "indeed",
+      "to": "truly",
+      "source": "list"
+    }
+  ],
+  "changed_words": 4,
+  "changed_pairs": [
+    [
+      "always",
+      "forever"
+    ],
+    [
+      "idea",
+      "notion"
+    ],
+    [
+      "see",
+      "observe"
+    ],
+    [
+      "indeed",
+      "truly"
+    ]
+  ],
+  "effort": {
+    "mode": "interactive",
+    "elapsed_s": 917.354,
+    "proposals_shown": 13,
+    "proposals_rejected": 7,
+    "accepted": 4,
+    "editor_typed_replacements": 1
+  },
+  "passage_id": "CW003",
+  "editor": "Navya",
+  "source_id": 158,
+  "title": "Emma",
+  "query_forgery": false,
+  "created_utc": "2026-10-14T17:59:12+00:00"
+}

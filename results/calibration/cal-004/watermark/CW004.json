@@ -1,0 +1,151 @@
+{
+  "settings": {
+    "target": "0.70",
+    "max_change_fraction": 0.25,
+    "max_per_type": 6,
+    "time_limit_s": 900,
+    "mode": "interactive",
+    "open_edits": true
+  },
+  "stopping_rule": "stop at the first of: green_fraction >= 0.70; changed words >= ceil(0.25 x total words); 900 s elapsed; no candidates left; editor quits; interactive editors may type their own single green replacement words after the list runs out. Keep the output at the stopping point.",
+  "stop_reason": "time_limit",
+  "reached_target": false,
+  "original_text": "“Yes. I heard his wife tell Mrs. Rucastle that she could do nothing with him.”\n\n“That is well. And the Rucastles go out to-night?”\n\n“Is there a cellar with a good strong lock?”\n\n“Yes, the wine-cellar.”\n\n“You seem to me to have acted all through this matter like a very brave and sensible girl, Miss Hunter. Do you think that you could perform one more feat? I should not ask it of you if I did not think you a quite exceptional woman.”\n\n“I will try. What is it?”\n\n“We shall be at the Copper Beeches by seven o'clock, my friend and I. The Rucastles will be gone by that time, and Toller will, we hope, be incapable. There only remains Mrs. Toller, who might give the alarm. If you could send her into the cellar on some errand, and then turn the key upon her, you would facilitate matters immensely.”",
+  "output_text": "“Yes. I heard his wife inform Mrs. Rucastle that she could do nothing with him.”\n\n“That is well. And the Rucastles go out to-night?”\n\n“Is there a cellar with a fine strong lock?”\n\n“Yes, the wine-cellar.”\n\n“You seem to me to have behaved all through this matter like a truly courageous and sensible girl, Miss Hunter. Do you imagine that you could manage one more exploit? I should not request it of you if I did not think you a quite exceptional woman.”\n\n“I will try. What is it?”\n\n“We shall be at the Copper Beeches by seven o'clock, my colleague and I. The Rucastles will be gone by that time, and Toller will, we hope, be incapable. There only remains Mrs. Toller, who might give the alarm. If you could send her into the cellar on some errand, and then turn the key upon her, you would facilitate matters immensely.”",
+  "before": {
+    "green": 92,
+    "total": 153,
+    "distinct": 101,
+    "distinct_green": 56,
+    "green_fraction": 0.601307,
+    "green_fraction_exact": "92/153",
+    "threshold": "0.6",
+    "flagged": true
+  },
+  "after": {
+    "green": 102,
+    "total": 153,
+    "distinct": 102,
+    "distinct_green": 66,
+    "green_fraction": 0.666667,
+    "green_fraction_exact": "2/3",
+    "threshold": "0.6",
+    "flagged": true
+  },
+  "candidate_occurrences": 7,
+  "substitutions": [
+    {
+      "position": 5,
+      "from": "tell",
+      "to": "inform",
+      "source": "list"
+    },
+    {
+      "position": 31,
+      "from": "good",
+      "to": "fine",
+      "source": "list"
+    },
+    {
+      "position": 44,
+      "from": "acted",
+      "to": "behaved",
+      "source": "editor"
+    },
+    {
+      "position": 51,
+      "from": "very",
+      "to": "truly",
+      "source": "editor"
+    },
+    {
+      "position": 52,
+      "from": "brave",
+      "to": "courageous",
+      "source": "list"
+    },
+    {
+      "position": 60,
+      "from": "think",
+      "to": "imagine",
+      "source": "editor"
+    },
+    {
+      "position": 64,
+      "from": "perform",
+      "to": "manage",
+      "source": "editor"
+    },
+    {
+      "position": 67,
+      "from": "feat",
+      "to": "exploit",
+      "source": "editor"
+    },
+    {
+      "position": 71,
+      "from": "ask",
+      "to": "request",
+      "source": "editor"
+    },
+    {
+      "position": 102,
+      "from": "friend",
+      "to": "colleague",
+      "source": "editor"
+    }
+  ],
+  "changed_words": 10,
+  "changed_pairs": [
+    [
+      "tell",
+      "inform"
+    ],
+    [
+      "good",
+      "fine"
+    ],
+    [
+      "acted",
+      "behaved"
+    ],
+    [
+      "very brave",
+      "truly courageous"
+    ],
+    [
+      "think",
+      "imagine"
+    ],
+    [
+      "perform",
+      "manage"
+    ],
+    [
+      "feat",
+      "exploit"
+    ],
+    [
+      "ask",
+      "request"
+    ],
+    [
+      "friend",
+      "colleague"
+    ]
+  ],
+  "effort": {
+    "mode": "interactive",
+    "elapsed_s": 913.225,
+    "proposals_shown": 25,
+    "proposals_rejected": 12,
+    "accepted": 10,
+    "editor_typed_replacements": 7
+  },
+  "passage_id": "CW004",
+  "editor": "Navya",
+  "source_id": 1661,
+  "title": "The Adventures of Sherlock Holmes",
+  "query_forgery": false,
+  "created_utc": "2026-10-14T18:14:25+00:00"
+}

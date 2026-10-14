@@ -1,0 +1,41 @@
+{
+  "phase": "calibration",
+  "label": "cal-004",
+  "created_utc": "2026-10-14T18:29:45+00:00",
+  "candidate_settings": {
+    "_comment": "Edit freely DURING CALIBRATION ONLY. Each `python -m wm calibrate` run saves a copy of these settings with its results. `python -m wm freeze` copies the chosen run's settings into config/frozen_settings.json.",
+    "working_threshold": "0.60",
+    "threshold_candidates": [
+      "0.50",
+      "0.525",
+      "0.55",
+      "0.575",
+      "0.60",
+      "0.625",
+      "0.65",
+      "0.675",
+      "0.70",
+      "0.725",
+      "0.75"
+    ],
+    "watermark": {
+      "target": "0.70",
+      "max_change_fraction": 0.25,
+      "max_per_type": 6,
+      "time_limit_s": 900,
+      "mode": "interactive",
+      "open_edits": true
+    }
+  },
+  "stopping_rule": "stop at the first of: green_fraction >= 0.70; changed words >= ceil(0.25 x total words); 900 s elapsed; no candidates left; editor quits; interactive editors may type their own single green replacement words after the list runs out. Keep the output at the stopping point.",
+  "editor": "Navya",
+  "key_fingerprint": "6a8c36d4a07b4464",
+  "rules_version": "wordrules-v1",
+  "synonyms_sha256": "eebfcb5526c4e499712e74f8b65c15b1413f799cb66cba4957ae80209c5bfacd",
+  "passages_sha256": "b9a1f0d24e9cc90e561501fb046457d7d5c143c63d21900038074798dd7a4d21",
+  "environment": {
+    "python": "3.14.2",
+    "platform": "Linux-6.8.0-1064-azure-x86_64-with-glibc2.39",
+    "git_commit": "2550eee797ace04e655b3ac2ed31fd6a79285081"
+  }
+}

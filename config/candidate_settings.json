@@ -7,7 +7,7 @@
     "max_change_fraction": 0.25,
     "max_per_type": 6,
     "time_limit_s": 900,
-    "mode": "auto",
+    "mode": "interactive",
     "open_edits": true
   }
 }

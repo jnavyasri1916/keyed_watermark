@@ -1,0 +1,167 @@
+{
+  "settings": {
+    "target": "0.70",
+    "max_change_fraction": 0.25,
+    "max_per_type": 6,
+    "time_limit_s": 900,
+    "mode": "interactive",
+    "open_edits": true
+  },
+  "stopping_rule": "stop at the first of: green_fraction >= 0.70; changed words >= ceil(0.25 x total words); 900 s elapsed; no candidates left; editor quits; interactive editors may type their own single green replacement words after the list runs out. Keep the output at the stopping point.",
+  "stop_reason": "time_limit",
+  "reached_target": false,
+  "original_text": "When he entered, she looked at him, and an expression of infinite joy came over her. “How badly I acted to-night, Dorian!” she cried.\n\n“Horribly!” he answered, gazing at her in amazement. “Horribly! It was dreadful. Are you ill? You have no idea what it was. You have no idea what I suffered.”\n\nThe girl smiled. “Dorian,” she answered, lingering over his name with long-drawn music in her voice, as though it were sweeter than honey to the red petals of her mouth. “Dorian, you should have understood. But you understand now, don't you?”\n\n“Understand what?” he asked, angrily.\n\n“Why I was so bad to-night. Why I shall always be bad. Why I shall never act well again.”\n\nHe shrugged his shoulders. “You are ill, I suppose. When you are ill you shouldn't act.",
+  "output_text": "When he entered, she gazed at him, and an expression of infinite delight spread over her. “How dreadfully I performed to-night, Dorian!” she cried.\n\n“Appallingly!” he responded, staring at her in amazement. “Horribly! It was dreadful. Are you ailing? You have no notion what it was. You have no notion what I suffered.”\n\nThe girl smiled. “Dorian,” she responded, lingering over his name with long-drawn music in her voice, as though it were sweeter than honey to the red petals of her mouth. “Dorian, you should have understood. But you understand now, don't you?”\n\n“Understand what?” he asked, angrily.\n\n“Why I was so bad to-night. Why I shall always be bad. Why I shall never act well again.”\n\nHe shrugged his shoulders. “You are ill, I suppose. When you are ill you shouldn't act.",
+  "before": {
+    "green": 60,
+    "total": 137,
+    "distinct": 82,
+    "distinct_green": 38,
+    "green_fraction": 0.437956,
+    "green_fraction_exact": "60/137",
+    "threshold": "0.6",
+    "flagged": false
+  },
+  "after": {
+    "green": 72,
+    "total": 137,
+    "distinct": 84,
+    "distinct_green": 48,
+    "green_fraction": 0.525547,
+    "green_fraction_exact": "72/137",
+    "threshold": "0.6",
+    "flagged": false
+  },
+  "candidate_occurrences": 8,
+  "substitutions": [
+    {
+      "position": 4,
+      "from": "looked",
+      "to": "gazed",
+      "source": "list"
+    },
+    {
+      "position": 12,
+      "from": "joy",
+      "to": "delight",
+      "source": "list"
+    },
+    {
+      "position": 13,
+      "from": "came",
+      "to": "spread",
+      "source": "editor"
+    },
+    {
+      "position": 17,
+      "from": "badly",
+      "to": "dreadfully",
+      "source": "editor"
+    },
+    {
+      "position": 19,
+      "from": "acted",
+      "to": "performed",
+      "source": "editor"
+    },
+    {
+      "position": 25,
+      "from": "Horribly",
+      "to": "Appallingly",
+      "source": "editor"
+    },
+    {
+      "position": 27,
+      "from": "answered",
+      "to": "responded",
+      "source": "list"
+    },
+    {
+      "position": 28,
+      "from": "gazing",
+      "to": "staring",
+      "source": "editor"
+    },
+    {
+      "position": 39,
+      "from": "ill",
+      "to": "ailing",
+      "source": "editor"
+    },
+    {
+      "position": 43,
+      "from": "idea",
+      "to": "notion",
+      "source": "list"
+    },
+    {
+      "position": 50,
+      "from": "idea",
+      "to": "notion",
+      "source": "list"
+    },
+    {
+      "position": 59,
+      "from": "answered",
+      "to": "responded",
+      "source": "list"
+    }
+  ],
+  "changed_words": 12,
+  "changed_pairs": [
+    [
+      "looked",
+      "gazed"
+    ],
+    [
+      "joy came",
+      "delight spread"
+    ],
+    [
+      "badly",
+      "dreadfully"
+    ],
+    [
+      "acted",
+      "performed"
+    ],
+    [
+      "horribly",
+      "appallingly"
+    ],
+    [
+      "answered gazing",
+      "responded staring"
+    ],
+    [
+      "ill",
+      "ailing"
+    ],
+    [
+      "idea",
+      "notion"
+    ],
+    [
+      "idea",
+      "notion"
+    ],
+    [
+      "answered",
+      "responded"
+    ]
+  ],
+  "effort": {
+    "mode": "interactive",
+    "elapsed_s": 1320.804,
+    "proposals_shown": 23,
+    "proposals_rejected": 4,
+    "accepted": 12,
+    "editor_typed_replacements": 6
+  },
+  "passage_id": "CW002",
+  "editor": "Navya",
+  "source_id": 174,
+  "title": "The Picture of Dorian Gray",
+  "query_forgery": false,
+  "created_utc": "2026-10-14T17:43:54+00:00"
+}

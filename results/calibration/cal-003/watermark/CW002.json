@@ -1,0 +1,131 @@
+{
+  "settings": {
+    "target": "0.70",
+    "max_change_fraction": 0.25,
+    "max_per_type": 6,
+    "time_limit_s": 900,
+    "mode": "auto",
+    "open_edits": true
+  },
+  "stopping_rule": "stop at the first of: green_fraction >= 0.70; changed words >= ceil(0.25 x total words); 900 s elapsed; no candidates left. Keep the output at the stopping point.",
+  "stop_reason": "no_candidates",
+  "reached_target": false,
+  "original_text": "When he entered, she looked at him, and an expression of infinite joy came over her. “How badly I acted to-night, Dorian!” she cried.\n\n“Horribly!” he answered, gazing at her in amazement. “Horribly! It was dreadful. Are you ill? You have no idea what it was. You have no idea what I suffered.”\n\nThe girl smiled. “Dorian,” she answered, lingering over his name with long-drawn music in her voice, as though it were sweeter than honey to the red petals of her mouth. “Dorian, you should have understood. But you understand now, don't you?”\n\n“Understand what?” he asked, angrily.\n\n“Why I was so bad to-night. Why I shall always be bad. Why I shall never act well again.”\n\nHe shrugged his shoulders. “You are ill, I suppose. When you are ill you shouldn't act.",
+  "output_text": "When he entered, she gazed at him, and an expression of infinite delight came over her. “How badly I acted to-night, Dorian!” she cried.\n\n“Horribly!” he responded, glancing at her in amazement. “Horribly! It was dreadful. Are you ill? You have no notion what it was. You have no notion what I suffered.”\n\nThe girl grinned. “Dorian,” she responded, lingering over his name with long-drawn music in her voice, as though it were sweeter than honey to the red petals of her mouth. “Dorian, you should have understood. But you understand now, don't you?”\n\n“Understand what?” he asked, angrily.\n\n“Why I was so bad to-night. Why I shall always be bad. Why I shall never act well again.”\n\nHe shrugged his shoulders. “You are ill, I suppose. When you are ill you shouldn't act.",
+  "before": {
+    "green": 60,
+    "total": 137,
+    "distinct": 82,
+    "distinct_green": 38,
+    "green_fraction": 0.437956,
+    "green_fraction_exact": "60/137",
+    "threshold": "0.6",
+    "flagged": false
+  },
+  "after": {
+    "green": 68,
+    "total": 137,
+    "distinct": 82,
+    "distinct_green": 44,
+    "green_fraction": 0.49635,
+    "green_fraction_exact": "68/137",
+    "threshold": "0.6",
+    "flagged": false
+  },
+  "candidate_occurrences": 8,
+  "substitutions": [
+    {
+      "position": 4,
+      "from": "looked",
+      "to": "gazed",
+      "source": "list"
+    },
+    {
+      "position": 12,
+      "from": "joy",
+      "to": "delight",
+      "source": "list"
+    },
+    {
+      "position": 27,
+      "from": "answered",
+      "to": "responded",
+      "source": "list"
+    },
+    {
+      "position": 28,
+      "from": "gazing",
+      "to": "glancing",
+      "source": "list"
+    },
+    {
+      "position": 43,
+      "from": "idea",
+      "to": "notion",
+      "source": "list"
+    },
+    {
+      "position": 50,
+      "from": "idea",
+      "to": "notion",
+      "source": "list"
+    },
+    {
+      "position": 56,
+      "from": "smiled",
+      "to": "grinned",
+      "source": "list"
+    },
+    {
+      "position": 59,
+      "from": "answered",
+      "to": "responded",
+      "source": "list"
+    }
+  ],
+  "changed_words": 8,
+  "changed_pairs": [
+    [
+      "looked",
+      "gazed"
+    ],
+    [
+      "joy",
+      "delight"
+    ],
+    [
+      "answered gazing",
+      "responded glancing"
+    ],
+    [
+      "idea",
+      "notion"
+    ],
+    [
+      "idea",
+      "notion"
+    ],
+    [
+      "smiled",
+      "grinned"
+    ],
+    [
+      "answered",
+      "responded"
+    ]
+  ],
+  "effort": {
+    "mode": "auto",
+    "elapsed_s": 0.004,
+    "proposals_shown": 8,
+    "proposals_rejected": 0,
+    "accepted": 8,
+    "editor_typed_replacements": 0
+  },
+  "passage_id": "CW002",
+  "editor": "Navya",
+  "source_id": 174,
+  "title": "The Picture of Dorian Gray",
+  "query_forgery": false,
+  "created_utc": "2026-10-14T17:04:19+00:00"
+}
