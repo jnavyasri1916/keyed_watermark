@@ -1,0 +1,135 @@
+{
+  "settings": {
+    "target": "0.70",
+    "max_change_fraction": 0.25,
+    "max_per_type": 6,
+    "time_limit_s": 900,
+    "mode": "auto",
+    "open_edits": true
+  },
+  "stopping_rule": "stop at the first of: green_fraction >= 0.70; changed words >= ceil(0.25 x total words); 900 s elapsed; no candidates left. Keep the output at the stopping point.",
+  "stop_reason": "no_candidates",
+  "reached_target": false,
+  "original_text": "“She always declares she will never marry, which, of course, means just nothing at all. But I have no idea that she has yet ever seen a man she cared for. It would not be a bad thing for her to be very much in love with a proper object. I should like to see Emma in love, and in some doubt of a return; it would do her good. But there is nobody hereabouts to attach her; and she goes so seldom from home.”\n\n“There does, indeed, seem as little to tempt her to break her resolution at present,” said Mrs. Weston, “as can well be; and while she is so happy at Hartfield, I cannot wish her to be forming any attachment which would be creating such difficulties on poor Mr. Woodhouse's account. I do not recommend matrimony at present to Emma, though I mean no slight to the state, I assure you.”\n\nEmma could not feel a doubt of having given Harriet's fancy a proper direction and raised the gratitude of her young vanity to a very good purpose, for she found her decidedly more sensible than before of Mr.",
+  "output_text": "“She always declares she will never marry, which, of course, means just nothing at all. But I have no notion that she has yet ever seen a man she cared for. It would not be a bad thing for her to be very much in love with a proper object. I should like to behold Emma in love, and in some doubt of a return; it would do her fine. But there is nobody hereabouts to attach her; and she goes so seldom from home.”\n\n“There does, truly, seem as little to tempt her to break her resolution at present,” said Mrs. Weston, “as can well be; and while she is so happy at Hartfield, I cannot want her to be forming any attachment which would be creating such difficulties on bad Mr. Woodhouse's account. I do not recommend matrimony at present to Emma, though I mean no slight to the state, I assure you.”\n\nEmma could not sense a doubt of having given Harriet's fancy a proper direction and raised the gratitude of her young vanity to a very fine purpose, for she found her decidedly more sensible than before of Mr.",
+  "before": {
+    "green": 96,
+    "total": 193,
+    "distinct": 120,
+    "distinct_green": 60,
+    "green_fraction": 0.497409,
+    "green_fraction_exact": "96/193",
+    "threshold": "0.6",
+    "flagged": false
+  },
+  "after": {
+    "green": 104,
+    "total": 193,
+    "distinct": 119,
+    "distinct_green": 66,
+    "green_fraction": 0.53886,
+    "green_fraction_exact": "104/193",
+    "threshold": "0.6",
+    "flagged": false
+  },
+  "candidate_occurrences": 8,
+  "substitutions": [
+    {
+      "position": 19,
+      "from": "idea",
+      "to": "notion",
+      "source": "list"
+    },
+    {
+      "position": 54,
+      "from": "see",
+      "to": "behold",
+      "source": "list"
+    },
+    {
+      "position": 69,
+      "from": "good",
+      "to": "fine",
+      "source": "list"
+    },
+    {
+      "position": 87,
+      "from": "indeed",
+      "to": "truly",
+      "source": "list"
+    },
+    {
+      "position": 117,
+      "from": "wish",
+      "to": "want",
+      "source": "list"
+    },
+    {
+      "position": 131,
+      "from": "poor",
+      "to": "bad",
+      "source": "list"
+    },
+    {
+      "position": 158,
+      "from": "feel",
+      "to": "sense",
+      "source": "list"
+    },
+    {
+      "position": 180,
+      "from": "good",
+      "to": "fine",
+      "source": "list"
+    }
+  ],
+  "changed_words": 8,
+  "changed_pairs": [
+    [
+      "idea",
+      "notion"
+    ],
+    [
+      "see",
+      "behold"
+    ],
+    [
+      "good",
+      "fine"
+    ],
+    [
+      "indeed",
+      "truly"
+    ],
+    [
+      "wish",
+      "want"
+    ],
+    [
+      "poor",
+      "bad"
+    ],
+    [
+      "feel",
+      "sense"
+    ],
+    [
+      "good",
+      "fine"
+    ]
+  ],
+  "effort": {
+    "mode": "auto",
+    "elapsed_s": 0.01,
+    "proposals_shown": 8,
+    "proposals_rejected": 0,
+    "accepted": 8,
+    "editor_typed_replacements": 0
+  },
+  "passage_id": "CW003",
+  "editor": "Navya",
+  "source_id": 158,
+  "title": "Emma",
+  "query_forgery": false,
+  "created_utc": "2026-10-14T17:02:58+00:00"
+}

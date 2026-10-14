@@ -1,0 +1,151 @@
+id,set,collection,length_group,source_id,title,total_words,distinct_words,green,green_fraction,green_fraction_exact,repetition_ratio,effective_words,flagged
+CU001,calibration,unmarked,short,2814,Dubliners,93,59,49,0.526882,49/93,1.5763,35.89,False
+CU002,calibration,unmarked,medium,64317,The Great Gatsby,150,99,90,0.6,3/5,1.5152,56.53,False
+CU003,calibration,unmarked,long,1342,Pride and Prejudice,309,192,175,0.566343,175/309,1.6094,76.81,False
+CU004,calibration,unmarked,short,84,Frankenstein,63,49,35,0.555556,5/9,1.2857,34.51,False
+CU005,calibration,unmarked,medium,768,Wuthering Heights,177,124,109,0.615819,109/177,1.4274,60.36,True
+CU006,calibration,unmarked,long,43,The Strange Case of Dr Jekyll and Mr Hyde,386,214,220,0.569948,110/193,1.8037,78.58,False
+CU007,calibration,unmarked,short,205,Walden,64,48,35,0.546875,35/64,1.3333,37.24,False
+CU008,calibration,unmarked,medium,35,The Time Machine,157,101,85,0.541401,85/157,1.5545,41.85,False
+CU009,calibration,unmarked,long,76,Adventures of Huckleberry Finn,320,159,159,0.496875,159/320,2.0126,53.11,False
+CU010,calibration,unmarked,short,16,Peter Pan,88,65,38,0.431818,19/44,1.3538,49.64,False
+CU011,calibration,unmarked,medium,174,The Picture of Dorian Gray,140,109,64,0.457143,16/35,1.2844,77.17,False
+CU012,calibration,unmarked,long,158,Emma,229,139,120,0.524017,120/229,1.6475,84.99,False
+CU013,calibration,unmarked,short,1661,The Adventures of Sherlock Holmes,80,59,41,0.5125,41/80,1.3559,42.11,False
+CU014,calibration,unmarked,medium,4300,Ulysses,148,109,74,0.5,1/2,1.3578,65.58,False
+CU015,calibration,unmarked,long,2814,Dubliners,251,143,141,0.561753,141/251,1.7552,77.88,False
+CU016,calibration,unmarked,short,64317,The Great Gatsby,99,81,58,0.585859,58/99,1.2222,62.43,False
+CU017,calibration,unmarked,medium,1342,Pride and Prejudice,173,103,94,0.543353,94/173,1.6796,59.74,False
+CU018,calibration,unmarked,long,84,Frankenstein,265,156,154,0.581132,154/265,1.6987,69.32,False
+CU019,calibration,unmarked,short,768,Wuthering Heights,95,68,41,0.431579,41/95,1.3971,26.31,False
+CU020,calibration,unmarked,medium,43,The Strange Case of Dr Jekyll and Mr Hyde,136,85,81,0.595588,81/136,1.6,39.52,False
+CU021,calibration,unmarked,long,205,Walden,234,146,134,0.57265,67/117,1.6027,68.79,False
+CU022,calibration,unmarked,short,35,The Time Machine,89,67,53,0.595506,53/89,1.3284,48.6,False
+CU023,calibration,unmarked,medium,76,Adventures of Huckleberry Finn,175,100,97,0.554286,97/175,1.75,47.93,False
+CU024,calibration,unmarked,long,16,Peter Pan,213,117,113,0.530516,113/213,1.8205,75.24,False
+CU025,calibration,unmarked,short,174,The Picture of Dorian Gray,64,52,33,0.515625,33/64,1.2308,42.67,False
+CU026,calibration,unmarked,medium,158,Emma,199,130,109,0.547739,109/199,1.5308,66.56,False
+CU027,calibration,unmarked,long,1661,The Adventures of Sherlock Holmes,373,208,222,0.595174,222/373,1.7933,77.6,False
+CU028,calibration,unmarked,short,4300,Ulysses,82,57,53,0.646341,53/82,1.4386,38.2,True
+CU029,calibration,unmarked,medium,2814,Dubliners,165,116,81,0.490909,27/55,1.4224,51.27,False
+CU030,calibration,unmarked,long,64317,The Great Gatsby,275,158,141,0.512727,141/275,1.7405,79.19,False
+CU031,calibration,unmarked,short,1342,Pride and Prejudice,97,74,48,0.494845,48/97,1.3108,52.56,False
+CU032,calibration,unmarked,medium,84,Frankenstein,176,118,107,0.607955,107/176,1.4915,62.45,True
+CU033,calibration,unmarked,long,768,Wuthering Heights,295,181,174,0.589831,174/295,1.6298,73.19,False
+CU034,calibration,unmarked,short,43,The Strange Case of Dr Jekyll and Mr Hyde,73,57,48,0.657534,48/73,1.2807,37.27,True
+CU035,calibration,unmarked,medium,205,Walden,150,105,73,0.486667,73/150,1.4286,77.59,False
+CU036,calibration,unmarked,long,35,The Time Machine,230,139,129,0.56087,129/230,1.6547,60.39,False
+CU037,calibration,unmarked,short,76,Adventures of Huckleberry Finn,61,45,36,0.590164,36/61,1.3556,27.98,False
+CU038,calibration,unmarked,medium,16,Peter Pan,137,99,72,0.525547,72/137,1.3838,56.03,False
+CU039,calibration,unmarked,long,174,The Picture of Dorian Gray,266,154,143,0.537594,143/266,1.7273,74.95,False
+CU040,calibration,unmarked,short,158,Emma,48,41,25,0.520833,25/48,1.1707,36.0,False
+CU041,calibration,unmarked,medium,1661,The Adventures of Sherlock Holmes,192,126,105,0.546875,35/64,1.5238,64.67,False
+CU042,calibration,unmarked,long,4300,Ulysses,287,195,163,0.567944,163/287,1.4718,90.81,False
+CU043,calibration,unmarked,short,2814,Dubliners,57,42,37,0.649123,37/57,1.3571,30.36,True
+CU044,calibration,unmarked,medium,64317,The Great Gatsby,159,116,87,0.54717,29/53,1.3707,62.73,False
+CU045,calibration,unmarked,long,1342,Pride and Prejudice,246,145,145,0.589431,145/246,1.6966,58.41,False
+CU046,calibration,unmarked,short,84,Frankenstein,88,65,54,0.613636,27/44,1.3538,40.33,True
+CU047,calibration,unmarked,medium,768,Wuthering Heights,194,139,105,0.541237,105/194,1.3957,80.42,False
+CU048,calibration,unmarked,long,43,The Strange Case of Dr Jekyll and Mr Hyde,372,223,223,0.599462,223/372,1.6682,77.05,False
+CU049,calibration,unmarked,short,205,Walden,34,32,24,0.705882,12/17,1.0625,30.42,True
+CU050,calibration,unmarked,medium,35,The Time Machine,118,79,79,0.669492,79/118,1.4937,31.5,True
+CU051,calibration,unmarked,long,76,Adventures of Huckleberry Finn,325,152,183,0.563077,183/325,2.1382,53.37,False
+CU052,calibration,unmarked,short,16,Peter Pan,89,64,51,0.573034,51/89,1.3906,43.28,False
+CU053,calibration,unmarked,medium,174,The Picture of Dorian Gray,172,122,86,0.5,1/2,1.4098,72.87,False
+CU054,calibration,unmarked,long,158,Emma,350,181,181,0.517143,181/350,1.9337,78.43,False
+CU055,calibration,unmarked,short,1661,The Adventures of Sherlock Holmes,78,62,40,0.512821,20/39,1.2581,49.06,False
+CU056,calibration,unmarked,medium,4300,Ulysses,175,103,104,0.594286,104/175,1.699,45.78,False
+CU057,calibration,unmarked,long,2814,Dubliners,268,137,151,0.563433,151/268,1.9562,57.46,False
+CU058,calibration,unmarked,short,64317,The Great Gatsby,96,70,55,0.572917,55/96,1.3714,32.68,False
+CU059,calibration,unmarked,medium,1342,Pride and Prejudice,183,120,94,0.513661,94/183,1.525,62.83,False
+CU060,calibration,unmarked,long,84,Frankenstein,344,199,191,0.555233,191/344,1.7286,81.27,False
+CU061,calibration,unmarked,short,768,Wuthering Heights,65,56,39,0.6,3/5,1.1607,46.43,False
+CU062,calibration,unmarked,medium,43,The Strange Case of Dr Jekyll and Mr Hyde,130,85,80,0.615385,8/13,1.5294,42.04,True
+CU063,calibration,unmarked,long,205,Walden,367,189,188,0.512262,188/367,1.9418,82.48,False
+CU064,calibration,unmarked,short,35,The Time Machine,82,61,49,0.597561,49/82,1.3443,40.51,False
+CU065,calibration,unmarked,medium,76,Adventures of Huckleberry Finn,156,106,75,0.480769,25/52,1.4717,67.6,False
+CU066,calibration,unmarked,long,16,Peter Pan,218,126,125,0.573394,125/218,1.7302,69.08,False
+CU067,calibration,unmarked,short,174,The Picture of Dorian Gray,92,67,46,0.5,1/2,1.3731,45.51,False
+CU068,calibration,unmarked,medium,158,Emma,187,115,110,0.588235,10/17,1.6261,64.64,False
+CU069,calibration,unmarked,long,1661,The Adventures of Sherlock Holmes,285,160,150,0.526316,10/19,1.7812,77.58,False
+CU070,calibration,unmarked,short,4300,Ulysses,61,39,35,0.57377,35/61,1.5641,22.83,False
+CU071,calibration,unmarked,medium,2814,Dubliners,171,120,98,0.573099,98/171,1.425,77.15,False
+CU072,calibration,unmarked,long,64317,The Great Gatsby,219,136,118,0.538813,118/219,1.6103,80.07,False
+CU073,calibration,unmarked,short,1342,Pride and Prejudice,62,49,27,0.435484,27/62,1.2653,36.26,False
+CU074,calibration,unmarked,medium,84,Frankenstein,186,121,93,0.5,1/2,1.5372,59.65,False
+CU075,calibration,unmarked,long,768,Wuthering Heights,323,169,177,0.547988,177/323,1.9112,63.58,False
+CU076,calibration,unmarked,short,43,The Strange Case of Dr Jekyll and Mr Hyde,88,57,60,0.681818,15/22,1.5439,18.35,True
+CU077,calibration,unmarked,medium,205,Walden,123,87,71,0.577236,71/123,1.4138,61.25,False
+CU078,calibration,unmarked,long,35,The Time Machine,219,128,135,0.616438,45/73,1.7109,43.96,True
+CU079,calibration,unmarked,short,76,Adventures of Huckleberry Finn,61,45,37,0.606557,37/61,1.3556,30.25,True
+CU080,calibration,unmarked,medium,16,Peter Pan,136,95,75,0.551471,75/136,1.4316,67.5,False
+CU081,calibration,unmarked,long,174,The Picture of Dorian Gray,320,189,173,0.540625,173/320,1.6931,97.34,False
+CU082,calibration,unmarked,short,158,Emma,91,64,56,0.615385,8/13,1.4219,37.81,True
+CU083,calibration,unmarked,medium,1661,The Adventures of Sherlock Holmes,134,90,78,0.58209,39/67,1.4889,55.76,False
+CU084,calibration,unmarked,long,4300,Ulysses,290,195,159,0.548276,159/290,1.4872,100.12,False
+CU085,calibration,unmarked,short,2814,Dubliners,67,53,37,0.552239,37/67,1.2642,39.73,False
+CU086,calibration,unmarked,medium,64317,The Great Gatsby,181,104,102,0.563536,102/181,1.7404,50.79,False
+CU087,calibration,unmarked,long,1342,Pride and Prejudice,322,178,161,0.5,1/2,1.809,91.76,False
+CU088,calibration,unmarked,short,84,Frankenstein,61,46,37,0.606557,37/61,1.3261,32.36,True
+CU089,calibration,unmarked,medium,768,Wuthering Heights,175,105,88,0.502857,88/175,1.6667,53.82,False
+CU090,calibration,unmarked,long,43,The Strange Case of Dr Jekyll and Mr Hyde,347,206,203,0.585014,203/347,1.6845,56.08,False
+CU091,calibration,unmarked,short,205,Walden,94,66,59,0.62766,59/94,1.4242,45.08,True
+CU092,calibration,unmarked,medium,35,The Time Machine,180,113,99,0.55,11/20,1.5929,49.85,False
+CU093,calibration,unmarked,long,76,Adventures of Huckleberry Finn,260,135,134,0.515385,67/130,1.9259,69.55,False
+CU094,calibration,unmarked,short,16,Peter Pan,99,70,53,0.535354,53/99,1.4143,50.26,False
+CU095,calibration,unmarked,medium,174,The Picture of Dorian Gray,125,81,74,0.592,74/125,1.5432,50.57,False
+CU096,calibration,unmarked,long,158,Emma,388,169,209,0.53866,209/388,2.2959,82.35,False
+CU097,calibration,unmarked,short,1661,The Adventures of Sherlock Holmes,79,57,44,0.556962,44/79,1.386,41.33,False
+CU098,calibration,unmarked,medium,4300,Ulysses,131,96,69,0.526718,69/131,1.3646,51.85,False
+CU099,calibration,unmarked,long,2814,Dubliners,229,123,122,0.532751,122/229,1.8618,61.91,False
+CU100,calibration,unmarked,short,64317,The Great Gatsby,92,71,45,0.48913,45/92,1.2958,48.64,False
+CU101,calibration,unmarked,medium,1342,Pride and Prejudice,165,101,84,0.509091,28/55,1.6337,65.6,False
+CU102,calibration,unmarked,long,84,Frankenstein,289,159,180,0.622837,180/289,1.8176,63.42,True
+CU103,calibration,unmarked,short,768,Wuthering Heights,79,61,41,0.518987,41/79,1.2951,43.04,False
+CU104,calibration,unmarked,medium,43,The Strange Case of Dr Jekyll and Mr Hyde,193,123,102,0.528497,102/193,1.5691,57.22,False
+CU105,calibration,unmarked,long,205,Walden,260,143,163,0.626923,163/260,1.8182,57.68,True
+CU106,calibration,unmarked,short,35,The Time Machine,54,45,27,0.5,1/2,1.2,32.4,False
+CU107,calibration,unmarked,medium,76,Adventures of Huckleberry Finn,124,83,67,0.540323,67/124,1.494,58.69,False
+CU108,calibration,unmarked,long,16,Peter Pan,283,148,157,0.55477,157/283,1.9122,74.78,False
+CU109,calibration,unmarked,short,174,The Picture of Dorian Gray,87,67,41,0.471264,41/87,1.2985,48.83,False
+CU110,calibration,unmarked,medium,158,Emma,136,93,82,0.602941,41/68,1.4624,60.84,True
+CU111,calibration,unmarked,long,1661,The Adventures of Sherlock Holmes,209,121,95,0.454545,5/11,1.7273,56.36,False
+CU112,calibration,unmarked,short,4300,Ulysses,58,47,31,0.534483,31/58,1.234,39.12,False
+CU113,calibration,unmarked,medium,2814,Dubliners,147,99,78,0.530612,26/49,1.4848,55.27,False
+CU114,calibration,unmarked,long,64317,The Great Gatsby,210,132,118,0.561905,59/105,1.5909,66.02,False
+CU115,calibration,unmarked,short,1342,Pride and Prejudice,83,64,43,0.518072,43/83,1.2969,51.8,False
+CU116,calibration,unmarked,medium,84,Frankenstein,133,82,69,0.518797,69/133,1.622,45.95,False
+CU117,calibration,unmarked,long,768,Wuthering Heights,367,234,207,0.564033,207/367,1.5684,97.11,False
+CU118,calibration,unmarked,short,43,The Strange Case of Dr Jekyll and Mr Hyde,59,41,34,0.576271,34/59,1.439,29.25,False
+CU119,calibration,unmarked,medium,205,Walden,174,117,100,0.574713,50/87,1.4872,58.9,False
+CU120,calibration,unmarked,long,35,The Time Machine,378,216,241,0.637566,241/378,1.75,53.68,True
+CU121,calibration,unmarked,short,76,Adventures of Huckleberry Finn,58,50,26,0.448276,13/29,1.16,44.26,False
+CU122,calibration,unmarked,medium,16,Peter Pan,180,118,82,0.455556,41/90,1.5254,77.14,False
+CU123,calibration,unmarked,long,174,The Picture of Dorian Gray,330,207,190,0.575758,19/33,1.5942,104.71,False
+CU124,calibration,unmarked,short,158,Emma,50,41,27,0.54,27/50,1.2195,32.05,False
+CU125,calibration,unmarked,medium,1661,The Adventures of Sherlock Holmes,169,108,79,0.467456,79/169,1.5648,61.95,False
+CU126,calibration,unmarked,long,4300,Ulysses,320,178,157,0.490625,157/320,1.7978,99.22,False
+CU127,calibration,unmarked,short,2814,Dubliners,46,38,27,0.586957,27/46,1.2105,34.13,False
+CU128,calibration,unmarked,medium,64317,The Great Gatsby,168,117,91,0.541667,13/24,1.4359,77.97,False
+CU129,calibration,unmarked,long,1342,Pride and Prejudice,330,178,181,0.548485,181/330,1.8539,69.45,False
+CU130,calibration,unmarked,short,84,Frankenstein,87,62,60,0.689655,20/29,1.4032,34.88,True
+CU131,calibration,unmarked,medium,768,Wuthering Heights,169,125,92,0.544379,92/169,1.352,74.18,False
+CU132,calibration,unmarked,long,43,The Strange Case of Dr Jekyll and Mr Hyde,340,204,207,0.608824,207/340,1.6667,58.09,True
+CU133,calibration,unmarked,short,205,Walden,81,59,49,0.604938,49/81,1.3729,37.92,True
+CU134,calibration,unmarked,medium,35,The Time Machine,168,103,101,0.60119,101/168,1.6311,51.5,True
+CU135,calibration,unmarked,long,76,Adventures of Huckleberry Finn,355,170,206,0.580282,206/355,2.0882,47.97,False
+CU136,calibration,unmarked,short,16,Peter Pan,81,58,46,0.567901,46/81,1.3966,45.88,False
+CU137,calibration,unmarked,medium,174,The Picture of Dorian Gray,130,92,71,0.546154,71/130,1.413,65.5,False
+CU138,calibration,unmarked,long,158,Emma,348,189,192,0.551724,16/29,1.8413,87.88,False
+CU139,calibration,unmarked,short,1661,The Adventures of Sherlock Holmes,71,59,32,0.450704,32/71,1.2034,47.11,False
+CU140,calibration,unmarked,medium,4300,Ulysses,158,110,88,0.556962,44/79,1.4364,63.04,False
+CU141,calibration,unmarked,long,2814,Dubliners,210,116,123,0.585714,41/70,1.8103,37.25,False
+CU142,calibration,unmarked,short,64317,The Great Gatsby,76,56,36,0.473684,9/19,1.3571,37.03,False
+CU143,calibration,unmarked,medium,1342,Pride and Prejudice,125,77,65,0.52,13/25,1.6234,47.78,False
+CU144,calibration,unmarked,long,84,Frankenstein,321,185,191,0.595016,191/321,1.7351,57.34,False
+CU145,calibration,unmarked,short,768,Wuthering Heights,56,46,29,0.517857,29/56,1.2174,38.24,False
+CU146,calibration,unmarked,medium,43,The Strange Case of Dr Jekyll and Mr Hyde,160,100,80,0.5,1/2,1.6,54.24,False
+CU147,calibration,unmarked,long,205,Walden,393,224,231,0.587786,77/131,1.7545,66.6,False
+CU148,calibration,unmarked,short,35,The Time Machine,96,73,60,0.625,5/8,1.3151,50.09,True
+CU149,calibration,unmarked,medium,76,Adventures of Huckleberry Finn,187,117,102,0.545455,6/11,1.5983,55.42,False
+CU150,calibration,unmarked,long,16,Peter Pan,326,160,191,0.58589,191/326,2.0375,78.49,False
