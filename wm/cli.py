@@ -42,6 +42,7 @@ def main(argv=None) -> int:
     s = sub.add_parser("calibrate", help="score calibration passages, watermark the 5, sweep thresholds")
     s.add_argument("--label")
     s.add_argument("--editor", default="automated", help="name of the person editing (interactive mode)")
+    s.add_argument("--resume", action="store_true", help="continue an unfinished run (needs --label)")
 
     s = sub.add_parser("freeze", help="fix threshold + watermark settings before evaluation")
     s.add_argument("--threshold", required=True)
@@ -52,6 +53,7 @@ def main(argv=None) -> int:
     s = sub.add_parser("evaluate", help="run the frozen settings on the evaluation passages")
     s.add_argument("--label", default="eval-v1")
     s.add_argument("--editor", default="automated")
+    s.add_argument("--resume", action="store_true", help="continue an unfinished evaluation run")
 
     for name in ("review-pack", "review"):
         s = sub.add_parser(name, help="blind quality-check packet" if name == "review-pack"
@@ -118,13 +120,13 @@ def main(argv=None) -> int:
                                               "changed_words", "substitutions")}, indent=2))
     elif a.cmd == "calibrate":
         from .experiments import calibrate
-        calibrate(a.label, a.editor)
+        calibrate(a.label, a.editor, resume=a.resume)
     elif a.cmd == "freeze":
         from .experiments import freeze
         freeze(a.threshold, a.calibration_run, a.reason, a.force)
     elif a.cmd == "evaluate":
         from .experiments import evaluate
-        evaluate(a.label, a.editor)
+        evaluate(a.label, a.editor, resume=a.resume)
     elif a.cmd == "review-pack":
         from .review import pack
         pack(a.phase, a.run)

@@ -61,12 +61,31 @@ def next_label(base: Path, prefix: str) -> str:
     return f"{prefix}-{(max(nums) + 1) if nums else 1:03d}"
 
 
-def new_run_dir(base: Path, label: str) -> Path:
+def new_run_dir(base: Path, label: str, resume: bool = False) -> Path:
     d = base / label
     if d.exists():
-        raise FileExistsError(f"{d} already exists; results are never overwritten. Pick a new --label.")
+        if resume:
+            if (d / "run.json").exists():
+                raise FileExistsError(f"{d} is already complete; nothing to resume.")
+            return d
+        raise FileExistsError(f"{d} already exists; results are never overwritten. Pick a new --label, "
+                              "or add --resume to continue an unfinished run.")
+    if resume:
+        raise FileNotFoundError(f"{d} does not exist; nothing to resume.")
     d.mkdir(parents=True)
     return d
+
+
+def check_resume_settings(d: Path, current: dict) -> None:
+    """Record the settings when a run starts; on resume, refuse if they changed."""
+    f = d / "run_settings.json"
+    if f.exists():
+        old = json.loads(f.read_text())
+        if old != current:
+            raise RuntimeError(f"Settings changed since {d.name} started; cannot resume. "
+                               f"Started with {old}, now {current}.")
+    else:
+        write_json(f, current)
 
 
 def write_json(path: Path, obj) -> None:
@@ -103,18 +122,25 @@ def write_csv(path: Path, rows: list[dict]) -> None:
 def run_watermarking(passages, key, synonyms, settings, threshold, out_dir: Path, editor: str) -> list[dict]:
     out_dir.mkdir(parents=True, exist_ok=True)
     rows = []
-    for p in passages:
-        if settings.mode == "interactive":
-            print(f"\n=== {p['id']} ({p['title']}) ===")
-        rec = watermark(p["text"], key, synonyms, settings, threshold)
-        rec.update({"passage_id": p["id"], "editor": editor, "source_id": p["source_id"],
-                    "title": p["title"], "query_forgery": p.get("query_forgery", False),
-                    "created_utc": now()})
-        write_json(out_dir / f"{p['id']}.json", rec)
-        (out_dir / f"{p['id']}.original.txt").write_text(rec["original_text"], encoding="utf-8")
-        (out_dir / f"{p['id']}.watermarked.txt").write_text(rec["output_text"], encoding="utf-8")
+    for k, p in enumerate(passages, 1):
+        saved = out_dir / f"{p['id']}.json"
+        if saved.exists():  # finished in an earlier session (resume)
+            rec = json.loads(saved.read_text(encoding="utf-8"))
+            print(f"{p['id']}: already done, skipping")
+        else:
+            if settings.mode == "interactive":
+                print(f"\n=== {p['id']} ({p['title']}) — passage {k} of {len(passages)} ===")
+            rec = watermark(p["text"], key, synonyms, settings, threshold)
+            rec.update({"passage_id": p["id"], "editor": editor, "source_id": p["source_id"],
+                        "title": p["title"], "query_forgery": p.get("query_forgery", False),
+                        "created_utc": now()})
+            (out_dir / f"{p['id']}.original.txt").write_text(rec["original_text"], encoding="utf-8")
+            (out_dir / f"{p['id']}.watermarked.txt").write_text(rec["output_text"], encoding="utf-8")
+            write_json(saved, rec)  # written last: its presence means "passage finished"
+            if settings.mode == "interactive" and k < len(passages):
+                print(f"\n{p['id']} saved. You can stop here (Ctrl+C) and continue later with --resume.")
         rows.append({
-            "id": p["id"], "editor": editor, "query_forgery": rec["query_forgery"],
+            "id": p["id"], "editor": rec["editor"], "query_forgery": rec["query_forgery"],
             "total_words": rec["before"]["total"],
             "score_before": rec["before"]["green_fraction"],
             "flagged_before": rec["before"]["flagged"],
@@ -157,7 +183,8 @@ def _settings_fingerprint(key, synonyms_path=DEFAULT_SYNONYMS, passages_path=PAS
 
 
 # ---------------------------------------------------------------- calibrate
-def calibrate(label: str | None = None, editor: str = "automated", key_path=DEFAULT_KEY_PATH) -> Path:
+def calibrate(label: str | None = None, editor: str = "automated", key_path=DEFAULT_KEY_PATH,
+              resume: bool = False) -> Path:
     if FROZEN_SETTINGS.exists():
         print("NOTE: settings are already frozen; this calibration run is recorded but "
               "cannot change the frozen settings without `freeze --force`.")
@@ -171,8 +198,12 @@ def calibrate(label: str | None = None, editor: str = "automated", key_path=DEFA
     cw = [p for p in passages if p["set"] == "calibration" and p["collection"] == "watermark"]
 
     base = RESULTS / "calibration"
+    if resume and not label:
+        raise ValueError("--resume needs --label, e.g. --label cal-005 --resume")
     label = label or next_label(base, "cal")
-    d = new_run_dir(base, label)
+    d = new_run_dir(base, label, resume)
+    check_resume_settings(d, {"candidate_settings": cfg, "editor": editor,
+                              **_settings_fingerprint(key)})
 
     unmarked = score_rows(cu, key, working)
     write_csv(d / "unmarked_scores.csv", unmarked)
@@ -254,7 +285,8 @@ def load_frozen(key) -> dict:
 
 
 # ---------------------------------------------------------------- evaluate
-def evaluate(label: str = "eval-v1", editor: str = "automated", key_path=DEFAULT_KEY_PATH) -> Path:
+def evaluate(label: str = "eval-v1", editor: str = "automated", key_path=DEFAULT_KEY_PATH,
+             resume: bool = False) -> Path:
     key = load_key(key_path)
     frozen = load_frozen(key)
     synonyms = load_synonyms()
@@ -264,7 +296,8 @@ def evaluate(label: str = "eval-v1", editor: str = "automated", key_path=DEFAULT
     eu = [p for p in passages if p["set"] == "evaluation" and p["collection"] == "unmarked"]
     ew = [p for p in passages if p["set"] == "evaluation" and p["collection"] == "watermark"]
 
-    d = new_run_dir(RESULTS / "evaluation", label)
+    d = new_run_dir(RESULTS / "evaluation", label, resume)
+    check_resume_settings(d, {"frozen_settings": frozen, "editor": editor})
     unmarked = score_rows(eu, key, thr)
     write_csv(d / "unmarked_scores.csv", unmarked)
     originals = score_rows(ew, key, thr)

@@ -41,8 +41,7 @@ old, aged
 ancient, antique
 young, youthful
 new, fresh
-good, fine
-bad, poor
+bad -> poor
 happy, glad, cheerful
 sad, sorrowful, unhappy
 angry, furious, cross
@@ -174,7 +173,7 @@ woman, lady
 child, youngster
 boy, lad
 girl, lass
-friend, companion, comrade
+friend, companion
 home, abode
 room, chamber
 path, track, trail
@@ -315,16 +314,15 @@ give, offer
 allow, permit
 jump, leap
 shout, cry, yell
-see, behold, observe
+see, observe
 look, gaze, glance
 say, state, remark
 tell, inform
 speak, talk
-ask, inquire, enquire
+inquire, enquire
 answer, reply, respond
 think, believe, suppose
 know, understand
-feel, sense
 want, wish, desire
 love, adore
 hate, loathe, detest
@@ -332,7 +330,6 @@ begin, start, commence
 end, finish, conclude
 stop, halt, cease
 come, arrive
-go, depart, leave
 leave, quit, abandon
 walk, stroll, wander
 run, dash, race, hurry
@@ -376,7 +373,7 @@ smile, grin
 whisper, murmur, mutter
 explain, describe
 fear, dread
-hope, expect, trust
+hope, trust
 gather, collect
 throw, toss, hurl, fling
 pull, drag, tug
@@ -426,7 +423,7 @@ allowed, permitted
 shouted, cried, yelled
 house, dwelling
 said -> remarked, replied, answered, observed
-asked, inquired, enquired
+inquired, enquired
 answered, replied, responded
 told, informed
 spoke, talked
@@ -439,7 +436,7 @@ wanted, wished, desired
 liked, enjoyed
 loved, adored
 hated, loathed, detested
-began, started, commenced
+began, commenced
 ended, finished, concluded
 stopped, halted, ceased, paused
 came, arrived
@@ -452,7 +449,6 @@ fell, dropped, tumbled
 held, grasped, gripped, clutched
 took, seized, grabbed
 gave, handed, offered
-brought, fetched, carried
 kept, retained, preserved
 found, discovered
 lost, mislaid
@@ -483,7 +479,6 @@ watched, observed, regarded
 listened, hearkened
 cried, wept, sobbed
 laughed, chuckled
-smiled, grinned
 whispered, murmured, muttered
 explained, described
 feared, dreaded
@@ -493,7 +488,6 @@ threw, tossed, hurled, flung
 pulled, dragged, tugged
 pushed, shoved, thrust
 shook, trembled, shivered
-turned, twisted
 opened, unlocked
 closed, shut
 ate, dined
@@ -542,7 +536,7 @@ touched, brushed
 pointed, gestured
 
 # ---- verbs: -ing ----
-looking, gazing, glancing
+looking, gazing
 saying, stating, remarking
 speaking, talking
 thinking, believing, supposing

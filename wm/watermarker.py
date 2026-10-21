@@ -60,6 +60,7 @@ class WatermarkSettings:
     time_limit_s: float = 900.0     # 15 minutes
     mode: str = "auto"              # "auto" or "interactive"
     open_edits: bool = True         # interactive: editor may type own green words
+    protect_names: bool = True      # never offer names or parts of hyphenated words
 
     @classmethod
     def from_dict(cls, d: dict) -> "WatermarkSettings":
@@ -78,6 +79,8 @@ class WatermarkSettings:
             + ("; editor quits" if self.mode == "interactive" else "")
             + ("; interactive editors may type their own single green replacement words "
                "after the list runs out" if self.mode == "interactive" and self.open_edits else "")
+            + ("; names and parts of hyphenated words are never offered"
+               if self.protect_names else "")
             + ". Keep the output at the stopping point."
         )
 
@@ -95,6 +98,31 @@ def _context(toks, canon, i, alt, width=8):
     left = canon[toks[lo].start: toks[i].start]
     right = canon[toks[i].end: toks[hi - 1].end]
     return f"...{left}[{toks[i].surface} -> {match_case(toks[i].surface, alt)}]{right}..."
+
+
+_SENT_END = ".!?:;"
+_OPENERS = " \t\n\"'\u201c\u2018([\u2014\u2013-_"
+
+
+def protected_positions(canon: str, toks) -> set[int]:
+    """Token positions that should never be edited when protect_names is on:
+
+    * names: capitalized words that do not start a sentence (Hunter, Socrates);
+    * parts of hyphenated words (to-night, wine-cellar): replacing one half
+      alone produces nonsense.
+    """
+    out = set()
+    for i, t in enumerate(toks):
+        before = canon[t.start - 1: t.start]
+        after = canon[t.end: t.end + 1]
+        if before == "-" or after == "-":
+            out.add(i)
+            continue
+        if t.surface[:1].isupper() and t.norm != "i":
+            prev = canon[: t.start].rstrip(_OPENERS)
+            if prev and prev[-1] not in _SENT_END:
+                out.add(i)
+    return out
 
 
 def watermark(text, key, synonyms, settings: WatermarkSettings, threshold,
@@ -116,8 +144,11 @@ def watermark(text, key, synonyms, settings: WatermarkSettings, threshold,
         return color_cache[w]
 
     # candidate occurrences grouped by word type, in text order
+    protected = protected_positions(canon, toks) if settings.protect_names else set()
     by_type: dict[str, list[tuple[int, list[str]]]] = defaultdict(list)
     for i, t in enumerate(toks):
+        if i in protected:
+            continue
         if color(t.norm) == 0 and t.norm in synonyms:
             greens = [a for a in synonyms[t.norm] if color(a) == 1]
             if greens:
@@ -173,7 +204,8 @@ def watermark(text, key, synonyms, settings: WatermarkSettings, threshold,
                   "(Enter = keep, s = skip this word everywhere, q = finish).")
         open_by_type: dict[str, list[int]] = defaultdict(list)
         for i, t in enumerate(toks):
-            if (i not in replacements and color(t.norm) == 0 and t.norm not in STOPWORDS
+            if (i not in replacements and i not in protected
+                    and color(t.norm) == 0 and t.norm not in STOPWORDS
                     and t.norm.isalpha() and len(t.norm) > 2):
                 open_by_type[t.norm].append(i)
         open_order = [occs[r] for r in range(settings.max_per_type)

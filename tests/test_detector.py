@@ -142,6 +142,13 @@ class TestWatermarker(unittest.TestCase):
         self.assertTrue(all(s["to"] == green for s in rec["substitutions"]))
         self.assertEqual(rec["after"]["green"], len(rec["substitutions"]))
 
+    def test_protected_positions(self):
+        from wm.textproc import tokens
+        from wm.watermarker import protected_positions
+        canon, toks = tokens('He met Miss Hunter to-night. "Yes," said Holmes. The wine-cellar. Old wall.')
+        prot = {toks[i].surface for i in protected_positions(canon, toks)}
+        self.assertEqual(prot, {"Miss", "Hunter", "to", "night", "Holmes", "wine", "cellar"})
+
     def test_changed_word_count(self):
         self.assertEqual(changed_word_count("The big dog ran.", "the BIG dog ran!"), 0)
         self.assertEqual(changed_word_count("The big dog ran.", "The large dog ran."), 1)
