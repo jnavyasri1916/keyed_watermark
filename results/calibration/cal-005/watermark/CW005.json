@@ -1,0 +1,178 @@
+{
+  "settings": {
+    "target": "0.70",
+    "max_change_fraction": 0.25,
+    "max_per_type": 6,
+    "time_limit_s": 900,
+    "mode": "interactive",
+    "open_edits": true,
+    "protect_names": true
+  },
+  "stopping_rule": "stop at the first of: green_fraction >= 0.70; changed words >= ceil(0.25 x total words); 900 s elapsed; no candidates left; editor quits; interactive editors may type their own single green replacement words after the list runs out; names and parts of hyphenated words are never offered. Keep the output at the stopping point.",
+  "stop_reason": "no_candidates",
+  "reached_target": false,
+  "original_text": "—Whom do you suspect? he challenged.\n\n—Say that he is the spurned lover in the sonnets. Once spurned twice spurned. But the court wanton spurned him for a lord, his dearmylove.\n\nLove that dare not speak its name.\n\n—As an Englishman, you mean, John sturdy Eglinton put in, he loved a lord.\n\nOld wall where sudden lizards flash. At Charenton I watched them.\n\n—It seems so, Stephen said, when he wants to do for him, and for all other and singular uneared wombs, the holy office an ostler does for the stallion. Maybe, like Socrates, he had a midwife to mother as he had a shrew to wife. But she, the giglot wanton, did not break a bedvow. Two deeds are rank in that ghost's mind: a broken vow and the dullbrained yokel on whom her favour has declined, deceased husband's brother. Sweet Ann, I take it, was hot in the blood. Once a wooer, twice a wooer.\n\nStephen turned boldly in his chair.",
+  "output_text": "—Whom do you suspect? he demanded.\n\n—Imagine that he is the spurned lover in the sonnets. Once spurned twice spurned. But the court wanton spurned him for a lord, his dearmylove.\n\nLove that dare not speak its name.\n\n—As an Englishman, you mean, John sturdy Eglinton chimed in, he adored a lord.\n\nAncient wall where sudden lizards flash. At Charenton I watched them.\n\n—It seems so, Stephen said, when he wants to do for him, and for all other and singular uneared wombs, the holy office an ostler does for the stallion. Perhaps, like Socrates, he had a midwife to mother as he had a shrew to wife. But she, the giglot wanton, did not break a bedvow. Two crimes are rank in that ghost's mind: a broken vow and the dullbrained rustic on whom her love has declined, late husband's brother. Sweet Ann, I take it, was hot in the blood. Once a wooer, twice a wooer.\n\nStephen swung brazenly in his seat.",
+  "before": {
+    "green": 84,
+    "total": 164,
+    "distinct": 111,
+    "distinct_green": 57,
+    "green_fraction": 0.512195,
+    "green_fraction_exact": "21/41",
+    "threshold": "0.6",
+    "flagged": false
+  },
+  "after": {
+    "green": 97,
+    "total": 164,
+    "distinct": 110,
+    "distinct_green": 69,
+    "green_fraction": 0.591463,
+    "green_fraction_exact": "97/164",
+    "threshold": "0.6",
+    "flagged": false
+  },
+  "candidate_occurrences": 3,
+  "substitutions": [
+    {
+      "position": 5,
+      "from": "challenged",
+      "to": "demanded",
+      "source": "editor"
+    },
+    {
+      "position": 6,
+      "from": "Say",
+      "to": "Imagine",
+      "source": "editor"
+    },
+    {
+      "position": 46,
+      "from": "put",
+      "to": "chimed",
+      "source": "editor"
+    },
+    {
+      "position": 49,
+      "from": "loved",
+      "to": "adored",
+      "source": "list"
+    },
+    {
+      "position": 52,
+      "from": "Old",
+      "to": "Ancient",
+      "source": "editor"
+    },
+    {
+      "position": 92,
+      "from": "Maybe",
+      "to": "Perhaps",
+      "source": "list"
+    },
+    {
+      "position": 119,
+      "from": "deeds",
+      "to": "crimes",
+      "source": "editor"
+    },
+    {
+      "position": 132,
+      "from": "yokel",
+      "to": "rustic",
+      "source": "editor"
+    },
+    {
+      "position": 136,
+      "from": "favour",
+      "to": "love",
+      "source": "editor"
+    },
+    {
+      "position": 139,
+      "from": "deceased",
+      "to": "late",
+      "source": "editor"
+    },
+    {
+      "position": 159,
+      "from": "turned",
+      "to": "swung",
+      "source": "editor"
+    },
+    {
+      "position": 160,
+      "from": "boldly",
+      "to": "brazenly",
+      "source": "editor"
+    },
+    {
+      "position": 163,
+      "from": "chair",
+      "to": "seat",
+      "source": "editor"
+    }
+  ],
+  "changed_words": 13,
+  "changed_pairs": [
+    [
+      "challenged say",
+      "demanded imagine"
+    ],
+    [
+      "put",
+      "chimed"
+    ],
+    [
+      "loved",
+      "adored"
+    ],
+    [
+      "old",
+      "ancient"
+    ],
+    [
+      "maybe",
+      "perhaps"
+    ],
+    [
+      "deeds",
+      "crimes"
+    ],
+    [
+      "yokel",
+      "rustic"
+    ],
+    [
+      "favour",
+      "love"
+    ],
+    [
+      "deceased",
+      "late"
+    ],
+    [
+      "turned boldly",
+      "swung brazenly"
+    ],
+    [
+      "chair",
+      "seat"
+    ]
+  ],
+  "effort": {
+    "mode": "interactive",
+    "elapsed_s": 740.602,
+    "proposals_shown": 47,
+    "proposals_rejected": 23,
+    "accepted": 13,
+    "editor_typed_replacements": 11
+  },
+  "passage_id": "CW005",
+  "editor": "Navya",
+  "source_id": 4300,
+  "title": "Ulysses",
+  "query_forgery": false,
+  "created_utc": "2026-10-21T21:04:14+00:00"
+}

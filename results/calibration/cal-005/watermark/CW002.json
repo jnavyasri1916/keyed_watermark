@@ -1,0 +1,218 @@
+{
+  "settings": {
+    "target": "0.70",
+    "max_change_fraction": 0.25,
+    "max_per_type": 6,
+    "time_limit_s": 900,
+    "mode": "interactive",
+    "open_edits": true,
+    "protect_names": true
+  },
+  "stopping_rule": "stop at the first of: green_fraction >= 0.70; changed words >= ceil(0.25 x total words); 900 s elapsed; no candidates left; editor quits; interactive editors may type their own single green replacement words after the list runs out; names and parts of hyphenated words are never offered. Keep the output at the stopping point.",
+  "stop_reason": "no_candidates",
+  "reached_target": false,
+  "original_text": "When he entered, she looked at him, and an expression of infinite joy came over her. “How badly I acted to-night, Dorian!” she cried.\n\n“Horribly!” he answered, gazing at her in amazement. “Horribly! It was dreadful. Are you ill? You have no idea what it was. You have no idea what I suffered.”\n\nThe girl smiled. “Dorian,” she answered, lingering over his name with long-drawn music in her voice, as though it were sweeter than honey to the red petals of her mouth. “Dorian, you should have understood. But you understand now, don't you?”\n\n“Understand what?” he asked, angrily.\n\n“Why I was so bad to-night. Why I shall always be bad. Why I shall never act well again.”\n\nHe shrugged his shoulders. “You are ill, I suppose. When you are ill you shouldn't act.",
+  "output_text": "When he entered, she gazed at him, and an expression of infinite delight spread over her. “How dreadfully I played to-night, Dorian!” she cried.\n\n“Horribly!” he responded, staring at her in amazement. “Horribly! It was dreadful. Are you ailing? You have no notion what it was. You have no notion what I suffered.”\n\nThe girl brightened. “Dorian,” she responded, lingering over his name with long-drawn music in her voice, as if it were sweeter than honey to the red petals of her mouth. “Dorian, you should have understood. But you understand now, don't you?”\n\n“Understand what?” he asked, angrily.\n\n“Why I was so bad to-night. Why I shall forever be bad. Why I shall never play well again.”\n\nHe shrugged his shoulders. “You are ill, I expect. When you are ill you shouldn't appear.",
+  "before": {
+    "green": 60,
+    "total": 137,
+    "distinct": 82,
+    "distinct_green": 38,
+    "green_fraction": 0.437956,
+    "green_fraction_exact": "60/137",
+    "threshold": "0.6",
+    "flagged": false
+  },
+  "after": {
+    "green": 77,
+    "total": 137,
+    "distinct": 84,
+    "distinct_green": 53,
+    "green_fraction": 0.562044,
+    "green_fraction_exact": "77/137",
+    "threshold": "0.6",
+    "flagged": false
+  },
+  "candidate_occurrences": 6,
+  "substitutions": [
+    {
+      "position": 4,
+      "from": "looked",
+      "to": "gazed",
+      "source": "list"
+    },
+    {
+      "position": 12,
+      "from": "joy",
+      "to": "delight",
+      "source": "list"
+    },
+    {
+      "position": 13,
+      "from": "came",
+      "to": "spread",
+      "source": "editor"
+    },
+    {
+      "position": 17,
+      "from": "badly",
+      "to": "dreadfully",
+      "source": "editor"
+    },
+    {
+      "position": 19,
+      "from": "acted",
+      "to": "played",
+      "source": "editor"
+    },
+    {
+      "position": 27,
+      "from": "answered",
+      "to": "responded",
+      "source": "list"
+    },
+    {
+      "position": 28,
+      "from": "gazing",
+      "to": "staring",
+      "source": "editor"
+    },
+    {
+      "position": 39,
+      "from": "ill",
+      "to": "ailing",
+      "source": "editor"
+    },
+    {
+      "position": 43,
+      "from": "idea",
+      "to": "notion",
+      "source": "list"
+    },
+    {
+      "position": 50,
+      "from": "idea",
+      "to": "notion",
+      "source": "list"
+    },
+    {
+      "position": 56,
+      "from": "smiled",
+      "to": "brightened",
+      "source": "editor"
+    },
+    {
+      "position": 59,
+      "from": "answered",
+      "to": "responded",
+      "source": "list"
+    },
+    {
+      "position": 72,
+      "from": "though",
+      "to": "if",
+      "source": "editor"
+    },
+    {
+      "position": 111,
+      "from": "always",
+      "to": "forever",
+      "source": "editor"
+    },
+    {
+      "position": 118,
+      "from": "act",
+      "to": "play",
+      "source": "editor"
+    },
+    {
+      "position": 129,
+      "from": "suppose",
+      "to": "expect",
+      "source": "editor"
+    },
+    {
+      "position": 136,
+      "from": "act",
+      "to": "appear",
+      "source": "editor"
+    }
+  ],
+  "changed_words": 17,
+  "changed_pairs": [
+    [
+      "looked",
+      "gazed"
+    ],
+    [
+      "joy came",
+      "delight spread"
+    ],
+    [
+      "badly",
+      "dreadfully"
+    ],
+    [
+      "acted",
+      "played"
+    ],
+    [
+      "answered gazing",
+      "responded staring"
+    ],
+    [
+      "ill",
+      "ailing"
+    ],
+    [
+      "idea",
+      "notion"
+    ],
+    [
+      "idea",
+      "notion"
+    ],
+    [
+      "smiled",
+      "brightened"
+    ],
+    [
+      "answered",
+      "responded"
+    ],
+    [
+      "though",
+      "if"
+    ],
+    [
+      "always",
+      "forever"
+    ],
+    [
+      "act",
+      "play"
+    ],
+    [
+      "suppose",
+      "expect"
+    ],
+    [
+      "act",
+      "appear"
+    ]
+  ],
+  "effort": {
+    "mode": "interactive",
+    "elapsed_s": 724.525,
+    "proposals_shown": 35,
+    "proposals_rejected": 10,
+    "accepted": 17,
+    "editor_typed_replacements": 11
+  },
+  "passage_id": "CW002",
+  "editor": "Navya",
+  "source_id": 174,
+  "title": "The Picture of Dorian Gray",
+  "query_forgery": false,
+  "created_utc": "2026-10-21T19:19:26+00:00"
+}

@@ -1,0 +1,32 @@
+{
+  "candidate_settings": {
+    "_comment": "Edit freely DURING CALIBRATION ONLY. Each `python -m wm calibrate` run saves a copy of these settings with its results. `python -m wm freeze` copies the chosen run's settings into config/frozen_settings.json.",
+    "working_threshold": "0.60",
+    "threshold_candidates": [
+      "0.50",
+      "0.525",
+      "0.55",
+      "0.575",
+      "0.60",
+      "0.625",
+      "0.65",
+      "0.675",
+      "0.70",
+      "0.725",
+      "0.75"
+    ],
+    "watermark": {
+      "target": "0.70",
+      "max_change_fraction": 0.25,
+      "max_per_type": 6,
+      "time_limit_s": 900,
+      "mode": "interactive",
+      "open_edits": true
+    }
+  },
+  "editor": "Navya",
+  "key_fingerprint": "6a8c36d4a07b4464",
+  "rules_version": "wordrules-v1",
+  "synonyms_sha256": "62013d47398ee3c8336d595d09b507d2e44e6b2cbeea82335e48243dbb7c1f33",
+  "passages_sha256": "b9a1f0d24e9cc90e561501fb046457d7d5c143c63d21900038074798dd7a4d21"
+}

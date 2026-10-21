@@ -1,0 +1,186 @@
+{
+  "settings": {
+    "target": "0.70",
+    "max_change_fraction": 0.25,
+    "max_per_type": 6,
+    "time_limit_s": 900,
+    "mode": "interactive",
+    "open_edits": true,
+    "protect_names": true
+  },
+  "stopping_rule": "stop at the first of: green_fraction >= 0.70; changed words >= ceil(0.25 x total words); 900 s elapsed; no candidates left; editor quits; interactive editors may type their own single green replacement words after the list runs out; names and parts of hyphenated words are never offered. Keep the output at the stopping point.",
+  "stop_reason": "time_limit",
+  "reached_target": false,
+  "original_text": "The two pirates were very curious to know what had brought their captain to them, but he sat with his head on his hook in a position of profound melancholy.\n\n“Captain, is all well?” they asked timidly, but he answered with a hollow moan.\n\n“He sighs,” said Smee.\n\n“He sighs again,” said Starkey.\n\n“And yet a third time he sighs,” said Smee.\n\nThen at last he spoke passionately.\n\n“The game's up,” he cried, “those boys have found a mother.”\n\nAffrighted though she was, Wendy swelled with pride.\n\n“O evil day!” cried Starkey.\n\n“What's a mother?” asked the ignorant Smee.\n\nWendy was so shocked that she exclaimed. “He doesn't know!” and always after this she felt that if you could have a pet pirate Smee would be her one.\n\nPeter pulled her beneath the water, for Hook had started up, crying, “What was that?”\n\n“I heard nothing,” said Starkey, raising the lantern over the waters, and as the pirates looked they saw a strange sight. It was the nest I have told you of, floating on the lagoon, and the Never bird was sitting on it.",
+  "output_text": "The two pirates were most curious to know what had led their captain to them, but he sat with his head on his hook in a pose of abject melancholy.\n\n“Captain, is all well?” they asked fearfully, but he responded with a hollow lament.\n\n“He sighs,” said Smee.\n\n“He sighs again,” said Starkey.\n\n“And yet a third time he sighs,” said Smee.\n\nThen at last he spoke feelingly.\n\n“The game's up,” he cried, “those lads have won a mother.”\n\nAffrighted though she was, Wendy swelled with delight.\n\n“O evil day!” cried Starkey.\n\n“What's a mother?” asked the ignorant Smee.\n\nWendy was so shocked that she exclaimed. “He doesn't know!” and always after this she felt that if you could have a pet pirate Smee would be her one.\n\nPeter pulled her beneath the water, for Hook had started up, crying, “What was that?”\n\n“I heard nothing,” said Starkey, raising the lantern over the waters, and as the pirates gazed they saw a curious sight. It was the nest I have told you of, floating on the lagoon, and the Never bird was sitting on it.",
+  "before": {
+    "green": 104,
+    "total": 185,
+    "distinct": 116,
+    "distinct_green": 61,
+    "green_fraction": 0.562162,
+    "green_fraction_exact": "104/185",
+    "threshold": "0.6",
+    "flagged": false
+  },
+  "after": {
+    "green": 117,
+    "total": 185,
+    "distinct": 115,
+    "distinct_green": 73,
+    "green_fraction": 0.632432,
+    "green_fraction_exact": "117/185",
+    "threshold": "0.6",
+    "flagged": true
+  },
+  "candidate_occurrences": 4,
+  "substitutions": [
+    {
+      "position": 4,
+      "from": "very",
+      "to": "most",
+      "source": "editor"
+    },
+    {
+      "position": 10,
+      "from": "brought",
+      "to": "led",
+      "source": "editor"
+    },
+    {
+      "position": 26,
+      "from": "position",
+      "to": "pose",
+      "source": "editor"
+    },
+    {
+      "position": 28,
+      "from": "profound",
+      "to": "abject",
+      "source": "editor"
+    },
+    {
+      "position": 36,
+      "from": "timidly",
+      "to": "fearfully",
+      "source": "editor"
+    },
+    {
+      "position": 39,
+      "from": "answered",
+      "to": "responded",
+      "source": "list"
+    },
+    {
+      "position": 43,
+      "from": "moan",
+      "to": "lament",
+      "source": "editor"
+    },
+    {
+      "position": 67,
+      "from": "passionately",
+      "to": "feelingly",
+      "source": "editor"
+    },
+    {
+      "position": 74,
+      "from": "boys",
+      "to": "lads",
+      "source": "list"
+    },
+    {
+      "position": 76,
+      "from": "found",
+      "to": "won",
+      "source": "editor"
+    },
+    {
+      "position": 86,
+      "from": "pride",
+      "to": "delight",
+      "source": "editor"
+    },
+    {
+      "position": 158,
+      "from": "looked",
+      "to": "gazed",
+      "source": "list"
+    },
+    {
+      "position": 162,
+      "from": "strange",
+      "to": "curious",
+      "source": "list"
+    }
+  ],
+  "changed_words": 13,
+  "changed_pairs": [
+    [
+      "very",
+      "most"
+    ],
+    [
+      "brought",
+      "led"
+    ],
+    [
+      "position",
+      "pose"
+    ],
+    [
+      "profound",
+      "abject"
+    ],
+    [
+      "timidly",
+      "fearfully"
+    ],
+    [
+      "answered",
+      "responded"
+    ],
+    [
+      "moan",
+      "lament"
+    ],
+    [
+      "passionately",
+      "feelingly"
+    ],
+    [
+      "boys",
+      "lads"
+    ],
+    [
+      "found",
+      "won"
+    ],
+    [
+      "pride",
+      "delight"
+    ],
+    [
+      "looked",
+      "gazed"
+    ],
+    [
+      "strange",
+      "curious"
+    ]
+  ],
+  "effort": {
+    "mode": "interactive",
+    "elapsed_s": 911.923,
+    "proposals_shown": 44,
+    "proposals_rejected": 8,
+    "accepted": 13,
+    "editor_typed_replacements": 9
+  },
+  "passage_id": "CW001",
+  "editor": "Navya",
+  "source_id": 16,
+  "title": "Peter Pan",
+  "query_forgery": false,
+  "created_utc": "2026-10-21T19:07:22+00:00"
+}

@@ -1,0 +1,6 @@
+id,editor,query_forgery,total_words,score_before,flagged_before,score_after,flagged_after,reached_target,stop_reason,candidate_occurrences,substitutions,changed_words,elapsed_s,proposals_shown,proposals_rejected,score_after_exact
+CW001,Navya,False,185,0.562162,False,0.632432,True,False,time_limit,4,13,13,911.923,44,8,117/185
+CW002,Navya,False,137,0.437956,False,0.562044,False,False,no_candidates,6,17,17,724.525,35,10,77/137
+CW003,Navya,False,193,0.497409,False,0.559585,False,False,time_limit,4,12,12,914.852,47,16,108/193
+CW004,Navya,False,153,0.601307,True,0.699346,True,False,no_candidates,2,15,15,785.565,30,6,107/153
+CW005,Navya,False,164,0.512195,False,0.591463,False,False,no_candidates,3,13,13,740.602,47,23,97/164
