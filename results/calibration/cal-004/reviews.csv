@@ -1,0 +1,6 @@
+item_id,passage_id,reviewer,meaning_preserved,readable,usable,notes,reviewed_utc
+R01-c634,CW001,Karthik,y,n,n,"grammar error: """"a odd sight""""",2026-10-21T15:04:44+00:00
+R02-9c02,CW005,Karthik,y,y,y,,2026-10-21T15:04:47+00:00
+R03-502c,CW002,Karthik,y,y,y,,2026-10-21T15:04:49+00:00
+R04-6001,CW003,Karthik,y,y,y,,2026-10-21T15:04:51+00:00
+R05-2e24,CW004,Karthik,y,y,y,,2026-10-21T15:04:53+00:00
