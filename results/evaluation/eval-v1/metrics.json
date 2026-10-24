@@ -1,0 +1,75 @@
+{
+  "run": "eval-v1",
+  "threshold": "0.65",
+  "false_positive": {
+    "flagged": 6,
+    "tested": 150,
+    "rate": 0.04,
+    "exact_upper_95_one_sided": 0.0774179971598718,
+    "rule_of_three": 0.02,
+    "wilson_95": [
+      0.01845916049402265,
+      0.08451346467796861
+    ],
+    "source_cluster_bootstrap_95": [
+      0.013245033112582781,
+      0.07333333333333333
+    ],
+    "sources": 14
+  },
+  "by_length": {
+    "short": {
+      "flagged": 4,
+      "tested": 50,
+      "mean": 0.54561488,
+      "sd": 0.08161487011093996,
+      "max": 0.719298,
+      "mean_effective_words": 38.7774
+    },
+    "medium": {
+      "flagged": 1,
+      "tested": 50,
+      "mean": 0.54673136,
+      "sd": 0.04266714112417658,
+      "max": 0.676647,
+      "mean_effective_words": 53.579
+    },
+    "long": {
+      "flagged": 1,
+      "tested": 50,
+      "mean": 0.55954558,
+      "sd": 0.04405273255637611,
+      "max": 0.662338,
+      "mean_effective_words": 67.5168
+    }
+  },
+  "watermarking": {
+    "attempts": 10,
+    "detected": 5,
+    "reached_target": 5,
+    "usable_and_flagged": 4,
+    "reviewed": 10,
+    "originals_flagged_before_editing": [
+      "EW007",
+      "EW009"
+    ]
+  },
+  "repetition": {
+    "passage": "EU132",
+    "top_word": "to",
+    "top15_share": 0.286340206185567,
+    "top15_green_share": 0.21012518409425626
+  },
+  "annual": [
+    {
+      "volume": 10000,
+      "expected": 400.0,
+      "upper_95": 774.179971598718
+    },
+    {
+      "volume": 50000,
+      "expected": 2000.0,
+      "upper_95": 3870.89985799359
+    }
+  ]
+}
