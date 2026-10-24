@@ -1,0 +1,112 @@
+{
+  "settings": {
+    "target": "0.70",
+    "max_change_fraction": 0.25,
+    "max_per_type": 6,
+    "time_limit_s": 900,
+    "mode": "interactive",
+    "open_edits": true,
+    "protect_names": true
+  },
+  "stopping_rule": "stop at the first of: green_fraction >= 0.70; changed words >= ceil(0.25 x total words); 900 s elapsed; no candidates left; editor quits; interactive editors may type their own single green replacement words after the list runs out; names and parts of hyphenated words are never offered. Keep the output at the stopping point.",
+  "stop_reason": "target_reached",
+  "reached_target": true,
+  "original_text": "The countries which possess the colonies of America, and which trade directly to the East Indies, enjoy indeed the whole show and splendour of this great commerce. Other countries, however, notwithstanding all the invidious restraints by which it is meant to exclude them, frequently enjoy a greater share of the real benefit of it. The colonies of Spain and Portugal, for example, give more real encouragement to the industry of other countries than to that of Spain and Portugal. In the single article of linen alone, the consumption of those colonies amounts, it is said (but I do not pretend to warrant the quantity ), to more than three millions sterling a-year. But this great consumption is almost entirely supplied by France, Flanders, Holland, and Germany.",
+  "output_text": "The countries which possess the plantations of America, and which traffic directly to the East Indies, enjoy truly the complete display and splendour of this great commerce. Other countries, however, notwithstanding all the invidious restraints by which it is meant to exclude them, frequently enjoy a greater share of the real benefit of it. The colonies of Spain and Portugal, for example, give more real encouragement to the industry of other countries than to that of Spain and Portugal. In the single article of linen alone, the consumption of those colonies amounts, it is said (but I do not pretend to warrant the quantity ), to more than three millions sterling a-year. But this great consumption is almost completely supplied by France, Flanders, Holland, and Germany.",
+  "before": {
+    "green": 83,
+    "total": 126,
+    "distinct": 76,
+    "distinct_green": 43,
+    "green_fraction": 0.65873,
+    "green_fraction_exact": "83/126",
+    "threshold": "0.65",
+    "flagged": true
+  },
+  "after": {
+    "green": 89,
+    "total": 126,
+    "distinct": 77,
+    "distinct_green": 49,
+    "green_fraction": 0.706349,
+    "green_fraction_exact": "89/126",
+    "threshold": "0.65",
+    "flagged": true
+  },
+  "candidate_occurrences": 4,
+  "substitutions": [
+    {
+      "position": 5,
+      "from": "colonies",
+      "to": "plantations",
+      "source": "editor"
+    },
+    {
+      "position": 10,
+      "from": "trade",
+      "to": "traffic",
+      "source": "editor"
+    },
+    {
+      "position": 17,
+      "from": "indeed",
+      "to": "truly",
+      "source": "list"
+    },
+    {
+      "position": 19,
+      "from": "whole",
+      "to": "complete",
+      "source": "list"
+    },
+    {
+      "position": 20,
+      "from": "show",
+      "to": "display",
+      "source": "list"
+    },
+    {
+      "position": 118,
+      "from": "entirely",
+      "to": "completely",
+      "source": "list"
+    }
+  ],
+  "changed_words": 6,
+  "changed_pairs": [
+    [
+      "colonies",
+      "plantations"
+    ],
+    [
+      "trade",
+      "traffic"
+    ],
+    [
+      "indeed",
+      "truly"
+    ],
+    [
+      "whole show",
+      "complete display"
+    ],
+    [
+      "entirely",
+      "completely"
+    ]
+  ],
+  "effort": {
+    "mode": "interactive",
+    "elapsed_s": 250.168,
+    "proposals_shown": 14,
+    "proposals_rejected": 2,
+    "accepted": 6,
+    "editor_typed_replacements": 2
+  },
+  "passage_id": "EW007",
+  "editor": "Navya",
+  "source_id": 3300,
+  "title": "The Wealth of Nations",
+  "query_forgery": true,
+  "created_utc": "2026-10-23T23:33:38+00:00"
+}

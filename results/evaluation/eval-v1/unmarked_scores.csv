@@ -1,0 +1,151 @@
+id,set,collection,length_group,source_id,title,total_words,distinct_words,green,green_fraction,green_fraction_exact,repetition_ratio,effective_words,flagged
+EU001,evaluation,unmarked,short,55,The Wonderful Wizard of Oz,73,58,50,0.684932,50/73,1.2586,40.07,True
+EU002,evaluation,unmarked,medium,215,The Call of the Wild,199,125,99,0.497487,99/199,1.592,62.96,False
+EU003,evaluation,unmarked,long,120,Treasure Island,208,121,110,0.528846,55/104,1.719,66.97,False
+EU004,evaluation,unmarked,short,2701,Moby-Dick,88,65,51,0.579545,51/88,1.3538,47.22,False
+EU005,evaluation,unmarked,medium,74,The Adventures of Tom Sawyer,190,119,99,0.521053,99/190,1.5966,59.97,False
+EU006,evaluation,unmarked,long,1232,The Prince (tr. W. K. Marriott),329,208,199,0.604863,199/329,1.5817,97.43,False
+EU007,evaluation,unmarked,short,11,Alice's Adventures in Wonderland,72,53,36,0.5,1/2,1.3585,37.57,False
+EU008,evaluation,unmarked,medium,345,Dracula,114,81,62,0.54386,31/57,1.4074,51.98,False
+EU009,evaluation,unmarked,long,98,A Tale of Two Cities,366,222,215,0.587432,215/366,1.6486,63.97,False
+EU010,evaluation,unmarked,short,36,The War of the Worlds,71,56,43,0.605634,43/71,1.2679,45.41,False
+EU011,evaluation,unmarked,medium,3300,The Wealth of Nations,163,74,98,0.601227,98/163,2.2027,18.41,False
+EU012,evaluation,unmarked,long,2009,On the Origin of Species,270,165,130,0.481481,13/27,1.6364,34.52,False
+EU013,evaluation,unmarked,short,1400,Great Expectations,89,61,46,0.516854,46/89,1.459,43.28,False
+EU014,evaluation,unmarked,medium,1260,Jane Eyre,128,88,62,0.484375,31/64,1.4545,56.11,False
+EU015,evaluation,unmarked,long,55,The Wonderful Wizard of Oz,246,143,143,0.581301,143/246,1.7203,68.0,False
+EU016,evaluation,unmarked,short,215,The Call of the Wild,45,36,10,0.222222,2/9,1.25,28.52,False
+EU017,evaluation,unmarked,medium,120,Treasure Island,168,107,90,0.535714,15/28,1.5701,45.23,False
+EU018,evaluation,unmarked,long,2701,Moby-Dick,395,234,224,0.567089,224/395,1.688,62.19,False
+EU019,evaluation,unmarked,short,74,The Adventures of Tom Sawyer,95,65,41,0.431579,41/95,1.4615,50.42,False
+EU020,evaluation,unmarked,medium,1232,The Prince (tr. W. K. Marriott),167,98,113,0.676647,113/167,1.7041,43.64,True
+EU021,evaluation,unmarked,long,11,Alice's Adventures in Wonderland,229,131,137,0.598253,137/229,1.7481,50.47,False
+EU022,evaluation,unmarked,short,345,Dracula,73,57,42,0.575342,42/73,1.2807,46.34,False
+EU023,evaluation,unmarked,medium,98,A Tale of Two Cities,128,79,63,0.492188,63/128,1.6203,53.19,False
+EU024,evaluation,unmarked,long,36,The War of the Worlds,383,204,206,0.537859,206/383,1.8775,95.44,False
+EU025,evaluation,unmarked,short,3300,The Wealth of Nations,52,32,35,0.673077,35/52,1.625,22.16,True
+EU026,evaluation,unmarked,medium,2009,On the Origin of Species,194,131,99,0.510309,99/194,1.4809,39.53,False
+EU027,evaluation,unmarked,long,1400,Great Expectations,311,159,159,0.511254,159/311,1.956,62.36,False
+EU028,evaluation,unmarked,short,1260,Jane Eyre,72,59,39,0.541667,13/24,1.2203,47.13,False
+EU029,evaluation,unmarked,medium,55,The Wonderful Wizard of Oz,120,86,68,0.566667,17/30,1.3953,54.96,False
+EU030,evaluation,unmarked,long,215,The Call of the Wild,345,179,160,0.463768,32/69,1.9274,64.51,False
+EU031,evaluation,unmarked,short,120,Treasure Island,70,53,42,0.6,3/5,1.3208,39.52,False
+EU032,evaluation,unmarked,medium,2701,Moby-Dick,133,89,74,0.556391,74/133,1.4944,47.17,False
+EU033,evaluation,unmarked,long,74,The Adventures of Tom Sawyer,371,190,197,0.530997,197/371,1.9526,70.77,False
+EU034,evaluation,unmarked,short,1232,The Prince (tr. W. K. Marriott),68,53,32,0.470588,8/17,1.283,37.9,False
+EU035,evaluation,unmarked,medium,11,Alice's Adventures in Wonderland,169,105,91,0.538462,7/13,1.6095,54.4,False
+EU036,evaluation,unmarked,long,345,Dracula,377,208,197,0.522546,197/377,1.8125,87.04,False
+EU037,evaluation,unmarked,short,98,A Tale of Two Cities,35,29,17,0.485714,17/35,1.2069,23.11,False
+EU038,evaluation,unmarked,medium,36,The War of the Worlds,199,119,112,0.562814,112/199,1.6723,62.17,False
+EU039,evaluation,unmarked,long,3300,The Wealth of Nations,250,134,138,0.552,69/125,1.8657,61.88,False
+EU040,evaluation,unmarked,short,2009,On the Origin of Species,54,43,34,0.62963,17/27,1.2558,27.51,False
+EU041,evaluation,unmarked,medium,1400,Great Expectations,125,78,67,0.536,67/125,1.6026,44.52,False
+EU042,evaluation,unmarked,long,1260,Jane Eyre,291,182,142,0.487973,142/291,1.5989,71.46,False
+EU043,evaluation,unmarked,short,55,The Wonderful Wizard of Oz,70,50,39,0.557143,39/70,1.4,33.56,False
+EU044,evaluation,unmarked,medium,215,The Call of the Wild,188,125,99,0.526596,99/188,1.504,70.41,False
+EU045,evaluation,unmarked,long,120,Treasure Island,319,169,166,0.520376,166/319,1.8876,73.26,False
+EU046,evaluation,unmarked,short,2701,Moby-Dick,59,46,31,0.525424,31/59,1.2826,39.11,False
+EU047,evaluation,unmarked,medium,74,The Adventures of Tom Sawyer,108,66,61,0.564815,61/108,1.6364,37.15,False
+EU048,evaluation,unmarked,long,1232,The Prince (tr. W. K. Marriott),328,166,175,0.533537,175/328,1.9759,55.57,False
+EU049,evaluation,unmarked,short,11,Alice's Adventures in Wonderland,55,44,32,0.581818,32/55,1.25,27.75,False
+EU050,evaluation,unmarked,medium,345,Dracula,117,83,59,0.504274,59/117,1.4096,55.87,False
+EU051,evaluation,unmarked,long,98,A Tale of Two Cities,361,197,189,0.523546,189/361,1.8325,76.26,False
+EU052,evaluation,unmarked,short,36,The War of the Worlds,68,52,37,0.544118,37/68,1.3077,42.04,False
+EU053,evaluation,unmarked,medium,3300,The Wealth of Nations,137,82,88,0.642336,88/137,1.6707,38.38,False
+EU054,evaluation,unmarked,long,2009,On the Origin of Species,366,217,185,0.505464,185/366,1.6866,31.92,False
+EU055,evaluation,unmarked,short,1400,Great Expectations,79,56,41,0.518987,41/79,1.4107,36.5,False
+EU056,evaluation,unmarked,medium,1260,Jane Eyre,126,81,63,0.5,1/2,1.5556,44.1,False
+EU057,evaluation,unmarked,long,55,The Wonderful Wizard of Oz,245,136,144,0.587755,144/245,1.8015,68.44,False
+EU058,evaluation,unmarked,short,215,The Call of the Wild,88,65,50,0.568182,25/44,1.3538,41.63,False
+EU059,evaluation,unmarked,medium,120,Treasure Island,152,108,76,0.5,1/2,1.4074,65.64,False
+EU060,evaluation,unmarked,long,2701,Moby-Dick,386,212,212,0.549223,106/193,1.8208,80.02,False
+EU061,evaluation,unmarked,short,74,The Adventures of Tom Sawyer,75,61,33,0.44,11/25,1.2295,48.08,False
+EU062,evaluation,unmarked,medium,1232,The Prince (tr. W. K. Marriott),193,115,110,0.569948,110/193,1.6783,64.11,False
+EU063,evaluation,unmarked,long,11,Alice's Adventures in Wonderland,393,196,245,0.62341,245/393,2.0051,61.8,False
+EU064,evaluation,unmarked,short,345,Dracula,62,45,33,0.532258,33/62,1.3778,36.26,False
+EU065,evaluation,unmarked,medium,98,A Tale of Two Cities,183,105,89,0.486339,89/183,1.7429,51.28,False
+EU066,evaluation,unmarked,long,36,The War of the Worlds,337,188,210,0.623145,210/337,1.7926,51.88,False
+EU067,evaluation,unmarked,short,3300,The Wealth of Nations,95,58,43,0.452632,43/95,1.6379,43.18,False
+EU068,evaluation,unmarked,medium,2009,On the Origin of Species,189,142,112,0.592593,16/27,1.331,57.89,False
+EU069,evaluation,unmarked,long,1400,Great Expectations,281,159,154,0.548043,154/281,1.7673,79.04,False
+EU070,evaluation,unmarked,short,1260,Jane Eyre,63,50,38,0.603175,38/63,1.26,29.84,False
+EU071,evaluation,unmarked,medium,55,The Wonderful Wizard of Oz,130,91,70,0.538462,7/13,1.4286,55.59,False
+EU072,evaluation,unmarked,long,215,The Call of the Wild,379,217,200,0.527704,200/379,1.7465,66.16,False
+EU073,evaluation,unmarked,short,120,Treasure Island,95,69,55,0.578947,11/19,1.3768,45.35,False
+EU074,evaluation,unmarked,medium,2701,Moby-Dick,191,142,106,0.554974,106/191,1.3451,74.91,False
+EU075,evaluation,unmarked,long,74,The Adventures of Tom Sawyer,242,143,127,0.524793,127/242,1.6923,57.87,False
+EU076,evaluation,unmarked,short,1232,The Prince (tr. W. K. Marriott),90,66,47,0.522222,47/90,1.3636,48.8,False
+EU077,evaluation,unmarked,medium,11,Alice's Adventures in Wonderland,108,72,55,0.509259,55/108,1.5,42.88,False
+EU078,evaluation,unmarked,long,345,Dracula,241,125,142,0.589212,142/241,1.928,51.81,False
+EU079,evaluation,unmarked,short,98,A Tale of Two Cities,97,69,51,0.525773,51/97,1.4058,45.02,False
+EU080,evaluation,unmarked,medium,36,The War of the Worlds,110,76,62,0.563636,31/55,1.4474,54.5,False
+EU081,evaluation,unmarked,long,3300,The Wealth of Nations,385,204,255,0.662338,51/77,1.8873,64.59,True
+EU082,evaluation,unmarked,short,2009,On the Origin of Species,57,43,35,0.614035,35/57,1.3256,27.77,False
+EU083,evaluation,unmarked,medium,1400,Great Expectations,133,89,66,0.496241,66/133,1.4944,60.79,False
+EU084,evaluation,unmarked,long,1260,Jane Eyre,372,214,206,0.553763,103/186,1.7383,82.37,False
+EU085,evaluation,unmarked,short,55,The Wonderful Wizard of Oz,82,54,53,0.646341,53/82,1.5185,37.36,False
+EU086,evaluation,unmarked,medium,215,The Call of the Wild,163,98,84,0.515337,84/163,1.6633,43.63,False
+EU087,evaluation,unmarked,long,120,Treasure Island,319,179,167,0.523511,167/319,1.7821,76.92,False
+EU088,evaluation,unmarked,short,2701,Moby-Dick,79,65,43,0.544304,43/79,1.2154,51.58,False
+EU089,evaluation,unmarked,medium,74,The Adventures of Tom Sawyer,148,109,84,0.567568,21/37,1.3578,76.06,False
+EU090,evaluation,unmarked,long,1232,The Prince (tr. W. K. Marriott),354,213,191,0.539548,191/354,1.662,88.38,False
+EU091,evaluation,unmarked,short,11,Alice's Adventures in Wonderland,46,36,24,0.521739,12/23,1.2778,27.13,False
+EU092,evaluation,unmarked,medium,345,Dracula,136,94,79,0.580882,79/136,1.4468,58.16,False
+EU093,evaluation,unmarked,long,98,A Tale of Two Cities,290,167,160,0.551724,16/29,1.7365,74.82,False
+EU094,evaluation,unmarked,short,36,The War of the Worlds,57,44,41,0.719298,41/57,1.2955,30.94,True
+EU095,evaluation,unmarked,medium,3300,The Wealth of Nations,146,97,83,0.568493,83/146,1.5052,59.88,False
+EU096,evaluation,unmarked,long,2009,On the Origin of Species,377,216,194,0.514589,194/377,1.7454,69.1,False
+EU097,evaluation,unmarked,short,1400,Great Expectations,89,69,49,0.550562,49/89,1.2899,56.18,False
+EU098,evaluation,unmarked,medium,1260,Jane Eyre,197,122,105,0.532995,105/197,1.6148,73.92,False
+EU099,evaluation,unmarked,long,55,The Wonderful Wizard of Oz,314,155,194,0.617834,97/157,2.0258,58.2,False
+EU100,evaluation,unmarked,short,215,The Call of the Wild,53,44,30,0.566038,30/53,1.2045,37.45,False
+EU101,evaluation,unmarked,medium,120,Treasure Island,151,103,93,0.615894,93/151,1.466,52.66,False
+EU102,evaluation,unmarked,long,2701,Moby-Dick,300,171,181,0.603333,181/300,1.7544,70.42,False
+EU103,evaluation,unmarked,short,74,The Adventures of Tom Sawyer,71,53,38,0.535211,38/71,1.3396,41.66,False
+EU104,evaluation,unmarked,medium,1232,The Prince (tr. W. K. Marriott),191,115,103,0.539267,103/191,1.6609,60.1,False
+EU105,evaluation,unmarked,long,11,Alice's Adventures in Wonderland,237,133,137,0.578059,137/237,1.782,61.66,False
+EU106,evaluation,unmarked,short,345,Dracula,68,50,31,0.455882,31/68,1.36,36.7,False
+EU107,evaluation,unmarked,medium,98,A Tale of Two Cities,195,119,99,0.507692,33/65,1.6387,65.22,False
+EU108,evaluation,unmarked,long,36,The War of the Worlds,300,178,180,0.6,3/5,1.6854,59.21,False
+EU109,evaluation,unmarked,short,3300,The Wealth of Nations,70,47,44,0.628571,22/35,1.4894,28.49,False
+EU110,evaluation,unmarked,medium,2009,On the Origin of Species,164,128,94,0.573171,47/82,1.2812,56.74,False
+EU111,evaluation,unmarked,long,1400,Great Expectations,229,138,141,0.615721,141/229,1.6594,64.66,False
+EU112,evaluation,unmarked,short,1260,Jane Eyre,49,39,25,0.510204,25/49,1.2564,30.39,False
+EU113,evaluation,unmarked,medium,55,The Wonderful Wizard of Oz,194,121,115,0.592784,115/194,1.6033,47.28,False
+EU114,evaluation,unmarked,long,215,The Call of the Wild,265,167,132,0.498113,132/265,1.5868,70.3,False
+EU115,evaluation,unmarked,short,120,Treasure Island,92,65,60,0.652174,15/23,1.4154,37.45,True
+EU116,evaluation,unmarked,medium,2701,Moby-Dick,175,107,97,0.554286,97/175,1.6355,66.14,False
+EU117,evaluation,unmarked,long,74,The Adventures of Tom Sawyer,350,193,192,0.548571,96/175,1.8135,78.93,False
+EU118,evaluation,unmarked,short,1232,The Prince (tr. W. K. Marriott),93,63,50,0.537634,50/93,1.4762,42.61,False
+EU119,evaluation,unmarked,medium,11,Alice's Adventures in Wonderland,137,90,72,0.525547,72/137,1.5222,41.8,False
+EU120,evaluation,unmarked,long,345,Dracula,345,181,185,0.536232,37/69,1.9061,87.58,False
+EU121,evaluation,unmarked,short,98,A Tale of Two Cities,45,37,16,0.355556,16/45,1.2162,32.14,False
+EU122,evaluation,unmarked,medium,36,The War of the Worlds,189,128,112,0.592593,16/27,1.4766,68.83,False
+EU123,evaluation,unmarked,long,3300,The Wealth of Nations,374,181,233,0.622995,233/374,2.0663,53.55,False
+EU124,evaluation,unmarked,short,2009,On the Origin of Species,37,30,21,0.567568,21/37,1.2333,21.06,False
+EU125,evaluation,unmarked,medium,1400,Great Expectations,144,93,82,0.569444,41/72,1.5484,57.92,False
+EU126,evaluation,unmarked,long,1260,Jane Eyre,260,163,134,0.515385,67/130,1.5951,68.01,False
+EU127,evaluation,unmarked,short,55,The Wonderful Wizard of Oz,92,66,51,0.554348,51/92,1.3939,48.09,False
+EU128,evaluation,unmarked,medium,215,The Call of the Wild,136,77,70,0.514706,35/68,1.7662,35.57,False
+EU129,evaluation,unmarked,long,120,Treasure Island,233,144,136,0.583691,136/233,1.6181,64.55,False
+EU130,evaluation,unmarked,short,2701,Moby-Dick,72,64,34,0.472222,17/36,1.125,57.6,False
+EU131,evaluation,unmarked,medium,74,The Adventures of Tom Sawyer,193,120,106,0.549223,106/193,1.6083,53.91,False
+EU132,evaluation,unmarked,long,1232,The Prince (tr. W. K. Marriott),399,181,214,0.536341,214/399,2.2044,62.9,False
+EU133,evaluation,unmarked,short,11,Alice's Adventures in Wonderland,64,52,36,0.5625,9/16,1.2308,37.24,False
+EU134,evaluation,unmarked,medium,345,Dracula,146,93,70,0.479452,35/73,1.5699,53.29,False
+EU135,evaluation,unmarked,long,98,A Tale of Two Cities,397,185,239,0.602015,239/397,2.1459,65.97,False
+EU136,evaluation,unmarked,short,36,The War of the Worlds,57,38,33,0.578947,11/19,1.5,28.25,False
+EU137,evaluation,unmarked,medium,3300,The Wealth of Nations,135,92,74,0.548148,74/135,1.4674,42.09,False
+EU138,evaluation,unmarked,long,2009,On the Origin of Species,296,164,171,0.577703,171/296,1.8049,62.58,False
+EU139,evaluation,unmarked,short,1400,Great Expectations,85,62,48,0.564706,48/85,1.371,44.88,False
+EU140,evaluation,unmarked,medium,1260,Jane Eyre,110,75,55,0.5,1/2,1.4667,47.27,False
+EU141,evaluation,unmarked,long,55,The Wonderful Wizard of Oz,288,155,182,0.631944,91/144,1.8581,55.3,False
+EU142,evaluation,unmarked,short,215,The Call of the Wild,77,53,47,0.61039,47/77,1.4528,36.37,False
+EU143,evaluation,unmarked,medium,120,Treasure Island,183,110,106,0.579235,106/183,1.6636,54.45,False
+EU144,evaluation,unmarked,long,2701,Moby-Dick,392,257,218,0.556122,109/196,1.5253,79.95,False
+EU145,evaluation,unmarked,short,74,The Adventures of Tom Sawyer,99,67,50,0.505051,50/99,1.4776,49.25,False
+EU146,evaluation,unmarked,medium,1232,The Prince (tr. W. K. Marriott),174,93,110,0.632184,55/87,1.871,37.75,False
+EU147,evaluation,unmarked,long,11,Alice's Adventures in Wonderland,263,155,161,0.612167,161/263,1.6968,74.78,False
+EU148,evaluation,unmarked,short,345,Dracula,75,56,42,0.56,14/25,1.3393,45.0,False
+EU149,evaluation,unmarked,medium,98,A Tale of Two Cities,120,83,63,0.525,21/40,1.4458,58.54,False
+EU150,evaluation,unmarked,long,36,The War of the Worlds,221,146,129,0.58371,129/221,1.5137,70.07,False

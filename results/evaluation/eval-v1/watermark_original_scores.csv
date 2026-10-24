@@ -1,0 +1,11 @@
+id,set,collection,length_group,source_id,title,total_words,distinct_words,green,green_fraction,green_fraction_exact,repetition_ratio,effective_words,flagged,query_forgery
+EW001,evaluation,watermark,watermark_100_200,74,The Adventures of Tom Sawyer,118,86,64,0.542373,32/59,1.3721,50.45,False,True
+EW002,evaluation,watermark,watermark_100_200,1232,The Prince (tr. W. K. Marriott),169,87,92,0.544379,92/169,1.9425,44.56,False,False
+EW003,evaluation,watermark,watermark_100_200,11,Alice's Adventures in Wonderland,145,89,75,0.517241,15/29,1.6292,43.35,False,False
+EW004,evaluation,watermark,watermark_100_200,345,Dracula,158,97,102,0.64557,51/79,1.6289,42.6,False,True
+EW005,evaluation,watermark,watermark_100_200,98,A Tale of Two Cities,183,114,98,0.535519,98/183,1.6053,68.77,False,False
+EW006,evaluation,watermark,watermark_100_200,36,The War of the Worlds,117,81,73,0.623932,73/117,1.4444,27.11,False,False
+EW007,evaluation,watermark,watermark_100_200,3300,The Wealth of Nations,126,76,83,0.65873,83/126,1.6579,38.35,True,True
+EW008,evaluation,watermark,watermark_100_200,2009,On the Origin of Species,156,111,97,0.621795,97/156,1.4054,67.23,False,False
+EW009,evaluation,watermark,watermark_100_200,1400,Great Expectations,148,97,101,0.682432,101/148,1.5258,54.49,True,True
+EW010,evaluation,watermark,watermark_100_200,1260,Jane Eyre,170,114,95,0.558824,19/34,1.4912,66.59,False,True

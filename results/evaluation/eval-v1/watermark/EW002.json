@@ -1,0 +1,202 @@
+{
+  "settings": {
+    "target": "0.70",
+    "max_change_fraction": 0.25,
+    "max_per_type": 6,
+    "time_limit_s": 900,
+    "mode": "interactive",
+    "open_edits": true,
+    "protect_names": true
+  },
+  "stopping_rule": "stop at the first of: green_fraction >= 0.70; changed words >= ceil(0.25 x total words); 900 s elapsed; no candidates left; editor quits; interactive editors may type their own single green replacement words after the list runs out; names and parts of hyphenated words are never offered. Keep the output at the stopping point.",
+  "stop_reason": "time_limit",
+  "reached_target": false,
+  "original_text": "A principality is created either by the people or by the nobles, accordingly as one or other of them has the opportunity; for the nobles, seeing they cannot withstand the people, begin to cry up the reputation of one of themselves, and they make him a prince, so that under his shadow they can give vent to their ambitions. The people, finding they cannot resist the nobles, also cry up the reputation of one of themselves, and make him a prince so as to be defended by his authority. He who obtains sovereignty by the assistance of the nobles maintains himself with more difficulty than he who comes to it by the aid of the people, because the former finds himself with many around him who consider themselves his equals, and because of this he can neither rule nor manage them to his liking. But he who reaches sovereignty by popular favour finds himself alone, and has none around him, or few, who are not prepared to obey him.",
+  "output_text": "A principality is created either by the people or by the nobles, accordingly as one or other of them has the opportunity; for the nobles, seeing they cannot withstand the people, begin to cry up the renown of one of themselves, and they make him a ruler, so that under his protection they can give expression to their ambitions. The people, finding they cannot withstand the nobles, also cry up the reputation of one of themselves, and make him a prince so as to be defended by his authority. He who obtains power by the assistance of the nobles holds himself with more trouble than he who comes to it by the assistance of the people, seeing the former finds himself with many around him who consider themselves his peers, and because of this he can neither command nor manage them to his liking. But he who attains sovereignty by public support finds himself alone, and has none around him, or few, who are not prepared to obey him.",
+  "before": {
+    "green": 92,
+    "total": 169,
+    "distinct": 87,
+    "distinct_green": 46,
+    "green_fraction": 0.544379,
+    "green_fraction_exact": "92/169",
+    "threshold": "0.65",
+    "flagged": false
+  },
+  "after": {
+    "green": 107,
+    "total": 169,
+    "distinct": 88,
+    "distinct_green": 58,
+    "green_fraction": 0.633136,
+    "green_fraction_exact": "107/169",
+    "threshold": "0.65",
+    "flagged": false
+  },
+  "candidate_occurrences": 4,
+  "substitutions": [
+    {
+      "position": 36,
+      "from": "reputation",
+      "to": "renown",
+      "source": "editor"
+    },
+    {
+      "position": 46,
+      "from": "prince",
+      "to": "ruler",
+      "source": "editor"
+    },
+    {
+      "position": 51,
+      "from": "shadow",
+      "to": "protection",
+      "source": "editor"
+    },
+    {
+      "position": 55,
+      "from": "vent",
+      "to": "expression",
+      "source": "editor"
+    },
+    {
+      "position": 64,
+      "from": "resist",
+      "to": "withstand",
+      "source": "editor"
+    },
+    {
+      "position": 92,
+      "from": "sovereignty",
+      "to": "power",
+      "source": "editor"
+    },
+    {
+      "position": 99,
+      "from": "maintains",
+      "to": "holds",
+      "source": "editor"
+    },
+    {
+      "position": 103,
+      "from": "difficulty",
+      "to": "trouble",
+      "source": "list"
+    },
+    {
+      "position": 112,
+      "from": "aid",
+      "to": "assistance",
+      "source": "list"
+    },
+    {
+      "position": 116,
+      "from": "because",
+      "to": "seeing",
+      "source": "editor"
+    },
+    {
+      "position": 129,
+      "from": "equals",
+      "to": "peers",
+      "source": "editor"
+    },
+    {
+      "position": 137,
+      "from": "rule",
+      "to": "command",
+      "source": "editor"
+    },
+    {
+      "position": 147,
+      "from": "reaches",
+      "to": "attains",
+      "source": "editor"
+    },
+    {
+      "position": 150,
+      "from": "popular",
+      "to": "public",
+      "source": "editor"
+    },
+    {
+      "position": 151,
+      "from": "favour",
+      "to": "support",
+      "source": "editor"
+    }
+  ],
+  "changed_words": 15,
+  "changed_pairs": [
+    [
+      "reputation",
+      "renown"
+    ],
+    [
+      "prince",
+      "ruler"
+    ],
+    [
+      "shadow",
+      "protection"
+    ],
+    [
+      "vent",
+      "expression"
+    ],
+    [
+      "resist",
+      "withstand"
+    ],
+    [
+      "sovereignty",
+      "power"
+    ],
+    [
+      "maintains",
+      "holds"
+    ],
+    [
+      "difficulty",
+      "trouble"
+    ],
+    [
+      "aid",
+      "assistance"
+    ],
+    [
+      "because",
+      "seeing"
+    ],
+    [
+      "equals",
+      "peers"
+    ],
+    [
+      "rule",
+      "command"
+    ],
+    [
+      "reaches",
+      "attains"
+    ],
+    [
+      "popular favour",
+      "public support"
+    ]
+  ],
+  "effort": {
+    "mode": "interactive",
+    "elapsed_s": 906.729,
+    "proposals_shown": 33,
+    "proposals_rejected": 8,
+    "accepted": 15,
+    "editor_typed_replacements": 13
+  },
+  "passage_id": "EW002",
+  "editor": "Navya",
+  "source_id": 1232,
+  "title": "The Prince (tr. W. K. Marriott)",
+  "query_forgery": false,
+  "created_utc": "2026-10-21T21:52:51+00:00"
+}

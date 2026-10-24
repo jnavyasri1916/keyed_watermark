@@ -1,0 +1,186 @@
+{
+  "settings": {
+    "target": "0.70",
+    "max_change_fraction": 0.25,
+    "max_per_type": 6,
+    "time_limit_s": 900,
+    "mode": "interactive",
+    "open_edits": true,
+    "protect_names": true
+  },
+  "stopping_rule": "stop at the first of: green_fraction >= 0.70; changed words >= ceil(0.25 x total words); 900 s elapsed; no candidates left; editor quits; interactive editors may type their own single green replacement words after the list runs out; names and parts of hyphenated words are never offered. Keep the output at the stopping point.",
+  "stop_reason": "time_limit",
+  "reached_target": false,
+  "original_text": "Mr. Cruncher came forward sideways, with one of his shoulders in advance of him.\n\n“What have you been, besides a messenger?”\n\nAfter some cogitation, accompanied with an intent look at his patron, Mr. Cruncher conceived the luminous idea of replying, “Agicultooral character.”\n\n“My mind misgives me much,” said Mr. Lorry, angrily shaking a forefinger at him, “that you have used the respectable and great house of Tellson's as a blind, and that you have had an unlawful occupation of an infamous description. If you have, don't expect me to befriend you when you get back to England. If you have, don't expect me to keep your secret. Tellson's shall not be imposed upon.”\n\n“I hope, sir,” pleaded the abashed Mr. Cruncher, “that a gentleman like yourself wot I've had the honour of odd jobbing till I'm grey at it, would think twice about harming of me, even if it wos so--I don't say it is, but even if it wos. And which it is to be took into account that if it wos, it wouldn't, even then, be all o' one side.",
+  "output_text": "Mr. Cruncher stepped forward sideways, with one of his shoulders in advance of him.\n\n“What have you been, besides a messenger?”\n\nAfter some deliberation, accompanied with an earnest look at his benefactor, Mr. Cruncher conceived the luminous notion of replying, “Agicultooral character.”\n\n“My mind misgives me much,” said Mr. Lorry, angrily shaking a forefinger at him, “that you have used the reputable and great firm of Tellson's as a blind, and that you have had an unlawful calling of an shameful description. If you have, don't expect me to support you when you get back to England. If you have, don't expect me to keep your secret. Tellson's shall not be preyed upon.”\n\n“I hope, sir,” begged the chastened Mr. Cruncher, “that a gentleman like yourself wot I've had the honour of odd jobbing till I'm grey at it, would think twice about harming of me, even if it wos so--I don't say it is, but even if it wos. And which it is to be took into account that if it wos, it wouldn't, even then, be all o' one side.",
+  "before": {
+    "green": 98,
+    "total": 183,
+    "distinct": 114,
+    "distinct_green": 57,
+    "green_fraction": 0.535519,
+    "green_fraction_exact": "98/183",
+    "threshold": "0.65",
+    "flagged": false
+  },
+  "after": {
+    "green": 111,
+    "total": 183,
+    "distinct": 114,
+    "distinct_green": 70,
+    "green_fraction": 0.606557,
+    "green_fraction_exact": "37/61",
+    "threshold": "0.65",
+    "flagged": false
+  },
+  "candidate_occurrences": 2,
+  "substitutions": [
+    {
+      "position": 2,
+      "from": "came",
+      "to": "stepped",
+      "source": "editor"
+    },
+    {
+      "position": 23,
+      "from": "cogitation",
+      "to": "deliberation",
+      "source": "editor"
+    },
+    {
+      "position": 27,
+      "from": "intent",
+      "to": "earnest",
+      "source": "editor"
+    },
+    {
+      "position": 31,
+      "from": "patron",
+      "to": "benefactor",
+      "source": "editor"
+    },
+    {
+      "position": 37,
+      "from": "idea",
+      "to": "notion",
+      "source": "list"
+    },
+    {
+      "position": 61,
+      "from": "respectable",
+      "to": "reputable",
+      "source": "editor"
+    },
+    {
+      "position": 64,
+      "from": "house",
+      "to": "firm",
+      "source": "editor"
+    },
+    {
+      "position": 77,
+      "from": "occupation",
+      "to": "calling",
+      "source": "editor"
+    },
+    {
+      "position": 80,
+      "from": "infamous",
+      "to": "shameful",
+      "source": "editor"
+    },
+    {
+      "position": 89,
+      "from": "befriend",
+      "to": "support",
+      "source": "editor"
+    },
+    {
+      "position": 111,
+      "from": "imposed",
+      "to": "preyed",
+      "source": "editor"
+    },
+    {
+      "position": 116,
+      "from": "pleaded",
+      "to": "begged",
+      "source": "editor"
+    },
+    {
+      "position": 118,
+      "from": "abashed",
+      "to": "chastened",
+      "source": "editor"
+    }
+  ],
+  "changed_words": 13,
+  "changed_pairs": [
+    [
+      "came",
+      "stepped"
+    ],
+    [
+      "cogitation",
+      "deliberation"
+    ],
+    [
+      "intent",
+      "earnest"
+    ],
+    [
+      "patron",
+      "benefactor"
+    ],
+    [
+      "idea",
+      "notion"
+    ],
+    [
+      "respectable",
+      "reputable"
+    ],
+    [
+      "house",
+      "firm"
+    ],
+    [
+      "occupation",
+      "calling"
+    ],
+    [
+      "infamous",
+      "shameful"
+    ],
+    [
+      "befriend",
+      "support"
+    ],
+    [
+      "imposed",
+      "preyed"
+    ],
+    [
+      "pleaded",
+      "begged"
+    ],
+    [
+      "abashed",
+      "chastened"
+    ]
+  ],
+  "effort": {
+    "mode": "interactive",
+    "elapsed_s": 942.151,
+    "proposals_shown": 40,
+    "proposals_rejected": 15,
+    "accepted": 13,
+    "editor_typed_replacements": 12
+  },
+  "passage_id": "EW005",
+  "editor": "Navya",
+  "source_id": 98,
+  "title": "A Tale of Two Cities",
+  "query_forgery": false,
+  "created_utc": "2026-10-23T23:16:13+00:00"
+}

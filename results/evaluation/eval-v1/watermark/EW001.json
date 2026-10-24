@@ -1,0 +1,154 @@
+{
+  "settings": {
+    "target": "0.70",
+    "max_change_fraction": 0.25,
+    "max_per_type": 6,
+    "time_limit_s": 900,
+    "mode": "interactive",
+    "open_edits": true,
+    "protect_names": true
+  },
+  "stopping_rule": "stop at the first of: green_fraction >= 0.70; changed words >= ceil(0.25 x total words); 900 s elapsed; no candidates left; editor quits; interactive editors may type their own single green replacement words after the list runs out; names and parts of hyphenated words are never offered. Keep the output at the stopping point.",
+  "stop_reason": "no_candidates",
+  "reached_target": false,
+  "original_text": "“Were you anywhere near Horse Williams' grave?”\n\n“Speak up—just a trifle louder. How near were you?”\n\n“Near as I am to you.”\n\n“Were you hidden, or not?”\n\n“Where?”\n\n“Behind the elms that's on the edge of the grave.”\n\nInjun Joe gave a barely perceptible start.\n\n“Any one with you?”\n\n“Yes, sir. I went there with—”\n\n“Wait—wait a moment. Never mind mentioning your companion's name. We will produce him at the proper time. Did you carry anything there with you.”\n\nTom hesitated and looked confused.\n\n“Speak out, my boy—don't be diffident. The truth is always respectable. What did you take there?”\n\n“Only a—a—dead cat.”\n\nThere was a ripple of mirth, which the court checked.",
+  "output_text": "“Were you anywhere near Horse Williams' grave?”\n\n“Speak up—just a trifle louder. How near were you?”\n\n“Near as I am to you.”\n\n“Were you hidden, or not?”\n\n“Where?”\n\n“Behind the elms that's on the edge of the grave.”\n\nInjun Joe gave a scarcely noticeable twitch.\n\n“Any one with you?”\n\n“Yes, sir. I went there with—”\n\n“Wait—wait a moment. Never mind mentioning your companion's name. We will present him at the appropriate time. Did you take anything there with you.”\n\nTom hesitated and seemed flustered.\n\n“Speak out, my boy—don't be diffident. The truth is ever respectable. What did you take there?”\n\n“Only a—a—dead cat.”\n\nThere was a ripple of laughter, which the court stopped.",
+  "before": {
+    "green": 64,
+    "total": 118,
+    "distinct": 86,
+    "distinct_green": 43,
+    "green_fraction": 0.542373,
+    "green_fraction_exact": "32/59",
+    "threshold": "0.65",
+    "flagged": false
+  },
+  "after": {
+    "green": 75,
+    "total": 118,
+    "distinct": 85,
+    "distinct_green": 53,
+    "green_fraction": 0.635593,
+    "green_fraction_exact": "75/118",
+    "threshold": "0.65",
+    "flagged": false
+  },
+  "candidate_occurrences": 5,
+  "substitutions": [
+    {
+      "position": 43,
+      "from": "barely",
+      "to": "scarcely",
+      "source": "list"
+    },
+    {
+      "position": 44,
+      "from": "perceptible",
+      "to": "noticeable",
+      "source": "editor"
+    },
+    {
+      "position": 45,
+      "from": "start",
+      "to": "twitch",
+      "source": "editor"
+    },
+    {
+      "position": 68,
+      "from": "produce",
+      "to": "present",
+      "source": "editor"
+    },
+    {
+      "position": 72,
+      "from": "proper",
+      "to": "appropriate",
+      "source": "editor"
+    },
+    {
+      "position": 76,
+      "from": "carry",
+      "to": "take",
+      "source": "editor"
+    },
+    {
+      "position": 84,
+      "from": "looked",
+      "to": "seemed",
+      "source": "editor"
+    },
+    {
+      "position": 85,
+      "from": "confused",
+      "to": "flustered",
+      "source": "editor"
+    },
+    {
+      "position": 96,
+      "from": "always",
+      "to": "ever",
+      "source": "editor"
+    },
+    {
+      "position": 113,
+      "from": "mirth",
+      "to": "laughter",
+      "source": "editor"
+    },
+    {
+      "position": 117,
+      "from": "checked",
+      "to": "stopped",
+      "source": "editor"
+    }
+  ],
+  "changed_words": 11,
+  "changed_pairs": [
+    [
+      "barely perceptible start",
+      "scarcely noticeable twitch"
+    ],
+    [
+      "produce",
+      "present"
+    ],
+    [
+      "proper",
+      "appropriate"
+    ],
+    [
+      "carry",
+      "take"
+    ],
+    [
+      "looked confused",
+      "seemed flustered"
+    ],
+    [
+      "always",
+      "ever"
+    ],
+    [
+      "mirth",
+      "laughter"
+    ],
+    [
+      "checked",
+      "stopped"
+    ]
+  ],
+  "effort": {
+    "mode": "interactive",
+    "elapsed_s": 922.442,
+    "proposals_shown": 40,
+    "proposals_rejected": 16,
+    "accepted": 11,
+    "editor_typed_replacements": 10
+  },
+  "passage_id": "EW001",
+  "editor": "Navya",
+  "source_id": 74,
+  "title": "The Adventures of Tom Sawyer",
+  "query_forgery": true,
+  "created_utc": "2026-10-21T21:37:45+00:00"
+}

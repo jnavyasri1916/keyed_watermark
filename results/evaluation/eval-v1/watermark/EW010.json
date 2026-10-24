@@ -1,0 +1,126 @@
+{
+  "settings": {
+    "target": "0.70",
+    "max_change_fraction": 0.25,
+    "max_per_type": 6,
+    "time_limit_s": 900,
+    "mode": "interactive",
+    "open_edits": true,
+    "protect_names": true
+  },
+  "stopping_rule": "stop at the first of: green_fraction >= 0.70; changed words >= ceil(0.25 x total words); 900 s elapsed; no candidates left; editor quits; interactive editors may type their own single green replacement words after the list runs out; names and parts of hyphenated words are never offered. Keep the output at the stopping point.",
+  "stop_reason": "time_limit",
+  "reached_target": false,
+  "original_text": "“Fire rises out of the lunar mountains: when she is cold, I'll carry her up to a peak, and lay her down on the edge of a crater.”\n\n“Oh, qu'elle y sera mal—peu comfortable! And her clothes, they will wear out: how can she get new ones?”\n\nMr. Rochester professed to be puzzled. “Hem!” said he. “What would you do, Adèle? Cudgel your brains for an expedient. How would a white or a pink cloud answer for a gown, do you think? And one could cut a pretty enough scarf out of a rainbow.”\n\n“She is far better as she is,” concluded Adèle, after musing some time: “besides, she would get tired of living with only you in the moon. If I were mademoiselle, I would never consent to go with you.”\n\n“She has consented: she has pledged her word.”\n\n“But you can't get her there; there is no road to the moon: it is all air; and neither you nor she can fly.”\n\n“Adèle, look at that field.",
+  "output_text": "“Fire rises out of the lunar hills: when she is chilled, I'll take her up to a summit, and lay her down on the edge of a crater.”\n\n“Oh, qu'elle y sera mal—peu comfortable! And her clothes, they will wear out: how can she get new ones?”\n\nMr. Rochester professed to be puzzled. “Hem!” said he. “What would you do, Adèle? Cudgel your brains for an expedient. How would a white or a pink cloud answer for a gown, do you think? And one could fashion a pretty enough sash out of a rainbow.”\n\n“She is far happier as she is,” concluded Adèle, after musing some time: “besides, she would get tired of living with only you in the moon. If I were mademoiselle, I would never consent to go with you.”\n\n“She has consented: she has pledged her word.”\n\n“But you can't get her there; there is no road to the moon: it is all air; and neither you nor she can fly.”\n\n“Adèle, look at that field.",
+  "before": {
+    "green": 95,
+    "total": 170,
+    "distinct": 114,
+    "distinct_green": 63,
+    "green_fraction": 0.558824,
+    "green_fraction_exact": "19/34",
+    "threshold": "0.65",
+    "flagged": false
+  },
+  "after": {
+    "green": 102,
+    "total": 170,
+    "distinct": 114,
+    "distinct_green": 70,
+    "green_fraction": 0.6,
+    "green_fraction_exact": "3/5",
+    "threshold": "0.65",
+    "flagged": false
+  },
+  "candidate_occurrences": 5,
+  "substitutions": [
+    {
+      "position": 6,
+      "from": "mountains",
+      "to": "hills",
+      "source": "editor"
+    },
+    {
+      "position": 10,
+      "from": "cold",
+      "to": "chilled",
+      "source": "editor"
+    },
+    {
+      "position": 12,
+      "from": "carry",
+      "to": "take",
+      "source": "editor"
+    },
+    {
+      "position": 17,
+      "from": "peak",
+      "to": "summit",
+      "source": "editor"
+    },
+    {
+      "position": 86,
+      "from": "cut",
+      "to": "fashion",
+      "source": "editor"
+    },
+    {
+      "position": 90,
+      "from": "scarf",
+      "to": "sash",
+      "source": "editor"
+    },
+    {
+      "position": 98,
+      "from": "better",
+      "to": "happier",
+      "source": "editor"
+    }
+  ],
+  "changed_words": 7,
+  "changed_pairs": [
+    [
+      "mountains",
+      "hills"
+    ],
+    [
+      "cold",
+      "chilled"
+    ],
+    [
+      "carry",
+      "take"
+    ],
+    [
+      "peak",
+      "summit"
+    ],
+    [
+      "cut",
+      "fashion"
+    ],
+    [
+      "scarf",
+      "sash"
+    ],
+    [
+      "better",
+      "happier"
+    ]
+  ],
+  "effort": {
+    "mode": "interactive",
+    "elapsed_s": 920.593,
+    "proposals_shown": 42,
+    "proposals_rejected": 20,
+    "accepted": 7,
+    "editor_typed_replacements": 7
+  },
+  "passage_id": "EW010",
+  "editor": "Navya",
+  "source_id": 1260,
+  "title": "Jane Eyre",
+  "query_forgery": true,
+  "created_utc": "2026-10-24T00:08:07+00:00"
+}

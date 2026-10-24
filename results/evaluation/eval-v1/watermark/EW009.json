@@ -1,0 +1,86 @@
+{
+  "settings": {
+    "target": "0.70",
+    "max_change_fraction": 0.25,
+    "max_per_type": 6,
+    "time_limit_s": 900,
+    "mode": "interactive",
+    "open_edits": true,
+    "protect_names": true
+  },
+  "stopping_rule": "stop at the first of: green_fraction >= 0.70; changed words >= ceil(0.25 x total words); 900 s elapsed; no candidates left; editor quits; interactive editors may type their own single green replacement words after the list runs out; names and parts of hyphenated words are never offered. Keep the output at the stopping point.",
+  "stop_reason": "target_reached",
+  "reached_target": true,
+  "original_text": "“Since this house strikes you old and grave, boy,” said Miss Havisham, impatiently, “and you are unwilling to play, are you willing to work?”\n\nI could answer this inquiry with a better heart than I had been able to find for the other question, and I said I was quite willing.\n\n“Then go into that opposite room,” said she, pointing at the door behind me with her withered hand, “and wait there till I come.”\n\nI crossed the staircase landing, and entered the room she indicated. From that room, too, the daylight was completely excluded, and it had an airless smell that was oppressive. A fire had been lately kindled in the damp old-fashioned grate, and it was more disposed to go out than to burn up, and the reluctant smoke which hung in the room seemed colder than the clearer air,—like our own marsh mist.",
+  "output_text": "“Since this house strikes you ancient and grave, boy,” said Miss Havisham, impatiently, “and you are unwilling to play, are you willing to toil?”\n\nI could answer this inquiry with a gladder heart than I had been able to find for the other question, and I said I was quite willing.\n\n“Then go into that opposite room,” said she, pointing at the door behind me with her withered hand, “and wait there till I come.”\n\nI crossed the staircase landing, and entered the room she indicated. From that room, too, the daylight was completely excluded, and it had an airless smell that was oppressive. A fire had been lately kindled in the damp old-fashioned grate, and it was more disposed to go out than to burn up, and the reluctant smoke which hung in the room seemed colder than the clearer air,—like our own marsh mist.",
+  "before": {
+    "green": 101,
+    "total": 148,
+    "distinct": 97,
+    "distinct_green": 61,
+    "green_fraction": 0.682432,
+    "green_fraction_exact": "101/148",
+    "threshold": "0.65",
+    "flagged": true
+  },
+  "after": {
+    "green": 104,
+    "total": 148,
+    "distinct": 98,
+    "distinct_green": 64,
+    "green_fraction": 0.702703,
+    "green_fraction_exact": "26/37",
+    "threshold": "0.65",
+    "flagged": true
+  },
+  "candidate_occurrences": 2,
+  "substitutions": [
+    {
+      "position": 5,
+      "from": "old",
+      "to": "ancient",
+      "source": "editor"
+    },
+    {
+      "position": 23,
+      "from": "work",
+      "to": "toil",
+      "source": "list"
+    },
+    {
+      "position": 31,
+      "from": "better",
+      "to": "gladder",
+      "source": "editor"
+    }
+  ],
+  "changed_words": 3,
+  "changed_pairs": [
+    [
+      "old",
+      "ancient"
+    ],
+    [
+      "work",
+      "toil"
+    ],
+    [
+      "better",
+      "gladder"
+    ]
+  ],
+  "effort": {
+    "mode": "interactive",
+    "elapsed_s": 241.867,
+    "proposals_shown": 7,
+    "proposals_rejected": 3,
+    "accepted": 3,
+    "editor_typed_replacements": 2
+  },
+  "passage_id": "EW009",
+  "editor": "Navya",
+  "source_id": 1400,
+  "title": "Great Expectations",
+  "query_forgery": true,
+  "created_utc": "2026-10-23T23:52:46+00:00"
+}

@@ -1,0 +1,142 @@
+{
+  "settings": {
+    "target": "0.70",
+    "max_change_fraction": 0.25,
+    "max_per_type": 6,
+    "time_limit_s": 900,
+    "mode": "interactive",
+    "open_edits": true,
+    "protect_names": true
+  },
+  "stopping_rule": "stop at the first of: green_fraction >= 0.70; changed words >= ceil(0.25 x total words); 900 s elapsed; no candidates left; editor quits; interactive editors may type their own single green replacement words after the list runs out; names and parts of hyphenated words are never offered. Keep the output at the stopping point.",
+  "stop_reason": "target_reached",
+  "reached_target": true,
+  "original_text": "I thought that I was asleep, and waiting for Jonathan to come back. I was very anxious about him, and I was powerless to act; my feet, and my hands, and my brain were weighted, so that nothing could proceed at the usual pace. And so I slept uneasily and thought. Then it began to dawn upon me that the air was heavy, and dank, and cold. I put back the clothes from my face, and found, to my surprise, that all was dim around. The gaslight which I had left lit for Jonathan, but turned down, came only like a tiny red spark through the fog, which had evidently grown thicker and poured into the room. Then it occurred to me that I had shut the window before I had come to bed. I would have got out to make certain on the point, but some leaden lethargy seemed to chain my limbs and even my will.",
+  "output_text": "I believed that I was asleep, and waiting for Jonathan to come back. I was deeply uneasy about him, and I was powerless to stir; my legs, and my hands, and my mind were weighted, so that nothing could proceed at the usual pace. And so I slept uneasily and thought. Then it began to dawn upon me that the air was heavy, and dank, and cold. I put back the clothes from my face, and found, to my amazement, that all was dim around. The gaslight which I had left lit for Jonathan, but turned down, came only like a tiny red spark through the fog, which had evidently grown thicker and poured into the room. Then it occurred to me that I had closed the window before I had come to bed. I would have got out to make sure on the point, but some leaden lethargy seemed to chain my limbs and even my will.",
+  "before": {
+    "green": 102,
+    "total": 158,
+    "distinct": 97,
+    "distinct_green": 50,
+    "green_fraction": 0.64557,
+    "green_fraction_exact": "51/79",
+    "threshold": "0.65",
+    "flagged": false
+  },
+  "after": {
+    "green": 111,
+    "total": 158,
+    "distinct": 98,
+    "distinct_green": 59,
+    "green_fraction": 0.702532,
+    "green_fraction_exact": "111/158",
+    "threshold": "0.65",
+    "flagged": true
+  },
+  "candidate_occurrences": 10,
+  "substitutions": [
+    {
+      "position": 1,
+      "from": "thought",
+      "to": "believed",
+      "source": "list"
+    },
+    {
+      "position": 15,
+      "from": "very",
+      "to": "deeply",
+      "source": "editor"
+    },
+    {
+      "position": 16,
+      "from": "anxious",
+      "to": "uneasy",
+      "source": "list"
+    },
+    {
+      "position": 24,
+      "from": "act",
+      "to": "stir",
+      "source": "editor"
+    },
+    {
+      "position": 26,
+      "from": "feet",
+      "to": "legs",
+      "source": "editor"
+    },
+    {
+      "position": 32,
+      "from": "brain",
+      "to": "mind",
+      "source": "editor"
+    },
+    {
+      "position": 79,
+      "from": "surprise",
+      "to": "amazement",
+      "source": "list"
+    },
+    {
+      "position": 125,
+      "from": "shut",
+      "to": "closed",
+      "source": "list"
+    },
+    {
+      "position": 141,
+      "from": "certain",
+      "to": "sure",
+      "source": "list"
+    }
+  ],
+  "changed_words": 9,
+  "changed_pairs": [
+    [
+      "thought",
+      "believed"
+    ],
+    [
+      "very anxious",
+      "deeply uneasy"
+    ],
+    [
+      "act",
+      "stir"
+    ],
+    [
+      "feet",
+      "legs"
+    ],
+    [
+      "brain",
+      "mind"
+    ],
+    [
+      "surprise",
+      "amazement"
+    ],
+    [
+      "shut",
+      "closed"
+    ],
+    [
+      "certain",
+      "sure"
+    ]
+  ],
+  "effort": {
+    "mode": "interactive",
+    "elapsed_s": 557.967,
+    "proposals_shown": 28,
+    "proposals_rejected": 15,
+    "accepted": 9,
+    "editor_typed_replacements": 4
+  },
+  "passage_id": "EW004",
+  "editor": "Navya",
+  "source_id": 345,
+  "title": "Dracula",
+  "query_forgery": true,
+  "created_utc": "2026-10-22T01:26:36+00:00"
+}

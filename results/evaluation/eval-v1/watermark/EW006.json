@@ -1,0 +1,138 @@
+{
+  "settings": {
+    "target": "0.70",
+    "max_change_fraction": 0.25,
+    "max_per_type": 6,
+    "time_limit_s": 900,
+    "mode": "interactive",
+    "open_edits": true,
+    "protect_names": true
+  },
+  "stopping_rule": "stop at the first of: green_fraction >= 0.70; changed words >= ceil(0.25 x total words); 900 s elapsed; no candidates left; editor quits; interactive editors may type their own single green replacement words after the list runs out; names and parts of hyphenated words are never offered. Keep the output at the stopping point.",
+  "stop_reason": "target_reached",
+  "reached_target": true,
+  "original_text": "Those who have never seen a living Martian can scarcely imagine the strange horror of its appearance. The peculiar V-shaped mouth with its pointed upper lip, the absence of brow ridges, the absence of a chin beneath the wedgelike lower lip, the incessant quivering of this mouth, the Gorgon groups of tentacles, the tumultuous breathing of the lungs in a strange atmosphere, the evident heaviness and painfulness of movement due to the greater gravitational energy of the earth—above all, the extraordinary intensity of the immense eyes—were at once vital, intense, inhuman, crippled and monstrous. There was something fungoid in the oily brown skin, something in the clumsy deliberation of the tedious movements unspeakably nasty.",
+  "output_text": "Those who have never witnessed a living Martian can scarcely imagine the unnatural dreadfulness of its look. The odd V-shaped mouth with its pointed upper lip, the absence of brow ridges, the absence of a chin beneath the wedgelike lower lip, the incessant twitching of this mouth, the Gorgon clusters of tentacles, the heaving heaving of the lungs in a strange atmosphere, the evident heaviness and painfulness of movement due to the greater gravitational energy of the earth—above all, the extraordinary intensity of the immense eyes—were at once vital, intense, inhuman, crippled and monstrous. There was something fungoid in the oily brown skin, something in the clumsy deliberation of the tedious movements unspeakably nasty.",
+  "before": {
+    "green": 73,
+    "total": 117,
+    "distinct": 81,
+    "distinct_green": 43,
+    "green_fraction": 0.623932,
+    "green_fraction_exact": "73/117",
+    "threshold": "0.65",
+    "flagged": false
+  },
+  "after": {
+    "green": 82,
+    "total": 117,
+    "distinct": 81,
+    "distinct_green": 51,
+    "green_fraction": 0.700855,
+    "green_fraction_exact": "82/117",
+    "threshold": "0.65",
+    "flagged": true
+  },
+  "candidate_occurrences": 4,
+  "substitutions": [
+    {
+      "position": 4,
+      "from": "seen",
+      "to": "witnessed",
+      "source": "editor"
+    },
+    {
+      "position": 12,
+      "from": "strange",
+      "to": "unnatural",
+      "source": "editor"
+    },
+    {
+      "position": 13,
+      "from": "horror",
+      "to": "dreadfulness",
+      "source": "editor"
+    },
+    {
+      "position": 16,
+      "from": "appearance",
+      "to": "look",
+      "source": "editor"
+    },
+    {
+      "position": 18,
+      "from": "peculiar",
+      "to": "odd",
+      "source": "list"
+    },
+    {
+      "position": 44,
+      "from": "quivering",
+      "to": "twitching",
+      "source": "editor"
+    },
+    {
+      "position": 50,
+      "from": "groups",
+      "to": "clusters",
+      "source": "editor"
+    },
+    {
+      "position": 54,
+      "from": "tumultuous",
+      "to": "heaving",
+      "source": "editor"
+    },
+    {
+      "position": 55,
+      "from": "breathing",
+      "to": "heaving",
+      "source": "editor"
+    }
+  ],
+  "changed_words": 9,
+  "changed_pairs": [
+    [
+      "seen",
+      "witnessed"
+    ],
+    [
+      "strange horror",
+      "unnatural dreadfulness"
+    ],
+    [
+      "appearance",
+      "look"
+    ],
+    [
+      "peculiar",
+      "odd"
+    ],
+    [
+      "quivering",
+      "twitching"
+    ],
+    [
+      "groups",
+      "clusters"
+    ],
+    [
+      "tumultuous breathing",
+      "heaving heaving"
+    ]
+  ],
+  "effort": {
+    "mode": "interactive",
+    "elapsed_s": 795.289,
+    "proposals_shown": 36,
+    "proposals_rejected": 13,
+    "accepted": 9,
+    "editor_typed_replacements": 8
+  },
+  "passage_id": "EW006",
+  "editor": "Navya",
+  "source_id": 36,
+  "title": "The War of the Worlds",
+  "query_forgery": false,
+  "created_utc": "2026-10-23T23:29:28+00:00"
+}

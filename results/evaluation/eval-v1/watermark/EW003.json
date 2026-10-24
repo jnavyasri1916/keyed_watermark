@@ -1,0 +1,174 @@
+{
+  "settings": {
+    "target": "0.70",
+    "max_change_fraction": 0.25,
+    "max_per_type": 6,
+    "time_limit_s": 900,
+    "mode": "interactive",
+    "open_edits": true,
+    "protect_names": true
+  },
+  "stopping_rule": "stop at the first of: green_fraction >= 0.70; changed words >= ceil(0.25 x total words); 900 s elapsed; no candidates left; editor quits; interactive editors may type their own single green replacement words after the list runs out; names and parts of hyphenated words are never offered. Keep the output at the stopping point.",
+  "stop_reason": "time_limit",
+  "reached_target": false,
+  "original_text": "“No, I give it up,” Alice replied: “what's the answer?”\n\n“I haven't the slightest idea,” said the Hatter.\n\n“Nor I,” said the March Hare.\n\nAlice sighed wearily. “I think you might do something better with the time,” she said, “than waste it in asking riddles that have no answers.”\n\n“If you knew Time as well as I do,” said the Hatter, “you wouldn't talk about wasting it. It's him.”\n\n“I don't know what you mean,” said Alice.\n\n“Of course you don't!” the Hatter said, tossing his head contemptuously. “I dare say you never even spoke to Time!”\n\n“Perhaps not,” Alice cautiously replied: “but I know I have to beat time when I learn music.”\n\n“Ah! that accounts for it,” said the Hatter. “He won't stand beating. Now, if you only kept on good terms with him, he'd do almost anything you liked with the clock.",
+  "output_text": "“No, I give it up,” Alice responded: “what's the answer?”\n\n“I haven't the faintest notion,” said the Hatter.\n\n“Nor I,” said the March Hare.\n\nAlice groaned tiredly. “I think you might do something better with the time,” she said, “than waste it in setting riddles that have no answers.”\n\n“If you knew Time as well as I do,” said the Hatter, “you wouldn't speak about squandering it. It's him.”\n\n“I don't know what you mean,” said Alice.\n\n“Of course you don't!” the Hatter said, jerking his head derisively. “I dare say you never even spoke to Time!”\n\n“Perhaps not,” Alice carefully responded: “but I know I have to beat time when I play music.”\n\n“Ah! that accounts for it,” said the Hatter. “He won't stand beating. Now, if you only kept on good terms with him, he'd do almost anything you liked with the clock.",
+  "before": {
+    "green": 75,
+    "total": 145,
+    "distinct": 89,
+    "distinct_green": 37,
+    "green_fraction": 0.517241,
+    "green_fraction_exact": "15/29",
+    "threshold": "0.65",
+    "flagged": false
+  },
+  "after": {
+    "green": 88,
+    "total": 145,
+    "distinct": 89,
+    "distinct_green": 49,
+    "green_fraction": 0.606897,
+    "green_fraction_exact": "88/145",
+    "threshold": "0.65",
+    "flagged": false
+  },
+  "candidate_occurrences": 6,
+  "substitutions": [
+    {
+      "position": 6,
+      "from": "replied",
+      "to": "responded",
+      "source": "list"
+    },
+    {
+      "position": 13,
+      "from": "slightest",
+      "to": "faintest",
+      "source": "editor"
+    },
+    {
+      "position": 14,
+      "from": "idea",
+      "to": "notion",
+      "source": "list"
+    },
+    {
+      "position": 25,
+      "from": "sighed",
+      "to": "groaned",
+      "source": "editor"
+    },
+    {
+      "position": 26,
+      "from": "wearily",
+      "to": "tiredly",
+      "source": "editor"
+    },
+    {
+      "position": 43,
+      "from": "asking",
+      "to": "setting",
+      "source": "editor"
+    },
+    {
+      "position": 63,
+      "from": "talk",
+      "to": "speak",
+      "source": "list"
+    },
+    {
+      "position": 65,
+      "from": "wasting",
+      "to": "squandering",
+      "source": "editor"
+    },
+    {
+      "position": 84,
+      "from": "tossing",
+      "to": "jerking",
+      "source": "editor"
+    },
+    {
+      "position": 87,
+      "from": "contemptuously",
+      "to": "derisively",
+      "source": "editor"
+    },
+    {
+      "position": 100,
+      "from": "cautiously",
+      "to": "carefully",
+      "source": "list"
+    },
+    {
+      "position": 101,
+      "from": "replied",
+      "to": "responded",
+      "source": "list"
+    },
+    {
+      "position": 112,
+      "from": "learn",
+      "to": "play",
+      "source": "editor"
+    }
+  ],
+  "changed_words": 13,
+  "changed_pairs": [
+    [
+      "replied",
+      "responded"
+    ],
+    [
+      "slightest idea",
+      "faintest notion"
+    ],
+    [
+      "sighed wearily",
+      "groaned tiredly"
+    ],
+    [
+      "asking",
+      "setting"
+    ],
+    [
+      "talk",
+      "speak"
+    ],
+    [
+      "wasting",
+      "squandering"
+    ],
+    [
+      "tossing",
+      "jerking"
+    ],
+    [
+      "contemptuously",
+      "derisively"
+    ],
+    [
+      "cautiously replied",
+      "carefully responded"
+    ],
+    [
+      "learn",
+      "play"
+    ]
+  ],
+  "effort": {
+    "mode": "interactive",
+    "elapsed_s": 929.642,
+    "proposals_shown": 35,
+    "proposals_rejected": 12,
+    "accepted": 13,
+    "editor_typed_replacements": 8
+  },
+  "passage_id": "EW003",
+  "editor": "Navya",
+  "source_id": 11,
+  "title": "Alice's Adventures in Wonderland",
+  "query_forgery": false,
+  "created_utc": "2026-10-22T01:17:18+00:00"
+}

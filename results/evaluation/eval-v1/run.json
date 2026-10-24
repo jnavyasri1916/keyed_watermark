@@ -1,0 +1,37 @@
+{
+  "phase": "evaluation",
+  "label": "eval-v1",
+  "created_utc": "2026-10-24T00:08:07+00:00",
+  "frozen_settings": {
+    "frozen_utc": "2026-10-21T21:20:56+00:00",
+    "key_path": "secrets/watermark_key.hex",
+    "key_fingerprint": "6a8c36d4a07b4464",
+    "rules_version": "wordrules-v1",
+    "synonyms_sha256": "62013d47398ee3c8336d595d09b507d2e44e6b2cbeea82335e48243dbb7c1f33",
+    "passages_sha256": "b9a1f0d24e9cc90e561501fb046457d7d5c143c63d21900038074798dd7a4d21",
+    "threshold": "0.65",
+    "comparison": "flag when green_fraction > threshold (exact rational comparison)",
+    "watermark": {
+      "target": "0.70",
+      "max_change_fraction": 0.25,
+      "max_per_type": 6,
+      "time_limit_s": 900,
+      "mode": "interactive",
+      "open_edits": true
+    },
+    "stopping_rule": "stop at the first of: green_fraction >= 0.70; changed words >= ceil(0.25 x total words); 900 s elapsed; no candidates left; editor quits; interactive editors may type their own single green replacement words after the list runs out; names and parts of hyphenated words are never offered. Keep the output at the stopping point.",
+    "calibration_run": "cal-005",
+    "threshold_reason": "...",
+    "environment": {
+      "python": "3.14.2",
+      "platform": "Linux-6.8.0-1064-azure-x86_64-with-glibc2.39",
+      "git_commit": "4f4e278b43f0f249f00fc30c806ad44e7b99e518"
+    }
+  },
+  "editor": "Navya",
+  "environment": {
+    "python": "3.14.2",
+    "platform": "Linux-6.8.0-1064-azure-x86_64-with-glibc2.39",
+    "git_commit": "d4d02d335ae7917d76a460fca79f6c57968925f7"
+  }
+}
