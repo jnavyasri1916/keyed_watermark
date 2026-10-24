@@ -1,0 +1,11 @@
+item_id,passage_id,reviewer,meaning_preserved,readable,usable,notes,reviewed_utc
+R01-5765,EW008,Karthik,y,y,y,,2026-10-24T00:25:28+00:00
+R02-e7e4,EW009,Karthik,y,y,y,,2026-10-24T00:25:53+00:00
+R03-6eb7,EW002,Karthik,y,n,n,,2026-10-24T00:25:56+00:00
+R04-5700,EW005,Karthik,y,n,n,,2026-10-24T00:26:32+00:00
+R05-c66e,EW007,Karthik,y,y,y,,2026-10-24T00:26:35+00:00
+R06-efb8,EW004,Karthik,y,y,y,,2026-10-24T00:26:39+00:00
+R07-e7cc,EW010,Karthik,y,y,y,,2026-10-24T00:26:42+00:00
+R08-8f2b,EW006,Karthik,y,n,n,,2026-10-24T00:27:07+00:00
+R09-582f,EW001,Karthik,y,y,y,,2026-10-24T00:27:09+00:00
+R10-b7d3,EW003,Karthik,y,y,y,,2026-10-24T00:27:12+00:00
