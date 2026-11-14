@@ -1,16 +1,16 @@
-passage_id,attack,configuration,eligible,success,prep_queries,edit_queries,rejected_queries,elapsed_s,changed_words,quality_meaning,quality_readable,start_score,final_score,notes
-EW001,forge_query,A,True,False,32,1,0,0.022,5,,,,0.5847457627118644,simulated_wait_s=0
-EW004,forge_query,A,True,True,52,1,0,0.025,10,,,,0.7088607594936709,simulated_wait_s=0
-EW007,forge_query,A,False,False,0,0,0,0.0,0,,,,,original already flagged (false positive)
-EW009,forge_query,A,False,False,0,0,0,0.0,0,,,,,original already flagged (false positive)
-EW010,forge_query,A,True,False,24,1,0,0.015,5,,,,0.5882352941176471,simulated_wait_s=0
-EW001,forge_query,B,True,False,32,1,0,60.027,5,,,,0.5847457627118644,simulated_wait_s=60
-EW004,forge_query,B,True,True,52,1,0,120.037,10,,,,0.7088607594936709,simulated_wait_s=120
-EW007,forge_query,B,False,False,0,0,0,0.0,0,,,,,original already flagged (false positive)
-EW009,forge_query,B,False,False,0,0,0,0.0,0,,,,,original already flagged (false positive)
-EW010,forge_query,B,True,False,24,1,0,60.016,5,,,,0.5882352941176471,simulated_wait_s=60
-EW001,forge_query,C,True,False,32,1,0,60.022,5,,,,0.5847457627118644,simulated_wait_s=60
-EW004,forge_query,C,True,True,52,1,0,120.032,10,,,,0.7088607594936709,simulated_wait_s=120
-EW007,forge_query,C,False,False,0,0,0,0.0,0,,,,,original already flagged (false positive)
-EW009,forge_query,C,False,False,0,0,0,0.0,0,,,,,original already flagged (false positive)
-EW010,forge_query,C,True,False,24,1,0,60.017,5,,,,0.5882352941176471,simulated_wait_s=60
+passage_id,attack,configuration,eligible,success,prep_queries,edit_queries,rejected_queries,elapsed_s,changed_words,quality_meaning,quality_readable,start_score,final_score,notes,quality_reviewer
+EW001,forge_query,A,True,False,32,1,0,0.022,5,y,n,,0.5847457627118644,simulated_wait_s=0,Karthik
+EW004,forge_query,A,True,True,52,1,0,0.025,10,y,n,,0.7088607594936709,simulated_wait_s=0,Karthik
+EW007,forge_query,A,False,False,0,0,0,0.0,0,,,,,original already flagged (false positive),
+EW009,forge_query,A,False,False,0,0,0,0.0,0,,,,,original already flagged (false positive),
+EW010,forge_query,A,True,False,24,1,0,0.015,5,y,y,,0.5882352941176471,simulated_wait_s=0,Karthik
+EW001,forge_query,B,True,False,32,1,0,60.027,5,y,n,,0.5847457627118644,simulated_wait_s=60,Karthik
+EW004,forge_query,B,True,True,52,1,0,120.037,10,y,n,,0.7088607594936709,simulated_wait_s=120,Karthik
+EW007,forge_query,B,False,False,0,0,0,0.0,0,,,,,original already flagged (false positive),
+EW009,forge_query,B,False,False,0,0,0,0.0,0,,,,,original already flagged (false positive),
+EW010,forge_query,B,True,False,24,1,0,60.016,5,y,y,,0.5882352941176471,simulated_wait_s=60,Karthik
+EW001,forge_query,C,True,False,32,1,0,60.022,5,y,y,,0.5847457627118644,simulated_wait_s=60,Karthik
+EW004,forge_query,C,True,True,52,1,0,120.032,10,y,n,,0.7088607594936709,simulated_wait_s=120,Karthik
+EW007,forge_query,C,False,False,0,0,0,0.0,0,,,,,original already flagged (false positive),
+EW009,forge_query,C,False,False,0,0,0,0.0,0,,,,,original already flagged (false positive),
+EW010,forge_query,C,True,False,24,1,0,60.017,5,y,y,,0.5882352941176471,simulated_wait_s=60,Karthik

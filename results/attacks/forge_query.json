@@ -10,11 +10,12 @@
     "rejected_queries": 0,
     "elapsed_s": 0.022,
     "changed_words": 5,
-    "quality_meaning": "",
-    "quality_readable": "",
+    "quality_meaning": "y",
+    "quality_readable": "n",
     "start_score": null,
     "final_score": 0.5847457627118644,
-    "notes": "simulated_wait_s=0"
+    "notes": "simulated_wait_s=0",
+    "quality_reviewer": "Karthik"
   },
   {
     "passage_id": "EW004",
@@ -27,11 +28,12 @@
     "rejected_queries": 0,
     "elapsed_s": 0.025,
     "changed_words": 10,
-    "quality_meaning": "",
-    "quality_readable": "",
+    "quality_meaning": "y",
+    "quality_readable": "n",
     "start_score": null,
     "final_score": 0.7088607594936709,
-    "notes": "simulated_wait_s=0"
+    "notes": "simulated_wait_s=0",
+    "quality_reviewer": "Karthik"
   },
   {
     "passage_id": "EW007",
@@ -78,11 +80,12 @@
     "rejected_queries": 0,
     "elapsed_s": 0.015,
     "changed_words": 5,
-    "quality_meaning": "",
-    "quality_readable": "",
+    "quality_meaning": "y",
+    "quality_readable": "y",
     "start_score": null,
     "final_score": 0.5882352941176471,
-    "notes": "simulated_wait_s=0"
+    "notes": "simulated_wait_s=0",
+    "quality_reviewer": "Karthik"
   },
   {
     "passage_id": "EW001",
@@ -95,11 +98,12 @@
     "rejected_queries": 0,
     "elapsed_s": 60.027,
     "changed_words": 5,
-    "quality_meaning": "",
-    "quality_readable": "",
+    "quality_meaning": "y",
+    "quality_readable": "n",
     "start_score": null,
     "final_score": 0.5847457627118644,
-    "notes": "simulated_wait_s=60"
+    "notes": "simulated_wait_s=60",
+    "quality_reviewer": "Karthik"
   },
   {
     "passage_id": "EW004",
@@ -112,11 +116,12 @@
     "rejected_queries": 0,
     "elapsed_s": 120.037,
     "changed_words": 10,
-    "quality_meaning": "",
-    "quality_readable": "",
+    "quality_meaning": "y",
+    "quality_readable": "n",
     "start_score": null,
     "final_score": 0.7088607594936709,
-    "notes": "simulated_wait_s=120"
+    "notes": "simulated_wait_s=120",
+    "quality_reviewer": "Karthik"
   },
   {
     "passage_id": "EW007",
@@ -163,11 +168,12 @@
     "rejected_queries": 0,
     "elapsed_s": 60.016,
     "changed_words": 5,
-    "quality_meaning": "",
-    "quality_readable": "",
+    "quality_meaning": "y",
+    "quality_readable": "y",
     "start_score": null,
     "final_score": 0.5882352941176471,
-    "notes": "simulated_wait_s=60"
+    "notes": "simulated_wait_s=60",
+    "quality_reviewer": "Karthik"
   },
   {
     "passage_id": "EW001",
@@ -180,11 +186,12 @@
     "rejected_queries": 0,
     "elapsed_s": 60.022,
     "changed_words": 5,
-    "quality_meaning": "",
-    "quality_readable": "",
+    "quality_meaning": "y",
+    "quality_readable": "y",
     "start_score": null,
     "final_score": 0.5847457627118644,
-    "notes": "simulated_wait_s=60"
+    "notes": "simulated_wait_s=60",
+    "quality_reviewer": "Karthik"
   },
   {
     "passage_id": "EW004",
@@ -197,11 +204,12 @@
     "rejected_queries": 0,
     "elapsed_s": 120.032,
     "changed_words": 10,
-    "quality_meaning": "",
-    "quality_readable": "",
+    "quality_meaning": "y",
+    "quality_readable": "n",
     "start_score": null,
     "final_score": 0.7088607594936709,
-    "notes": "simulated_wait_s=120"
+    "notes": "simulated_wait_s=120",
+    "quality_reviewer": "Karthik"
   },
   {
     "passage_id": "EW007",
@@ -248,10 +256,11 @@
     "rejected_queries": 0,
     "elapsed_s": 60.017,
     "changed_words": 5,
-    "quality_meaning": "",
-    "quality_readable": "",
+    "quality_meaning": "y",
+    "quality_readable": "y",
     "start_score": null,
     "final_score": 0.5882352941176471,
-    "notes": "simulated_wait_s=60"
+    "notes": "simulated_wait_s=60",
+    "quality_reviewer": "Karthik"
   }
 ]
