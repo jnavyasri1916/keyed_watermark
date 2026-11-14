@@ -128,6 +128,12 @@ import it. Its fingerprint is recorded in the frozen settings and every run.
 
 ## Contribution statement
 
-| Member | Work | Commits |
-|---|---|---|
-| | | |
+## Contribution statement
+
+### Milestone 1
+- **Navya:** data collection and split, calibration runs, evaluation, watermarking edits. Commits: [link], [link]
+- **Karthik:** detector review, blind quality checks, threat model. Commits: [link], [link]
+
+### Milestone 2
+- **Navya:** service, driver, CLI; Attack 1 (removal) and Attack 3 (query forgery); attack analysis. Commits: [link], [link]
+- **Karthik:** Attack 2 (key forgery); blind quality checks; policy memo. Commits: [link], [link]

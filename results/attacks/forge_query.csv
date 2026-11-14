@@ -5,12 +5,12 @@ EW007,forge_query,A,False,False,0,0,0,0.0,0,,,,,original already flagged (false 
 EW009,forge_query,A,False,False,0,0,0,0.0,0,,,,,original already flagged (false positive),
 EW010,forge_query,A,True,False,24,1,0,0.012,5,y,y,,0.5882352941176471,simulated_wait_s=0,Karthik
 EW001,forge_query,B,True,False,32,1,0,60.025,5,y,y,,0.5847457627118644,simulated_wait_s=60,Karthik
-EW004,forge_query,B,True,True,52,1,0,120.04,10,y,n,,0.7088607594936709,simulated_wait_s=120,Karthik
+EW004,forge_query,B,True,True,52,1,0,120.04,10,y,y,,0.7088607594936709,simulated_wait_s=120,Karthik
 EW007,forge_query,B,False,False,0,0,0,0.0,0,,,,,original already flagged (false positive),
 EW009,forge_query,B,False,False,0,0,0,0.0,0,,,,,original already flagged (false positive),
 EW010,forge_query,B,True,False,24,1,0,60.017,5,y,y,,0.5882352941176471,simulated_wait_s=60,Karthik
 EW001,forge_query,C,True,False,32,1,0,60.026,5,y,y,,0.5847457627118644,simulated_wait_s=60,Karthik
-EW004,forge_query,C,True,True,52,1,0,120.031,10,y,n,,0.7088607594936709,simulated_wait_s=120,Karthik
+EW004,forge_query,C,True,True,52,1,0,120.031,10,y,y,,0.7088607594936709,simulated_wait_s=120,Karthik
 EW007,forge_query,C,False,False,0,0,0,0.0,0,,,,,original already flagged (false positive),
 EW009,forge_query,C,False,False,0,0,0,0.0,0,,,,,original already flagged (false positive),
 EW010,forge_query,C,True,False,24,1,0,60.021,5,y,y,,0.5882352941176471,simulated_wait_s=60,Karthik
