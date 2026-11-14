@@ -8,14 +8,13 @@
     "prep_queries": 32,
     "edit_queries": 1,
     "rejected_queries": 0,
-    "elapsed_s": 0.022,
+    "elapsed_s": 0.03,
     "changed_words": 5,
-    "quality_meaning": "y",
-    "quality_readable": "n",
+    "quality_meaning": "",
+    "quality_readable": "",
     "start_score": null,
     "final_score": 0.5847457627118644,
-    "notes": "simulated_wait_s=0",
-    "quality_reviewer": "Karthik"
+    "notes": "simulated_wait_s=0"
   },
   {
     "passage_id": "EW004",
@@ -26,14 +25,13 @@
     "prep_queries": 52,
     "edit_queries": 1,
     "rejected_queries": 0,
-    "elapsed_s": 0.025,
+    "elapsed_s": 0.03,
     "changed_words": 10,
-    "quality_meaning": "y",
-    "quality_readable": "n",
+    "quality_meaning": "",
+    "quality_readable": "",
     "start_score": null,
     "final_score": 0.7088607594936709,
-    "notes": "simulated_wait_s=0",
-    "quality_reviewer": "Karthik"
+    "notes": "simulated_wait_s=0"
   },
   {
     "passage_id": "EW007",
@@ -78,14 +76,13 @@
     "prep_queries": 24,
     "edit_queries": 1,
     "rejected_queries": 0,
-    "elapsed_s": 0.015,
+    "elapsed_s": 0.012,
     "changed_words": 5,
-    "quality_meaning": "y",
-    "quality_readable": "y",
+    "quality_meaning": "",
+    "quality_readable": "",
     "start_score": null,
     "final_score": 0.5882352941176471,
-    "notes": "simulated_wait_s=0",
-    "quality_reviewer": "Karthik"
+    "notes": "simulated_wait_s=0"
   },
   {
     "passage_id": "EW001",
@@ -96,14 +93,13 @@
     "prep_queries": 32,
     "edit_queries": 1,
     "rejected_queries": 0,
-    "elapsed_s": 60.027,
+    "elapsed_s": 60.032,
     "changed_words": 5,
-    "quality_meaning": "y",
-    "quality_readable": "n",
+    "quality_meaning": "",
+    "quality_readable": "",
     "start_score": null,
     "final_score": 0.5847457627118644,
-    "notes": "simulated_wait_s=60",
-    "quality_reviewer": "Karthik"
+    "notes": "simulated_wait_s=60"
   },
   {
     "passage_id": "EW004",
@@ -114,14 +110,13 @@
     "prep_queries": 52,
     "edit_queries": 1,
     "rejected_queries": 0,
-    "elapsed_s": 120.037,
+    "elapsed_s": 120.04,
     "changed_words": 10,
-    "quality_meaning": "y",
-    "quality_readable": "n",
+    "quality_meaning": "",
+    "quality_readable": "",
     "start_score": null,
     "final_score": 0.7088607594936709,
-    "notes": "simulated_wait_s=120",
-    "quality_reviewer": "Karthik"
+    "notes": "simulated_wait_s=120"
   },
   {
     "passage_id": "EW007",
@@ -166,14 +161,13 @@
     "prep_queries": 24,
     "edit_queries": 1,
     "rejected_queries": 0,
-    "elapsed_s": 60.016,
+    "elapsed_s": 60.03,
     "changed_words": 5,
-    "quality_meaning": "y",
-    "quality_readable": "y",
+    "quality_meaning": "",
+    "quality_readable": "",
     "start_score": null,
     "final_score": 0.5882352941176471,
-    "notes": "simulated_wait_s=60",
-    "quality_reviewer": "Karthik"
+    "notes": "simulated_wait_s=60"
   },
   {
     "passage_id": "EW001",
@@ -184,14 +178,13 @@
     "prep_queries": 32,
     "edit_queries": 1,
     "rejected_queries": 0,
-    "elapsed_s": 60.022,
+    "elapsed_s": 60.038,
     "changed_words": 5,
-    "quality_meaning": "y",
-    "quality_readable": "y",
+    "quality_meaning": "",
+    "quality_readable": "",
     "start_score": null,
     "final_score": 0.5847457627118644,
-    "notes": "simulated_wait_s=60",
-    "quality_reviewer": "Karthik"
+    "notes": "simulated_wait_s=60"
   },
   {
     "passage_id": "EW004",
@@ -202,14 +195,13 @@
     "prep_queries": 52,
     "edit_queries": 1,
     "rejected_queries": 0,
-    "elapsed_s": 120.032,
+    "elapsed_s": 120.07,
     "changed_words": 10,
-    "quality_meaning": "y",
-    "quality_readable": "n",
+    "quality_meaning": "",
+    "quality_readable": "",
     "start_score": null,
     "final_score": 0.7088607594936709,
-    "notes": "simulated_wait_s=120",
-    "quality_reviewer": "Karthik"
+    "notes": "simulated_wait_s=120"
   },
   {
     "passage_id": "EW007",
@@ -254,13 +246,12 @@
     "prep_queries": 24,
     "edit_queries": 1,
     "rejected_queries": 0,
-    "elapsed_s": 60.017,
+    "elapsed_s": 60.024,
     "changed_words": 5,
-    "quality_meaning": "y",
-    "quality_readable": "y",
+    "quality_meaning": "",
+    "quality_readable": "",
     "start_score": null,
     "final_score": 0.5882352941176471,
-    "notes": "simulated_wait_s=60",
-    "quality_reviewer": "Karthik"
+    "notes": "simulated_wait_s=60"
   }
 ]
