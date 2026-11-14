@@ -10,12 +10,11 @@
     "rejected_queries": 0,
     "elapsed_s": 0.0,
     "changed_words": 5,
-    "quality_meaning": "y",
-    "quality_readable": "n",
+    "quality_meaning": "",
+    "quality_readable": "",
     "start_score": null,
     "final_score": 0.5847457627118644,
-    "notes": "",
-    "quality_reviewer": "Navya"
+    "notes": ""
   },
   {
     "passage_id": "EW002",
@@ -28,12 +27,11 @@
     "rejected_queries": 0,
     "elapsed_s": 0.0,
     "changed_words": 4,
-    "quality_meaning": "y",
-    "quality_readable": "y",
+    "quality_meaning": "",
+    "quality_readable": "",
     "start_score": null,
     "final_score": 0.5680473372781065,
-    "notes": "",
-    "quality_reviewer": "Navya"
+    "notes": ""
   },
   {
     "passage_id": "EW003",
@@ -46,12 +44,11 @@
     "rejected_queries": 0,
     "elapsed_s": 0.0,
     "changed_words": 6,
-    "quality_meaning": "y",
-    "quality_readable": "y",
+    "quality_meaning": "",
+    "quality_readable": "",
     "start_score": null,
     "final_score": 0.5586206896551724,
-    "notes": "",
-    "quality_reviewer": "Navya"
+    "notes": ""
   },
   {
     "passage_id": "EW004",
@@ -64,12 +61,11 @@
     "rejected_queries": 0,
     "elapsed_s": 0.0,
     "changed_words": 1,
-    "quality_meaning": "y",
-    "quality_readable": "y",
+    "quality_meaning": "",
+    "quality_readable": "",
     "start_score": null,
     "final_score": 0.6518987341772152,
-    "notes": "",
-    "quality_reviewer": "Navya"
+    "notes": ""
   },
   {
     "passage_id": "EW005",
@@ -82,12 +78,11 @@
     "rejected_queries": 0,
     "elapsed_s": 0.0,
     "changed_words": 2,
-    "quality_meaning": "y",
-    "quality_readable": "y",
+    "quality_meaning": "",
+    "quality_readable": "",
     "start_score": null,
     "final_score": 0.546448087431694,
-    "notes": "",
-    "quality_reviewer": "Navya"
+    "notes": ""
   },
   {
     "passage_id": "EW006",
@@ -100,12 +95,11 @@
     "rejected_queries": 0,
     "elapsed_s": 0.0,
     "changed_words": 4,
-    "quality_meaning": "y",
-    "quality_readable": "y",
+    "quality_meaning": "",
+    "quality_readable": "",
     "start_score": null,
     "final_score": 0.6581196581196581,
-    "notes": "",
-    "quality_reviewer": "Navya"
+    "notes": ""
   },
   {
     "passage_id": "EW007",
@@ -135,12 +129,11 @@
     "rejected_queries": 0,
     "elapsed_s": 0.0,
     "changed_words": 3,
-    "quality_meaning": "y",
-    "quality_readable": "y",
+    "quality_meaning": "",
+    "quality_readable": "",
     "start_score": null,
     "final_score": 0.6410256410256411,
-    "notes": "",
-    "quality_reviewer": "Navya"
+    "notes": ""
   },
   {
     "passage_id": "EW009",
@@ -170,11 +163,10 @@
     "rejected_queries": 0,
     "elapsed_s": 0.0,
     "changed_words": 5,
-    "quality_meaning": "y",
-    "quality_readable": "y",
+    "quality_meaning": "",
+    "quality_readable": "",
     "start_score": null,
     "final_score": 0.5882352941176471,
-    "notes": "",
-    "quality_reviewer": "Navya"
+    "notes": ""
   }
 ]
