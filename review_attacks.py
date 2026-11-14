@@ -84,6 +84,8 @@ def main():
             continue
         if r["attack"] == "removal_char":   # character tests need no meaning review
             continue
+        if r.get("quality_meaning"):        # already reviewed in an earlier run
+            continue
         pid = r["passage_id"]
         cfg = r.get("configuration") or ""
         key = f"{pid}:{r['attack']}:{cfg}"
@@ -113,8 +115,13 @@ def main():
     # refresh the CSV too
     if rows:
         import csv
+        fieldnames = []
+        for row in rows:
+            for k in row:
+                if k not in fieldnames:
+                    fieldnames.append(k)
         with (RESULTS / f"{attack}.csv").open("w", newline="") as fh:
-            w = csv.DictWriter(fh, fieldnames=list(rows[0].keys()))
+            w = csv.DictWriter(fh, fieldnames=fieldnames, extrasaction="ignore")
             w.writeheader(); w.writerows(rows)
     print(f"\nSaved your verdicts to {path} (reviewer: {reviewer or 'unnamed'}).")
 
