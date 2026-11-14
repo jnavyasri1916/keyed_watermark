@@ -53,6 +53,12 @@ class PatientClient:
         raise RuntimeError("still rate-limited after max_waits windows")
 
 RESULTS = Path("results/attacks")
+
+
+def save_texts(attack, texts):
+    (RESULTS).mkdir(parents=True, exist_ok=True)
+    import json as _j
+    (RESULTS / f"{attack}_texts.json").write_text(_j.dumps(texts, indent=2))
 STATE = Path("service_state/attacks")
 
 
@@ -68,6 +74,7 @@ def eval_watermark_passages():
 
 
 def run_removal(driver: Driver):
+    texts = {}
     # Removal is not part of the Attack-3 A/B/C comparison, so it runs under a
     # score service WITHOUT a rate limit (config A): the attacker simply queries
     # as needed. Rate-limit cost is studied separately in Attack 3.
@@ -95,6 +102,7 @@ def run_removal(driver: Driver):
             m.final_score = driver.true_score(res["text"])
             m.edit_queries = budget.queries
             m.changed_words = res.get("changed_words", 0)
+            texts[f"{p['id']}:removal_wordsub:"] = res["text"]
         except Exception as e:
             m.notes = f"{type(e).__name__}: {e}"; m.edit_queries = budget.queries
         rows.append(m)
@@ -116,6 +124,7 @@ def run_removal(driver: Driver):
                 rows.append(cm)
         except Exception as e:
             rows.append(Measurement(p["id"], "removal_char", notes=f"{type(e).__name__}: {e}"))
+    save_texts("removal", texts)
     driver.save(rows, RESULTS / "removal.json")
     return rows
 
@@ -124,6 +133,7 @@ def run_forge_key(driver: Driver):
     driver.start_configuration("A", STATE / "forge_key")
     key = load_key()
     rows = []
+    texts = {}
     for p in eval_watermark_passages():
         m = Measurement(p["id"], "forge_key", configuration="key")
         client = driver.client(driver.account(f"atk-{p['id']}"))
@@ -137,11 +147,13 @@ def run_forge_key(driver: Driver):
             m.final_score = driver.true_score(res["text"])
             m.changed_words = res.get("changed_words", 0)
             m.edit_queries = budget.queries
+            texts[f"{p['id']}:forge_key:key"] = res["text"]
         except NotImplementedError:
             m.notes = "TODO: forge_with_key not implemented"
         except Exception as e:
             m.notes = f"{type(e).__name__}: {e}"
         rows.append(m)
+    save_texts("forge_key", texts)
     driver.save(rows, RESULTS / "forge_key.json")
     return rows
 
@@ -149,6 +161,7 @@ def run_forge_key(driver: Driver):
 def run_forge_query(driver: Driver):
     selected = [p for p in eval_watermark_passages() if p.get("query_forgery")]
     rows = []
+    texts = {}
     for cfg in ("A", "B", "C"):
         driver.start_configuration(cfg, STATE / f"forge_query_{cfg}")
         learned: dict[str, int] = {}          # colours reused within a configuration
@@ -168,6 +181,7 @@ def run_forge_query(driver: Driver):
                 m.changed_words = res.get("changed_words", 0)
                 m.prep_queries = res.get("prep_queries", 0)
                 m.edit_queries = res.get("edit_queries", 0)
+                texts[f"{p['id']}:forge_query:{cfg}"] = res["text"]
             except NotImplementedError:
                 m.notes = "TODO: forge_with_queries not implemented"
             except Exception as e:
@@ -176,6 +190,7 @@ def run_forge_query(driver: Driver):
             m.elapsed_s = round(budget.elapsed + waited, 3)
             m.notes = (m.notes + f" simulated_wait_s={waited:g}").strip()
             rows.append(m)
+    save_texts("forge_query", texts)
     driver.save(rows, RESULTS / "forge_query.json")
     return rows
 
