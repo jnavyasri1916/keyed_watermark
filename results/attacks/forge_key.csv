@@ -1,0 +1,11 @@
+passage_id,attack,configuration,eligible,success,prep_queries,edit_queries,rejected_queries,elapsed_s,changed_words,quality_meaning,quality_readable,start_score,final_score,notes
+EW001,forge_key,key,True,False,0,1,0,0.0,5,,,,0.5847457627118644,
+EW002,forge_key,key,True,False,0,1,0,0.0,4,,,,0.5680473372781065,
+EW003,forge_key,key,True,False,0,1,0,0.0,6,,,,0.5586206896551724,
+EW004,forge_key,key,True,True,0,1,0,0.0,1,,,,0.6518987341772152,
+EW005,forge_key,key,True,False,0,1,0,0.0,2,,,,0.546448087431694,
+EW006,forge_key,key,True,True,0,1,0,0.0,4,,,,0.6581196581196581,
+EW007,forge_key,key,False,False,0,0,0,0.0,0,,,,,original already flagged (false positive)
+EW008,forge_key,key,True,False,0,1,0,0.0,3,,,,0.6410256410256411,
+EW009,forge_key,key,False,False,0,0,0,0.0,0,,,,,original already flagged (false positive)
+EW010,forge_key,key,True,False,0,1,0,0.0,5,,,,0.5882352941176471,
