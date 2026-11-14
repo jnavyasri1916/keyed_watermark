@@ -1,0 +1,11 @@
+passage_id,attack,configuration,eligible,success,prep_queries,edit_queries,rejected_queries,elapsed_s,changed_words,quality_meaning,quality_readable,start_score,final_score,notes
+EW001,removal_query,,True,True,0,0,0,0.0,0,,,0.635593220338983,0.635593220338983,
+EW002,removal_query,,True,True,0,0,0,0.0,0,,,0.6331360946745562,0.6331360946745562,
+EW003,removal_query,,True,True,0,0,0,0.0,0,,,0.6068965517241379,0.6068965517241379,
+EW004,removal_query,,True,False,0,19,0,0.0,0,,,0.7025316455696202,,RateLimitError: rate limit exceeded
+EW005,removal_query,,True,True,0,0,0,0.0,0,,,0.6065573770491803,0.6065573770491803,
+EW006,removal_query,,True,False,0,19,0,0.0,0,,,0.7008547008547008,,RateLimitError: rate limit exceeded
+EW007,removal_query,,True,False,0,19,0,0.0,0,,,0.7063492063492064,,RateLimitError: rate limit exceeded
+EW008,removal_query,,True,False,0,19,0,0.0,0,,,0.7051282051282052,,RateLimitError: rate limit exceeded
+EW009,removal_query,,True,False,0,19,0,0.0,0,,,0.7027027027027027,,RateLimitError: rate limit exceeded
+EW010,removal_query,,True,True,0,0,0,0.0,0,,,0.6,0.6,
