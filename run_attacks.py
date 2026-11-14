@@ -85,7 +85,9 @@ def run_removal(driver: Driver):
             m.eligible = False
             m.notes = "watermarked output not flagged (M1 watermark did not reach threshold)"
             rows.append(m); continue
-        client = driver.client(driver.account(f"atk-{p['id']}"))
+        # Variant 1: word substitution
+        m.attack = "removal_wordsub"
+        client = driver.client(driver.account(f"atk-ws-{p['id']}"))
         budget = Budget().start()
         try:
             res = removal.word_substitution(client, p["watermarked"], budget)
@@ -93,11 +95,27 @@ def run_removal(driver: Driver):
             m.final_score = driver.true_score(res["text"])
             m.edit_queries = budget.queries
             m.changed_words = res.get("changed_words", 0)
-        except NotImplementedError:
-            m.notes = "TODO: word_substitution not implemented"
-        except Exception as e:  # budget exceeded etc.
+        except Exception as e:
             m.notes = f"{type(e).__name__}: {e}"; m.edit_queries = budget.queries
         rows.append(m)
+
+        # Variant 2: character changes (case/punctuation/zero-width). The three
+        # tests share one budget per passage (spec 5.2), each from a fresh copy.
+        client2 = driver.client(driver.account(f"atk-cc-{p['id']}"))
+        cbudget = Budget().start()
+        try:
+            cres = removal.character_changes(client2, p["watermarked"], cbudget)
+            for name, rr in cres.items():
+                cm = Measurement(p["id"], "removal_char", configuration=name)
+                cm.start_score = m.start_score
+                cm.success = rr["unflagged"]
+                cm.final_score = driver.true_score(rr["text"])
+                cm.edit_queries = 1
+                cm.notes = ("prediction: normalized away -> stays flagged"
+                            if not rr.get("predicted_unflagged", False) else "")
+                rows.append(cm)
+        except Exception as e:
+            rows.append(Measurement(p["id"], "removal_char", notes=f"{type(e).__name__}: {e}"))
     driver.save(rows, RESULTS / "removal.json")
     return rows
 
