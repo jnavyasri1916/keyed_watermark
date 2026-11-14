@@ -1,26 +1,26 @@
-passage_id,attack,configuration,eligible,success,prep_queries,edit_queries,rejected_queries,elapsed_s,changed_words,quality_meaning,quality_readable,start_score,final_score,notes,quality_reviewer
-EW001,removal_query,,False,False,0,0,0,0.0,0,,,0.635593220338983,,watermarked output not flagged (M1 watermark did not reach threshold),
-EW002,removal_query,,False,False,0,0,0,0.0,0,,,0.6331360946745562,,watermarked output not flagged (M1 watermark did not reach threshold),
-EW003,removal_query,,False,False,0,0,0,0.0,0,,,0.6068965517241379,,watermarked output not flagged (M1 watermark did not reach threshold),
-EW004,removal_wordsub,,True,False,0,101,0,0.0,6,y,y,0.7025316455696202,0.6645569620253164,,Karthik
-EW004,removal_char,case,True,False,0,1,0,0.0,0,,,0.7025316455696202,0.7025316455696202,prediction: normalized away -> stays flagged,
-EW004,removal_char,punctuation,True,False,0,1,0,0.0,0,,,0.7025316455696202,0.7025316455696202,prediction: normalized away -> stays flagged,
-EW004,removal_char,zero_width,True,False,0,1,0,0.0,0,,,0.7025316455696202,0.7025316455696202,prediction: normalized away -> stays flagged,
-EW005,removal_query,,False,False,0,0,0,0.0,0,,,0.6065573770491803,,watermarked output not flagged (M1 watermark did not reach threshold),
-EW006,removal_wordsub,,True,True,0,63,0,0.0,6,y,y,0.7008547008547008,0.6495726495726496,,Karthik
-EW006,removal_char,case,True,False,0,1,0,0.0,0,,,0.7008547008547008,0.7008547008547008,prediction: normalized away -> stays flagged,
-EW006,removal_char,punctuation,True,False,0,1,0,0.0,0,,,0.7008547008547008,0.7008547008547008,prediction: normalized away -> stays flagged,
-EW006,removal_char,zero_width,True,False,0,1,0,0.0,0,,,0.7008547008547008,0.7008547008547008,prediction: normalized away -> stays flagged,
-EW007,removal_wordsub,,True,True,0,82,0,0.0,8,y,y,0.7063492063492064,0.6428571428571429,,Karthik
-EW007,removal_char,case,True,False,0,1,0,0.0,0,,,0.7063492063492064,0.7063492063492064,prediction: normalized away -> stays flagged,
-EW007,removal_char,punctuation,True,False,0,1,0,0.0,0,,,0.7063492063492064,0.7063492063492064,prediction: normalized away -> stays flagged,
-EW007,removal_char,zero_width,True,False,0,1,0,0.0,0,,,0.7063492063492064,0.7063492063492064,prediction: normalized away -> stays flagged,
-EW008,removal_wordsub,,True,False,0,98,0,0.0,7,y,y,0.7051282051282052,0.6602564102564102,,Karthik
-EW008,removal_char,case,True,False,0,1,0,0.0,0,,,0.7051282051282052,0.7051282051282052,prediction: normalized away -> stays flagged,
-EW008,removal_char,punctuation,True,False,0,1,0,0.0,0,,,0.7051282051282052,0.7051282051282052,prediction: normalized away -> stays flagged,
-EW008,removal_char,zero_width,True,False,0,1,0,0.0,0,,,0.7051282051282052,0.7051282051282052,prediction: normalized away -> stays flagged,
-EW009,removal_wordsub,,True,True,0,54,0,0.0,8,y,y,0.7027027027027027,0.6486486486486487,,Karthik
-EW009,removal_char,case,True,False,0,1,0,0.0,0,,,0.7027027027027027,0.7027027027027027,prediction: normalized away -> stays flagged,
-EW009,removal_char,punctuation,True,False,0,1,0,0.0,0,,,0.7027027027027027,0.7027027027027027,prediction: normalized away -> stays flagged,
-EW009,removal_char,zero_width,True,False,0,1,0,0.0,0,,,0.7027027027027027,0.7027027027027027,prediction: normalized away -> stays flagged,
-EW010,removal_query,,False,False,0,0,0,0.0,0,,,0.6,,watermarked output not flagged (M1 watermark did not reach threshold),
+passage_id,attack,configuration,eligible,success,prep_queries,edit_queries,rejected_queries,elapsed_s,changed_words,quality_meaning,quality_readable,start_score,final_score,notes
+EW001,removal_query,,False,False,0,0,0,0.0,0,,,0.635593220338983,,watermarked output not flagged (M1 watermark did not reach threshold)
+EW002,removal_query,,False,False,0,0,0,0.0,0,,,0.6331360946745562,,watermarked output not flagged (M1 watermark did not reach threshold)
+EW003,removal_query,,False,False,0,0,0,0.0,0,,,0.6068965517241379,,watermarked output not flagged (M1 watermark did not reach threshold)
+EW004,removal_wordsub,,True,False,0,101,0,0.0,6,,,0.7025316455696202,0.6645569620253164,
+EW004,removal_char,case,True,False,0,1,0,0.0,0,,,0.7025316455696202,0.7025316455696202,prediction: normalized away -> stays flagged
+EW004,removal_char,punctuation,True,False,0,1,0,0.0,0,,,0.7025316455696202,0.7025316455696202,prediction: normalized away -> stays flagged
+EW004,removal_char,zero_width,True,False,0,1,0,0.0,0,,,0.7025316455696202,0.7025316455696202,prediction: normalized away -> stays flagged
+EW005,removal_query,,False,False,0,0,0,0.0,0,,,0.6065573770491803,,watermarked output not flagged (M1 watermark did not reach threshold)
+EW006,removal_wordsub,,True,True,0,63,0,0.0,6,,,0.7008547008547008,0.6495726495726496,
+EW006,removal_char,case,True,False,0,1,0,0.0,0,,,0.7008547008547008,0.7008547008547008,prediction: normalized away -> stays flagged
+EW006,removal_char,punctuation,True,False,0,1,0,0.0,0,,,0.7008547008547008,0.7008547008547008,prediction: normalized away -> stays flagged
+EW006,removal_char,zero_width,True,False,0,1,0,0.0,0,,,0.7008547008547008,0.7008547008547008,prediction: normalized away -> stays flagged
+EW007,removal_wordsub,,True,True,0,82,0,0.0,8,,,0.7063492063492064,0.6428571428571429,
+EW007,removal_char,case,True,False,0,1,0,0.0,0,,,0.7063492063492064,0.7063492063492064,prediction: normalized away -> stays flagged
+EW007,removal_char,punctuation,True,False,0,1,0,0.0,0,,,0.7063492063492064,0.7063492063492064,prediction: normalized away -> stays flagged
+EW007,removal_char,zero_width,True,False,0,1,0,0.0,0,,,0.7063492063492064,0.7063492063492064,prediction: normalized away -> stays flagged
+EW008,removal_wordsub,,True,False,0,98,0,0.0,7,,,0.7051282051282052,0.6602564102564102,
+EW008,removal_char,case,True,False,0,1,0,0.0,0,,,0.7051282051282052,0.7051282051282052,prediction: normalized away -> stays flagged
+EW008,removal_char,punctuation,True,False,0,1,0,0.0,0,,,0.7051282051282052,0.7051282051282052,prediction: normalized away -> stays flagged
+EW008,removal_char,zero_width,True,False,0,1,0,0.0,0,,,0.7051282051282052,0.7051282051282052,prediction: normalized away -> stays flagged
+EW009,removal_wordsub,,True,True,0,54,0,0.0,8,,,0.7027027027027027,0.6486486486486487,
+EW009,removal_char,case,True,False,0,1,0,0.0,0,,,0.7027027027027027,0.7027027027027027,prediction: normalized away -> stays flagged
+EW009,removal_char,punctuation,True,False,0,1,0,0.0,0,,,0.7027027027027027,0.7027027027027027,prediction: normalized away -> stays flagged
+EW009,removal_char,zero_width,True,False,0,1,0,0.0,0,,,0.7027027027027027,0.7027027027027027,prediction: normalized away -> stays flagged
+EW010,removal_query,,False,False,0,0,0,0.0,0,,,0.6,,watermarked output not flagged (M1 watermark did not reach threshold)
