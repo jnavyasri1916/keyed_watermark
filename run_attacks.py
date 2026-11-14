@@ -68,13 +68,23 @@ def eval_watermark_passages():
 
 
 def run_removal(driver: Driver):
-    driver.start_configuration("B", STATE / "removal")   # score + limit
+    # Removal is not part of the Attack-3 A/B/C comparison, so it runs under a
+    # score service WITHOUT a rate limit (config A): the attacker simply queries
+    # as needed. Rate-limit cost is studied separately in Attack 3.
+    driver.start_configuration("A", STATE / "removal")
     rows = []
     for p in eval_watermark_passages():
         m = Measurement(p["id"], "removal_query")
         if not p["watermarked"]:
             m.eligible = False; m.notes = "no watermarked output"; rows.append(m); continue
         m.start_score = driver.true_score(p["watermarked"])
+        # Eligibility (spec 5.2): the output must be FLAGGED (and usable). An
+        # output that is not flagged was never a successful watermark, so there
+        # is nothing to remove; exclude it instead of counting a trivial success.
+        if not driver.true_flag(p["watermarked"]):
+            m.eligible = False
+            m.notes = "watermarked output not flagged (M1 watermark did not reach threshold)"
+            rows.append(m); continue
         client = driver.client(driver.account(f"atk-{p['id']}"))
         budget = Budget().start()
         try:
