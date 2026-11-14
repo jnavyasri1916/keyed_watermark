@@ -34,17 +34,20 @@ accusations.
 | Quantity | Value |
 |---|---|
 | Threshold | 0.65 (flag when green fraction > 0.65) |
-| Unmarked evaluation passages flagged | **[from summary.md: k/150]** |
-| False-positive rate | **[from summary.md: x%]** |
-| 95% upper bound on the rate | **[from summary.md: x%]** |
-| Assumed annual unmarked submissions | [choose, e.g. 10,000] |
-| Expected false flags per year | [volume × rate] |
-| Expected false flags per year (95% upper bound) | [volume × upper bound] |
+| Unmarked evaluation passages flagged | 6 / 150 |
+| False-positive rate | 4.00% |
+| 95% upper bound on the rate (Clopper–Pearson) | 7.74% |
+| Assumed annual unmarked submissions | 10,000 |
+| Expected false flags per year | 400 |
+| Expected false flags per year (95% upper bound) | 774 |
 
-Our test passages are 19th / early-20th-century public-domain prose. Real
-submissions (modern student or workplace writing) differ in vocabulary and
-length, so the true false-positive rate could be higher or lower; the annual
-estimate above should be read as indicative, not exact.
+At a volume of 50,000 submissions the figures are 2,000 expected false flags
+(up to 3,871 at the 95% bound). Our test passages are 19th / early-20th-century
+public-domain prose; real submissions (modern student or workplace writing)
+differ in vocabulary and length, so the true false-positive rate could be higher
+or lower, and the annual estimate should be read as indicative, not exact. Even
+at the point estimate, hundreds of innocent submissions per year would be
+flagged, which is why a flag must never be treated as proof (Section 1).
 
 ## 3. Access
 
@@ -110,11 +113,12 @@ keys to find the "author" — should **not** be adopted.
 - **Forgery:** anyone holding an account's key (Attack 2) can forge that
   account's mark and frame them.
 - **False positives multiply:** testing one document against N keys raises the
-  chance that *some* key matches by chance. If one key has a false-positive rate
-  p, testing N keys pushes the chance of at least one false match toward
-  roughly **N × p** for small values (e.g. p = [from summary.md] and N = [number
-  of accounts] gives ≈ [N×p]). With many accounts this becomes unacceptably
-  high.
+  chance that *some* key matches by chance. With our measured per-key
+  false-positive rate of 4%, the chance of at least one false match is
+  1 − (1 − 0.04)^N: about **7.8% for 2 keys, 33% for 10 keys, and 64% for 25
+  keys.** So with even ten accounts, roughly a third of innocent documents would
+  match some key — the scheme manufactures false accusations as the number of
+  accounts grows.
 
 A single key with strict access control and human review of any flag is safer
 than many keys used to point at individuals.
