@@ -1,5 +1,5 @@
 # Keyed Text Watermarking — Milestones 1 and 2
-
+## Team ZeroTrace
 Detector, watermarker and calibration/evaluation pipeline for the word-level
 HMAC watermark (Milestone 1), plus a local detection service and three attacks
 against it (Milestone 2). Pure Python standard library: no packages to install.

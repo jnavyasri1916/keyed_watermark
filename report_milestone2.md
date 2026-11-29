@@ -1,6 +1,6 @@
 # Keyed Text Watermarking — Milestone 2 Report
 
-**Team:** Navya, Karthik · **Repository:** github.com/jnavyasri1916/keyed_watermark
+**Team:** ZeroTrace- Navya, Karthik · **Repository:** github.com/jnavyasri1916/keyed_watermark
 **Detector settings (frozen from Milestone 1):** threshold 0.65 (flag when green
 fraction > 0.65); word rules `wordrules-v1`; one 32-byte HMAC key.
 
