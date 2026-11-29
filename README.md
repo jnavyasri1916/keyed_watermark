@@ -20,7 +20,7 @@ git add -A && git commit -m "Data and split fixed before scoring"
 # ---- calibration (repeat as often as you like; every run is kept) ----
 python -m wm calibrate                       # writes results/calibration/cal-001/
 python -m wm review-pack --phase calibration --run cal-001
-python -m wm review      --phase calibration --run cal-001 --reviewer "Teammate B"
+python -m wm review      --phase calibration --run cal-001 --reviewer "Teammate Karthik"
 #   edit config/candidate_settings.json and/or data/synonyms.txt, re-run calibrate ...
 
 # ---- fix the settings ----
@@ -43,7 +43,7 @@ draft threat model.
 ## Other commands
 
 ```bash
-python -m wm detect passage.txt                  # score a file (uses frozen threshold if any)
+python -m wm detect passage.txt                  
 python -m wm detect --text "Some text" --words   # also show each word's colour
 python -m wm watermark passage.txt --interactive --out marked.txt
 ```
@@ -122,18 +122,14 @@ the per-book passage counts.
 
 ## Key handling
 
-`secrets/watermark_key.hex` is a **demonstration key** (spec §7). Commit it
-so the grader can reproduce every score. Milestone 2 attack code must never
-import it. Its fingerprint is recorded in the frozen settings and every run.
-
-## Contribution statement
+`secrets/watermark_key.hex` is a **demonstration key** (spec §7).
 
 ## Contribution statement
 
 ### Milestone 1
-- **Navya:** data collection and split, calibration runs, evaluation, watermarking edits. Commits: [link], [link]
-- **Karthik:** detector review, blind quality checks, threat model. Commits: [link], [link]
+- **Navya:** data collection and split, calibration runs, evaluation, watermarking edits. Commits: ecd74c1 (calibration run cal-005), d4d02d3 (evaluation run eval-v1)
+- **Karthik:** detector review, blind quality checks, threat model. Commits: 4f4e278 (review of cal-005), 098361b (review of eval-v1)
 
 ### Milestone 2
-- **Navya:** service, driver, CLI; Attack 1 (removal) and Attack 3 (query forgery); attack analysis. Commits: [link], [link]
-- **Karthik:** Attack 2 (key forgery); blind quality checks; policy memo. Commits: [link], [link]
+- **Navya:** service, driver, CLI; Attack 1 (removal) and Attack 3 (query forgery); attack analysis. Commits:  a741a23 (restore attack quality verdicts), 25e3da6 (policy memo numbers and per-account-key arithmetic)
+- **Karthik:** Attack 2 (key forgery); blind quality checks; policy memo. Commits: 6b946a9 (run Attack 2), 80a6ee7 (blind quality verdicts for all attacks), 927c1a2 (policy memo skeleton)
