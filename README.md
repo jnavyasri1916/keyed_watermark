@@ -1,5 +1,7 @@
 # Keyed Text Watermarking — Milestones 1 and 2
 ## Team ZeroTrace
+## Team Members Navya Sri Jagarlamudi (811387780), Karthik Reddy Mylapurapu (811356790)
+
 Detector, watermarker and calibration/evaluation pipeline for the word-level
 HMAC watermark (Milestone 1), plus a local detection service and three attacks
 against it (Milestone 2). Pure Python standard library: no packages to install.
