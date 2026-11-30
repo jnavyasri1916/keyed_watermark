@@ -1,6 +1,6 @@
 # Keyed Text Watermarking — Milestone 2 Report
 
-**Team:** ZeroTrace- Navya Sri Jagarlamudi, Karthik Reddy Mylapurapu · 
+**Team:** ZeroTrace- Navya Sri Jagarlamudi(811387780), Karthik Reddy Mylapurapu(811356790) · 
 **Repository:** github.com/jnavyasri1916/keyed_watermark
 **Detector settings (frozen from Milestone 1):** threshold 0.65 (flag when green
 fraction > 0.65); word rules `wordrules-v1`; one 32-byte HMAC key.
@@ -8,53 +8,27 @@ fraction > 0.65); word rules `wordrules-v1`; one 32-byte HMAC key.
 
 ## 1. The detection service (Section 5.1)
 
-We wrapped the frozen Milestone 1 detector in a local service (`wm/service.py`)
-reached through a command-line client (`wm/service_cli.py`). A trusted
-experiment driver (`wm/driver.py`) orchestrates the attack experiments. The
-service implements five controls:
+We wrapped the frozen Milestone 1 detector with a local service (`wm/service.py`) via command-line client (`wm/service_cli.py`). The attack experiments are orchestrated by a trusted experiment driver (`wm/driver.py`). The service has five controls:
 
-- **Authentication.** Each account holds a random bearer token
-  (`secrets.token_urlsafe(24)`). Detection requires a valid token; an invalid
+- **Authentication.** Every account has a random bearer token (`secrets.token_urlsafe(24)`). Without a valid token, it will not be detected.
   token is rejected.
-- **Authorization.** Two roles: a *submitter* may request detection; an
-  *auditor* may also read query metadata. No role can read the key or internal
-  state.
-- **Logging.** Each request appends account, timestamp, outcome, and
-  rate-limit status to a log. The **document text is never stored**, and in
-  binary-response mode the score is not logged either.
-- **Rate limiting.** A per-account fixed-window allowance (20 requests / 60 s),
-  with counters persisted to disk (`rate.json`) so they survive a client
-  restart. Time is read from an injected clock so experiments can simulate it.
-- **Response modes.** *Score* returns the green fraction (4 decimal places) and
-  the decision; *binary* returns only the decision.
+Two roles: submitter can request detection, auditor can read the query metadata. There is no role that can read the key or internal state.
+- **Logging.** For each request, they add account, timestamp, outcome and rate-limit status to a log. In the document-text mode, the document text is never stored and for the binary-response mode, the score is never logged.
+- **Rate limiting.** Fixed window allowance per account (20 requests / 60 s), counters are persisted to disk, (rate.json) allowing them to be retained after the client re-starts. Experiments can be performed using time from an injected clock.
+The following are the possible response modes: *score* provides the green fraction (4 decimal places) and the decision, and *binary* provides the decision alone.
 
-**Security boundary.** The key is held in a name-mangled private attribute; no
-method exposes it, the per-word colours, the clock, the log, or the counters.
-Query-access attack code receives only a `ServiceClient` whose sole method is
-`detect`. The driver owns the simulated clock and may compute true scores for
-analysis, but never passes the key or true scores to query-access attacks. The
-key-access attack additionally receives the key bytes.
+**Security boundary.** The key is stored in private attribute mangled with the name, and none of its methods expose it, the per-word colours, the clock, the log or the counters. A query-access attack code is only passed a `ServiceClient` with only a `ServiceClient.detect` method. Simulated clock is owned by driver who can compute the true scores for analysis, but never passes key and/or true scores to query-access attacks. The key bytes are also sent to the key-access attack.
 
-**Demonstrated behaviour** (`python -m wm.service_cli demo`): an invalid
-credential is rejected; a submitter is denied `read_metadata`; the rate limit
-blocks the 4th request and still blocks it after a service restart (counter
-persisted); and the auditor's metadata view contains account, timestamp,
-outcome and rate-limit status but no document text. **Additional accounts
-multiply an attacker's total request allowance**, so account creation must be
-controlled and revocable.
+**Demonstrative behaviour** An invalid credential is rejected; a submitter is denied the right to `read_metadata;` the rate limit blocks the 4th request and keeps blocking it even after the restart of a service (counter persisted); the auditor's metadata view includes account, timestamp, outcome and rate-limit status, but no document text. When more accounts are added to an attacker's account, the amount of requests they can make increases. Creation of additional accounts must be controllable and reversible.
 
-**Configurations for Attack 3:** A = score, no limit; B = score, 20/60 s limit;
+**Configurations for Attack 3**: A = score, no limit; B = score, 20/60 s limit;
 C = binary, 20/60 s limit.
 
 ## 2. Attack 1 — Removal (query access)
 
-**Eligibility.** Removal starts from a *flagged* watermarked output. Only 5 of
-the 10 outputs were flagged (EW004, EW006, EW007, EW008, EW009); the other five
-never reached the threshold during Milestone 1 watermarking, so there was
-nothing to remove.
+**Eligibility.**The removal begins from a watermarked output, which has been flagged. Five of the 10 outputs were flagged (EW004, EW006, EW007, EW008, EW009) and the other 5 were never flagged during Milestone 1 watermarking so there was no output to remove.
 
-**Word substitution.** The attacker queries the score service and keeps only
-meaning-preserving synonym swaps that lower the green fraction.
+**Word substitution.** The attacker asks the score service and only records the synonyms with the same meaning that reduce the green fraction.
 
 | Passage | Start | Final | Removed? | Queries | Changed words | Quality (meaning/readable) |
 |---|---|---|---|---|---|---|
@@ -64,13 +38,11 @@ meaning-preserving synonym swaps that lower the green fraction.
 | EW008 | 0.705 | 0.660 | no | 98 | 7 | y/y |
 | EW009 | 0.703 | 0.649 | **yes** | 54 | 8 | y/y |
 
-Removal succeeded on **3/5** flagged outputs, each passing the blind quality
-check, with 6–8 word changes and 54–82 queries. The two failures stalled near
-0.66 after ~100 queries: the synonym list ran out of meaning-preserving swaps
-before the score crossed the threshold.
+Each flagged output was removed successfully with a blind quality check, and with 6-8 word changes and 54-82 queries. Both failures got stuck at ~100 queries near 0.66, before reaching the threshold.
 
-**Character changes.** Case, punctuation and zero-width insertions were each
-tested from a fresh copy (the three share one budget per passage).
+**Character changes.** Each of the three test types (case, punctuation, insertions, all zero-width) had its own copy of the document.
+
+The results are shown, with successes / eligible, and their effect on the score.
 
 | Test | Successes / eligible | Effect on score |
 |---|---|---|
@@ -78,17 +50,14 @@ tested from a fresh copy (the three share one budget per passage).
 | Punctuation | 0/5 | none |
 | Zero-width | 0/5 | none |
 
-We predicted all three would fail because the word rules fold case, treat
-spaces as non-word characters, and delete Unicode `Cf` zero-width characters
-before scoring. Confirmed: the green fraction was unchanged in every case.
+We hypothesized that all of them would fail, since they all fold case, interpret spaces as non-word characters and remove Unicode `Cf` zero-width characters before scoring. Confirmed: In all cases, the green fraction remained the same.
 
 **Overall removal rate (word-sub or any character test): 3/5.**
 
+
 ## 3. Attack 2 — Forgery with the key
 
-The attacker computes colours locally and replaces just enough red words with
-green synonyms to cross the threshold. Eligible originals: 8 of 10 (EW007 and
-EW009 are already flagged — false positives — and are excluded).
+The attacker does local computation of the colours, and changes only a few red words to green synonyms to get past the threshold. Valid originals: 8 of 10 (flagged but invalid (false positives): EW007 and EW009)
 
 | Passage | Final | Forged? | Changed words | Quality |
 |---|---|---|---|---|
@@ -101,22 +70,14 @@ EW009 are already flagged — false positives — and are excluded).
 | EW008 | 0.641 | no | 3 | y/y |
 | EW010 | 0.588 | no | 5 | y/y |
 
-Key forgery produced **2/8** usable forgeries (EW004, EW006). Success was
-limited not by colour knowledge — the attacker has the key — but by the
-hand-built synonym list, which could not add enough green words to several
-passages while preserving meaning. Failures landed at 0.55–0.64.
+
+The key forgery resulted in **2/8** useable forgeries (EW004, EW006). The problem wasn't with the knowledge of color, but with the synonym list that the attacker had built, which was not large enough to add in the additional green words in several passages without losing the meaning. Failures landed at 0.55–0.64.
 
 ## 4. Attack 3 — Forgery with detector queries
 
-**Colour disclosure.** Submitting one word repeated ~50 times yields a green
-fraction of exactly 0 or 1, so the decision alone reveals the colour (flagged =
-green, unflagged = red). This works even in binary mode and against a minimum
-total-word-count rule, because padding with repeats keeps the score at 0 or 1.
+**Colour disclosure:** If you submit the same word, repeated ~50 times, then the colour is simply revealed by the decision (flagged=green, unflagged=red). Even in binary mode, against a minimal number of words per line, it works as long as there are lines padded with repeats; then the score is 0 or 1.
 
-**Forgery under the three configurations.** Eligible: 3 of the 5 selected
-(EW001, EW004, EW010; EW007, EW009 are false positives). The detector was
-flagged on **1/3** (EW004); **usable forgeries 0/3** — EW004's forged text
-flipped the detector but needed 10 word changes and was judged not readable.
+**Eligible:** 3 of the 5 selected (EW001, EW004, EW010; EW007, EW009 are false positive). The detector was flagged on **1/3** (EW004); **usable forgeries 0/3** — The detector flipped on EW004, but required 10 word changes and was not readable.
 
 | Config | Response | Rate limit | Prep queries (EW004) | Edit | Elapsed (s) | Flagged? | Usable? |
 |---|---|---|---|---|---|---|---|
@@ -124,49 +85,27 @@ flipped the detector but needed 10 word changes and was judged not readable.
 | B | score | 20/60 s | 52 | 1 | 120 | yes | no |
 | C | binary | 20/60 s | 52 | 1 | 120 | yes | no |
 
-The rate limit (B, C) added ~120 s of waiting but required the **same number of
-queries** as A. Configuration C shows that hiding the score does **not** stop
-colour learning: it depends only on the yes/no decision. The verdict is the same
-across A/B/C because the forged text is identical (configs differ only in
-response mode and rate limit). Preparation queries: EW001 32, EW004 52, EW010 24.
+A rate limit (B, C) introduced ~120 s of delay, but used the **same number of query operations** as A; hiding the score did **NOT** prevent colour learning as it is only a yes/no decision. The verdict is the same for all three variants (A, B, C) since they are exactly the same (only the response mode and rate limits are different). Preparation queries: EW001 32, EW004 52, EW010 24.
 
 ## 5. Key access vs query access
 
-On the shared eligible passages (EW001, EW004, EW010), both forgeries flipped
-the detector only on EW004. But the key-access forgery of EW004 was **usable**
-(1 word changed, readable), while the query-access forgery of the same passage
-was **not** (10 words changed, not readable). Key access bought *quality*, not
-reach: the query attacker learned the colours fine (24–52 queries), and the
-limiting factor for both was meaning-preserving vocabulary.
+For both the forgeries, the detector only changed on the shared eligible passages (EW001, EW004, EW010). However, the key-access forgery of EW004 was **usable** (1 word changed, readable), whereas the query-access forgery of the same passage was **not** (10 words changed, not readable). Key access acquired quality, not reach: the query attacker learned the colours fine (24–52 queries) – and for both, limiting was meaning-preserving vocabulary.
 
 ## 6. Small samples and what remains untested
 
-Each comparison uses at most 5 eligible passages (forgery: 3). With so few
-passages the rates (3/5 removal, 2/8 key forgery, 0/3 usable query forgery)
-carry wide uncertainty and are indicative only. What is robust across passages:
-character changes never work; colour disclosure works even in binary mode; and
-the rate limit adds time, not queries. Untested: other corpora,
-context-dependent colouring, richer attacker vocabularies, automated paraphrase.
+At least 5 (and at most 10) eligible passages are used for each comparison (3 forgery). The rates (3/5 removal, 2/8 key forgery, 0/3 usable query forgery) are indicative and have a wide degree of uncertainty due to the few passages. Across passages, what is robust: colour disclosure works, character changes never, rate limit adds time, not queries. Untested: Other corpora, colouring based on context, richer attacker vocabularies and automated paraphrase.
 
 ## 7. Conclusions
 
-- **Removal is easy:** a query-only attacker removed the watermark from 3/5
-  flagged passages with 6–8 word changes that passed human review.
-- **Usable forgery is harder here:** query-only forgery produced no usable fake
-  (0/3) and key forgery only 2/8 — both limited by vocabulary, not by any
-  defence. A larger synonym set would likely forge more.
-- **The detector's own checks do not stop the query attacks:** colour
-  disclosure works in binary mode, and the rate limit only raises time cost.
+- **Removal is easy:** An attacker who only queries could remove the watermark from 3/5 passages that passed the human review, with 6–8 word changes.
+- **Usable forgery is harder here:** Here, though, the forgery results will be less useful (0/3 for query-only, 2/8 for key-forgery — both due to vocabulary, not defense measures). More words would be more likely to be forged in a larger synonym set.
+- **Colour disclosure is not prevented by detector's checks:** colour disclosure is possible in binary mode.- **Rate-limit does not increase time cost with query attacks:*
 
-A detector flag means only "this text has many green words." It is not proof of
-authorship, and both removal and forgery are feasible — the basis of our policy
-recommendation (separate memo).
+A detector flag is simply "this text has many green words. Should not be viewed as proof of authorship; removal and forgery are possible (see our policy recommendation in separate memo).
 
 ## Ethics and conduct
 
-All attacks ran against our own local service using public-domain Project
-Gutenberg texts. No real author is accused and no real service was tested. The
-key is a demonstration key.
+All attacks were conducted on our local service with public domain Project Gutenberg texts. No actual author is being accused, there's no actual service being tested. A demonstration key is the key.
 
 ## References
 
